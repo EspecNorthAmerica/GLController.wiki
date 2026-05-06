@@ -1,0 +1,15 @@
+# GL Controller Manuals
+
+The following list provides operation manuals for the GL controller. Select a link below or on the right to view the corresponding manual.
+
+* [GL Operation Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Operation-Manual)
+* [GL Communications Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Communications-Manual)
+* [GL Service Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Service-Manual)
+
+# ChamberConnectLibrary (Python 3) 
+This library is intended to be used to connect to and control ESPEC North America environmental chambers that include the follow controllers: ESPEC GL, P300, SCP220, ES102; Watlow F4, F4T. Please refer to the README file on the ChamberConnectLibrary page (at [ChamberConnectLibrary](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/tree/glclib-py3)) for further details. The following links provide direct access to the support of the specified controller. 
+|                               |                               |
+|-------------------------------|-------------------------------|
+| [GL](https://espec.com/na/products/controllers/gl_controller) | ESPEC SCP220   |
+| [Watlow F4T](http://www.watlow.com/products/Controllers/Integrated-Multi-Function-Controllers/F4T-Integrated-Controller) | Watlow F4  |
+| [Espec P300](http://www.espec.com/na/chamber_faq/answer/p-300/) | ESPEC ES102  |
