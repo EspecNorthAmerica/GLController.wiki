@@ -1,4 +1,4 @@
-**Navigation:** [Home](./Home) | [ESPECWebController Home](https://github.com/EspecNorthAmerica/ESPECWebController/wiki) | [ChamberConnectLibrary](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/tree/glclib-py3)
+**Navigation:** [Home](./Home) | [ESPEC Web Controller Home](https://github.com/EspecNorthAmerica/ESPECWebController/wiki) | [Chamber Connect Library](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/tree/glclib-py3) | [Web Controller V2](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/tree/glclib-py3)
 
 **Need help?** Contact [ESPEC Support Page](https://espec.com/na/products/controllers/gl_controller)
 
