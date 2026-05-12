@@ -13,9 +13,3 @@ This library is intended to be used to connect to and control ESPEC North Americ
 | [GL](https://espec.com/na/products/controllers/gl_controller) | ESPEC SCP220   |
 | [Watlow F4T](http://www.watlow.com/products/Controllers/Integrated-Multi-Function-Controllers/F4T-Integrated-Controller) | Watlow F4  |
 | [Espec P300](http://www.espec.com/na/chamber_faq/answer/p-300/) | ESPEC ES102  |
-
-
-
-> (C) ESPEC North America  
-> May 2026  
-> Created and maintained by Paul Nong-Laolam
