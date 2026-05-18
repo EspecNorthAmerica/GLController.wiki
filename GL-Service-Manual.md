@@ -12,24 +12,6 @@ This document describes the procedures for configuring the GL service menu and i
 
 ## 1.1 Service Page
 
-The Service page is located in the Setup menu, under the Configuration submenu. The user logged in by the GL system as the localhost user on the HMI can access the Service page via Setup in the menu bar or the system menu via the hamburger button. 
-
-![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
-
-If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, that user lacks read/write privileges to the Service page.  
-
-# 1 Service Menu Overview 
-
-This document describes the procedures for configuring the GL service menu and is intended solely for ESPEC technicians and engineers with advanced expertise in GL system settings.
-
-| CAUTION  | CAUTION                            |
-|----------|------------------------------------|
-| PROHIBIT | **Do not use this [Service page]** |
-|          | Only ESPEC service representatives use this function to adjust the setting parameters. Altering settings without authorization at your own discretion can cause accidents. ESPEC is not responsible for damages or injuries caused by user-adjusted parameters. |
-
-
-## 1.1 Service Page
-
 The Service page is located in the Setup menu, under the Configuration submenu. The default localhost user on the HMI can access the Service page via the Setup option in the menu bar or through the system menu (hamburger button).
 
 ![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
