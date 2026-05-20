@@ -185,7 +185,7 @@ The following diagram outlines the communication path taking place between the G
 
 The diagram depicts the two sets of arrowed paths (setting commands and monitor commands) taking place between the two devices. The first set occurs when a processable setting command is received and processed successfully. The second set occurs when a processable monitor command is received.
 
-![LAN interface communication](https://bitbucket.org/repo/yRoG7Eb/images/3413619986-cmd-LAN-processing-001.PNG)
+![LAN interface communication](https://espec.com/ewcimg/gl/figures/3413619986-cmd-LAN-processing-001.PNG)
 
 ### 1.6.2 GP-IB Communication 
 
@@ -200,7 +200,7 @@ When the protocol is set using the old mode, the echo back mode can be selected.
 Therefore, when the response data to the delimiter is treated as a single data, the data transfer is as follows.
 
 
-![GPIB interface communication; echo back enabled](https://bitbucket.org/repo/yRoG7Eb/images/2527366109-gp-ib-001-enabled.PNG)
+![GPIB interface communication; echo back enabled](https://espec.com/ewcimg/gl/figures/2527366109-gp-ib-001-enabled.PNG)
 
 
 The following diagram depicts communication process when echo back is disabled. When echo back is disabled, the chamber does not return the response data in response to the command data from the host computer until the data transfer trigger is received.
@@ -208,13 +208,13 @@ The following diagram depicts communication process when echo back is disabled. 
 On this network, "address,G" is sent to the chamber instead of the command data, and this is treated as the data transfer trigger.
 
 
-![GPIB interface communication; echo back disabled](https://bitbucket.org/repo/yRoG7Eb/images/2544509725-gp-ib-001-disabled.PNG)
+![GPIB interface communication; echo back disabled](https://espec.com/ewcimg/gl/figures/2544509725-gp-ib-001-disabled.PNG)
 
 ### 1.6.3 Standard Communication with RS-232C/RS-483
 
 Both RS-232C and RS-485 communication follow the standard protocol (similar to LAN Ethernet connection with the only difference between TCP/IP and serial). The following diagram depicts the communication process. 
 
-![Interface communication via RS232 or RS485](https://bitbucket.org/repo/yRoG7Eb/images/1589956747-cmd-RS232-485-processing-001.PNG)
+![Interface communication via RS232 or RS485](https://espec.com/ewcimg/gl/figures/1589956747-cmd-RS232-485-processing-001.PNG)
 
 ### 1.6.4 Delay Time & Restrictions
 
@@ -230,7 +230,7 @@ The delay time for the setting command is 0.5 seconds or longer. For a command w
 
 As previously mentioned, the GL controller system supports four different communication types: RS-485, RS-232, GPIB and LAN. The LAN communication is standard; and, by default, it is available on all GL controller systems. These communication methods are listed in the Set Communication page, as depicted in the following figure. 
 
-![GL controller Set Communication Page](https://bitbucket.org/repo/yRoG7Eb/images/3795705619-S6_1-set-comm-003a.PNG)
+![GL controller Set Communication Page](https://espec.com/ewcimg/gl/figures/3795705619-S6_1-set-comm-003a.PNG)
 
 | No. | Name | Description |
 |--|--------|-------------------------|
@@ -245,7 +245,7 @@ RS-485 (Recommended Standard-485) is a serial interface for multi-point communic
 
 The following figure depicts the RS-485 setup screen. If this communication type is available on your GL controller system, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer).  When attempting to communicate via the RS-485 protocol, make sure that the configuration on the client side has a matching set of parameters as illustrated in the figure (described in the accompanying table). This setting overrides any parameter on the client device.   
 
-![RS-485 Communication Setup Parameters](https://bitbucket.org/repo/yRoG7Eb/images/1502608451-S6_1-RS485-cfg-002a.PNG)
+![RS-485 Communication Setup Parameters](https://espec.com/ewcimg/gl/figures/1502608451-S6_1-RS485-cfg-002a.PNG)
 
 | No.| Name | Description |
 |--|--------|-------------------------|
@@ -258,7 +258,7 @@ The following figure depicts the RS-485 setup screen. If this communication type
 
 The following figure depicts settings for address and delimiter for RS-485 communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
 
-![RS-485 Communication Setup](https://bitbucket.org/repo/yRoG7Eb/images/42887218-gl-rs485-002.png)
+![RS-485 Communication Setup](https://espec.com/ewcimg/gl/figures/42887218-gl-rs485-002.png)
 
 **_Procedure:_** 
 
@@ -272,7 +272,7 @@ GPIB (General Purpose Interface Bus, aka IEEE-488) is a communication protocol t
 
 The following figure depicts settings for address and delimiter for GPIB communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
 
-![GPIB Communication Setup](https://bitbucket.org/repo/yRoG7Eb/images/2191654784-gpib-001a.PNG)
+![GPIB Communication Setup](https://espec.com/ewcimg/gl/figures/2191654784-gpib-001a.PNG)
 
 **_Procedure:_** 
 
@@ -288,7 +288,7 @@ RS-232C (Recommended Standard-232) is a serial interface widely adopted for tran
 
 The following figure depicts settings for address and delimiter for RS-23 2C communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
 
-![RS-232C Communication Setup](https://bitbucket.org/repo/yRoG7Eb/images/2602447355-gl-rs232-cfg-001.png)
+![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/2602447355-gl-rs232-cfg-001.png)
 
 **_Procedure:_**
 
@@ -303,7 +303,7 @@ The following figure depicts settings for address and delimiter for RS-23 2C com
 
 As stated in Section 1.1.1, the GL controller supports both DHCP and static network configurations. By default, the GL controller uses DHCP to join the network, using an IP address provided by the DHCP server. The IP address used by the GL controller (on a DHCP network) is depicted in the following figure. 
 
-![IP address used by GL provided by DHCP server](https://bitbucket.org/repo/yRoG7Eb/images/3899166613-set-comm-002a.png)
+![IP address used by GL provided by DHCP server](https://espec.com/ewcimg/gl/figures/3899166613-set-comm-002a.png)
 
 **_Procedure:_** How to get to the network status in the above figure
 
@@ -325,11 +325,11 @@ The network setting on the PC that communicates with the GL controller must be c
 
 As depicted in the following figure, the Set LAN screen displays the DHCP checkbox and the fallback network settings to be used by the GL controller in the absence of a DHCP service.
 
-![DHCP protocol and Fallback IP address](https://bitbucket.org/repo/yRoG7Eb/images/2974727816-set-LAN-002a.png)
+![DHCP protocol and Fallback IP address](https://espec.com/ewcimg/gl/figures/2974727816-set-LAN-002a.png)
 
 The five fields below the DHCP box can be configured for the GL controller to completely use a static network protocol. The DHCP box must be unchecked in order to use the setting, as depicted in the following figure. 
 
-![LAN network configuration and protocol](https://bitbucket.org/repo/yRoG7Eb/images/3953050056-S6_1_4-LAN-001a.PNG)
+![LAN network configuration and protocol](https://espec.com/ewcimg/gl/figures/3953050056-S6_1_4-LAN-001a.PNG)
 
 **_Note:_** If the DHCP box is unchecked but the fallback network paramters remain unchanged, the GL controller will use 192.168.0.83 as a static network IP address. 
 
@@ -350,7 +350,7 @@ With LAN connection, direct communication with the GL controller via its native 
 
 The following figure depicts this type of operation using the LAN Communication Test page (on the GL HMI), under the Set Communication page. 
 
-![Command prompt and response buffer of LAN Communication Test page](https://bitbucket.org/repo/yRoG7Eb/images/3641070169-S6_1_5-cmd-prompt-001a.PNG)
+![Command prompt and response buffer of LAN Communication Test page](https://espec.com/ewcimg/gl/figures/3641070169-S6_1_5-cmd-prompt-001a.PNG)
 
 |No.|	Name	|Description|
 |--|--------|-------------------------|
@@ -361,11 +361,11 @@ The following figure depicts this type of operation using the LAN Communication 
 
 1. Press/click **Setup** (in the menu bar or main home page); press/click Configuration; press/click Set Communication; press/click LAN Communication Test (see arrow).  
 
-    ![Command prompt and response buffer](https://bitbucket.org/repo/yRoG7Eb/images/911988068-S6_1_5-cmd-hmi-001a.PNG)
+    ![Command prompt and response buffer](https://espec.com/ewcimg/gl/figures/911988068-S6_1_5-cmd-hmi-001a.PNG)
 
 2. In the command prompt (see arrow), enter: **date?** and press Enter; enter: **rom?** and press Enter; enter: **temp?** and press Enter. Results are shown as follows. 
 
-    ![Command data and response data](https://bitbucket.org/repo/yRoG7Eb/images/609353641-S6_1_5-step2-001a.PNG)
+    ![Command data and response data](https://espec.com/ewcimg/gl/figures/609353641-S6_1_5-step2-001a.PNG)
 
 3. To exit the LAN Communication Test page, access any menu outside of this page. 
 
@@ -380,7 +380,7 @@ Operation via the LAN Communication Test page (above) is still performed from wi
 
 2. Look up the IP address of the GL controller on the Set Communication page, indicated by the IPv4 Address field, under the **eth0** column (see arrow).  
 
-    ![How to locate IP address of GL controller system](https://bitbucket.org/repo/yRoG7Eb/images/3188314483-S6_1_5-network-status-001a.PNG)
+    ![How to locate IP address of GL controller system](https://espec.com/ewcimg/gl/figures/3188314483-S6_1_5-network-status-001a.PNG)
 
 3. Launch PuTTY on your PC and follow the procedure in the diagram to connect to the GL controller.
     - Enter IP address found in (2). Example: 10.30.200.247
@@ -388,11 +388,11 @@ Operation via the LAN Communication Test page (above) is still performed from wi
     - Select **Raw** for connection type
     - Click Open to start the communication session
 
-    ![Network configuration on PuTTY](https://bitbucket.org/repo/yRoG7Eb/images/2258019861-S6_1_5-putty-comm-001.PNG) 
+    ![Network configuration on PuTTY](https://espec.com/ewcimg/gl/figures/2258019861-S6_1_5-putty-comm-001.PNG) 
  
 4. Enter "date?" and press Enter; enter "rom?" and press Enter; enter "temp?" and press Enter. Results are shown below.
 
-    ![PuTTY input commands and output responses](https://bitbucket.org/repo/yRoG7Eb/images/1264660407-S6_1_5-putty-cmds-001.PNG) 
+    ![PuTTY input commands and output responses](https://espec.com/ewcimg/gl/figures/1264660407-S6_1_5-putty-cmds-001.PNG) 
  
 5. To end communication, click X and confirm the exit. 
 
@@ -400,7 +400,7 @@ Operation via the LAN Communication Test page (above) is still performed from wi
 
 Direct communication with the GL controller at the text-command level is achievable with the remote TCP or serial communication protocol. The following figure displays the **Set Protection** page under the **Setup** menu with two enable options: (i) Monitor Only and (ii) Monitor and Control. If the option is disabled (as depicted in the figure), remote command communication is not possible. Refer to the GL Controller Operation Manual (Section 2.10 and Section 6.5) for details. 
 
-![Set Protection page with options to enable or disable remote access](https://bitbucket.org/repo/yRoG7Eb/images/2021071933-S6_5-set-protection-001a.png)
+![Set Protection page with options to enable or disable remote access](https://espec.com/ewcimg/gl/figures/2021071933-S6_5-set-protection-001a.png)
 
 | No. | Description |
 |---|----------------------------------------|
@@ -416,15 +416,15 @@ By default, the GL controller uses TCP for remote communication. If remote seria
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://bitbucket.org/repo/yRoG7Eb/images/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://bitbucket.org/repo/yRoG7Eb/images/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
 
 3. Press the **Monitor and Control** button in the Remote TCP Communication field (see arrow) 
 
-    ![Enabling remote TCP communication](https://bitbucket.org/repo/yRoG7Eb/images/936457416-SN2_10_1-step4-001a.png)
+    ![Enabling remote TCP communication](https://espec.com/ewcimg/gl/figures/936457416-SN2_10_1-step4-001a.png)
 
 Section 2.1.5 of this manual provides details on how to use remote TCP communication via an SSH terminal emulator, called PuTTY. 
 
@@ -1185,21 +1185,21 @@ This chapter explains several applications with the communication function by me
 
 Chamber control status can be monitored from a chamber using the monitor commands (see Section 3.2). The following flowchart shows how to display target temperature and humidity, operating mode, and any alarms which have occurred. Together there are four separate commands to be issued in the input box; each command is issued at the communication terminal one at a time. 
 
-![Mode monitor flowchart](https://bitbucket.org/repo/yRoG7Eb/images/3997539316-mon-cmd-disagram-ex41a.PNG)
+![Mode monitor flowchart](https://espec.com/ewcimg/gl/figures/3997539316-mon-cmd-disagram-ex41a.PNG)
 
 Using the open-source PuTTY terminal emulator, these four commands are issued (and their corresponding responses received) as follows: 
 
-![Responses of chamber to four separate monitor commands](https://bitbucket.org/repo/yRoG7Eb/images/2823703783-ch4ex1-expl-001.png)
+![Responses of chamber to four separate monitor commands](https://espec.com/ewcimg/gl/figures/2823703783-ch4ex1-expl-001.png)
 
 ## 4.2 Edit Test Setup from Computer 
 
 The following flowchart shows how to set target temperature to 50°C, target humidity to 80%, and the constant mode. Refer to Section 3.3 for details on how to apply the setting commands. 
 
-![Setting command flowchart](https://bitbucket.org/repo/yRoG7Eb/images/2494246151-ex1-flowchart-001.PNG)
+![Setting command flowchart](https://espec.com/ewcimg/gl/figures/2494246151-ex1-flowchart-001.PNG)
 
 The following depicts the series of commands issued to the chamber from the host computer (running a software such as PuTTY). 
 
-![Setting commands via PuTTY communication](https://bitbucket.org/repo/yRoG7Eb/images/2754184839-mode-chk-001.png)
+![Setting commands via PuTTY communication](https://espec.com/ewcimg/gl/figures/2754184839-mode-chk-001.png)
 
 **_Note:_** The last command "MODE?" is not part of the flowchart; it was issued to confirm the operating status. It could be added to the flowchart above the End block as input box with: Send "MODE?" to chamber
 
@@ -1346,7 +1346,7 @@ Table 5.5 Address Command Support
 
 Figure 5.1 Serial Poll Register 
 
-![Serial Poll Register](https://bitbucket.org/repo/yRoG7Eb/images/319586361-tab5_1-serial-poll-register.png)
+![Serial Poll Register](https://espec.com/ewcimg/gl/figures/319586361-tab5_1-serial-poll-register.png)
 
 
 ## 5.2 RS-232C Specifications
@@ -1389,7 +1389,7 @@ The following table outlines the characteristics of the RS-232C communication pr
 
 The following figure depicts the RS-232C configuration provided by the GL controller system. 
 
-![RS-232C Communication Setup](https://bitbucket.org/repo/yRoG7Eb/images/2602447355-gl-rs232-cfg-001.png)
+![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/2602447355-gl-rs232-cfg-001.png)
 
 ## 5.3 RS-485 Specifications 
 
@@ -1433,7 +1433,7 @@ https://www.compuphase.com/software_termite.htm
 
 The following figure depicts a typical serial configuration to connect to the GL controller for remote control and operation. 
 
-![Termite RS-232C serial configuration ](https://bitbucket.org/repo/yRoG7Eb/images/3075966709-termite-comm-001.png)
+![Termite RS-232C serial configuration ](https://espec.com/ewcimg/gl/figures/3075966709-termite-comm-001.png)
 
 
 ## 6.2 ESPEC Support Page  

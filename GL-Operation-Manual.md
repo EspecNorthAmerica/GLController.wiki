@@ -58,7 +58,7 @@ This manual was written based on the GL controller with temperature and humidity
 
 The following figure depicts the standard display of the GL controller with temperature and humidity. The display is provided by the touchscreen monitor (HMI) mounted on the front of the chamber.  
 
-![GL Controller display with temperature and humidity](https://bitbucket.org/repo/yRoG7Eb/images/1866183695-S4_3-home-page-000.PNG)
+![GL Controller display with temperature and humidity](https://espec.com/ewcimg/gl/figures/1866183695-S4_3-home-page-000.PNG)
 
 
 ## 1.5 Manuals 
@@ -93,7 +93,7 @@ The GL controller can operate as a standalone system or both as a standalone and
 
 By default, the GL controller operates as a standalone system. Complete control and operation of the instrumentation are achieved via the dedicated HMI on the chamber, as depicted in the following diagram.
 
-![GL controller as a standalone system](https://bitbucket.org/repo/yRoG7Eb/images/921358877-S2_1_1N-standalone-004a.PNG)
+![GL controller as a standalone system](https://espec.com/ewcimg/gl/figures/921358877-S2_1_1N-standalone-004a.PNG)
 
 ### 2.1.2 GL Controller: Networked System
 
@@ -105,7 +105,7 @@ Details of the network description, accessibility and configuration are discusse
 
 The following figure depicts the GL controller UI on Google Chrome Web browser, accessed via its IP address. 
 
-![GL controller as a networked system](https://bitbucket.org/repo/yRoG7Eb/images/3796224613-S2_1_2N-gl-homepage-network-003a.PNG)
+![GL controller as a networked system](https://espec.com/ewcimg/gl/figures/3796224613-S2_1_2N-gl-homepage-network-003a.PNG)
 
 ## 2.2 Organization of GL Controller User Interface
 
@@ -131,11 +131,11 @@ Configuration under **Setup** has its own submenu with extensive options as list
 
 The operating panel is the 10-inch touchscreen HMI that provides the UI for control and operation of the GL controller instrumentation.
 
-![Operation panel](https://bitbucket.org/repo/yRoG7Eb/images/3932870397-S1_3-main-monitor-001.jpg)
+![Operation panel](https://espec.com/ewcimg/gl/figures/3932870397-S1_3-main-monitor-001.jpg)
 
 The UI consists of three major components: (1) Menu bar, (2) Status bar, and (3) Standard Display area. The Operation Mode page (depicted in the figure below) illustrates these components. The touchscreen is operated by gently pressing the screen elements provided by these components.
 
-![Operation panel](https://bitbucket.org/repo/yRoG7Eb/images/2938447182-S4_3-Op-mode-001a.PNG)
+![Operation panel](https://espec.com/ewcimg/gl/figures/2938447182-S4_3-Op-mode-001a.PNG)
 
 | No.    |Name               | Description             |
 |---|------------------|---------------------------------------------------|
@@ -154,7 +154,7 @@ The home page of the GL controller is the first display to appear on the HMI aft
 
 **_Note:_**   If the GL controller was accessed remotely on a network via a Web browser, the user must log in to operate the chamber.  The localhost user is only available on the HMI operation. 
 
-![Home page of GL Controller](https://bitbucket.org/repo/yRoG7Eb/images/3252919907-S4_3_1-001a.PNG)
+![Home page of GL Controller](https://espec.com/ewcimg/gl/figures/3252919907-S4_3_1-001a.PNG)
 
 | No. |Name               | Description                                   |
 |---|------------------|---------------------------------------------------|
@@ -171,7 +171,7 @@ The home page of the GL controller is the first display to appear on the HMI aft
 
 The Operation Mode page has four groups of components in the display area. The function of these components are listed in the table that follows.  
 
-![Features of Operation Mode](https://bitbucket.org/repo/yRoG7Eb/images/715538957-S1_2_2-op-mode-000a.PNG)
+![Features of Operation Mode](https://espec.com/ewcimg/gl/figures/715538957-S1_2_2-op-mode-000a.PNG)
 
 | No.| Name             | Description  |
 |---|------------------|---------------------------------------------------|
@@ -185,7 +185,7 @@ The Operation Mode page has four groups of components in the display area. The f
 
 The Monitor page consists of six separate submenus to allow separate displays, controls and operations. They include three Monitor pages (1, 2 and 3), Details, Program and Trend Graph. Refer to Section 4.9 for details on constant operation monitoring, for example.
 
-![GL system monitor page](https://bitbucket.org/repo/yRoG7Eb/images/2108324026-S4_3_3_display-page-01a.PNG)
+![GL system monitor page](https://espec.com/ewcimg/gl/figures/2108324026-S4_3_3_display-page-01a.PNG)
 
 | No.| Name             | Description  |
 |---|------------------|---------------------------------------------------|
@@ -196,7 +196,7 @@ The Monitor page consists of six separate submenus to allow separate displays, c
 
 The Set Mode page allows the operator to set and configure constant mode options and to manage programming profiles. Refer to Chapter 4 and 5 for further details. 
 
-![Set Mode page](https://bitbucket.org/repo/yRoG7Eb/images/3279578874-S4_3_1-set-mode-000a-fig.PNG)
+![Set Mode page](https://espec.com/ewcimg/gl/figures/3279578874-S4_3_1-set-mode-000a-fig.PNG)
 
 | No. | Name         | Description |
 |---|------------------|---------------------------------------------------|
@@ -208,7 +208,7 @@ The Set Mode page allows the operator to set and configure constant mode options
 
 The Setup page provides many options for the operator to perform a system-wide setting or configuration. Twelve submenus are available to provide further controls of the GL controller system and the chamber. The owner (or administrator) who manages this chamber should take the necessary precautions to limit or allow users with certain privileges to access and control this **Setup** menu and its submenus. Details of user policy and access privileges are discussed in Chapter 6. 
 
-![The Setup page](https://bitbucket.org/repo/yRoG7Eb/images/1269155203-S4_3_5-setup-menu-001a.png)
+![The Setup page](https://espec.com/ewcimg/gl/figures/1269155203-S4_3_5-setup-menu-001a.png)
 
 
 | No. | Name         | Description  |
@@ -234,7 +234,7 @@ An alternate way to directly access the **Setup** menu and its submenus altogeth
 2. Press the keyboard (2) to enable it. 
 3. Press Setup (3) to access the Setup submenu list.  
 
-    ![System menu via the Hamburger button](https://bitbucket.org/repo/yRoG7Eb/images/3886512048-S4_3_5-system-menu-001c.PNG)
+    ![System menu via the Hamburger button](https://espec.com/ewcimg/gl/figures/3886512048-S4_3_5-system-menu-001c.PNG)
 
 **_Note:_** The system menu via the Hamburger button lists **Configuration** and **User** as separate menus for their quick access. This option provides a shortcut to administer the system, such as adding new user accounts or performing a system-wide configuration.  
 
@@ -245,7 +245,7 @@ An alternate way to directly access the **Setup** menu and its submenus altogeth
 
 The overall control features and operations of the GL controller system are accessible via the menus in the menu bar, menu buttons in the home page and the system menus in the status bar. Here are the detailed descriptions of the operation buttons and components of the control system in the menu bar, menu and setting buttons.   
 
-![Menu bar, Menu Buttons and Secondary Buttons](https://bitbucket.org/repo/yRoG7Eb/images/1373510695-menubar-buttons-002.PNG)
+![Menu bar, Menu Buttons and Secondary Buttons](https://espec.com/ewcimg/gl/figures/1373510695-menubar-buttons-002.PNG)
 
 
 1. **Menu Bar**: Displays system menus and control settings. **Home Main window** is the home page of the GL controller UI; it is the overview page indicating the system is ready for operation. **Operation Mode** provides access to control the chamber with options to start or stop Constant mode or Program mode. **Monitor** provides access to display details of chamber operating condition. **Set Mode** provides access to modify constant mode, create or edit a profile. **Setup** provides access to perform a system-wide configuration or settings of the GL controller.    
@@ -259,7 +259,7 @@ The overall control features and operations of the GL controller system are acce
 
 The status bar consists of multiple elements and components to provide status notifications (such as alarm, information, operating mode, date/time and user login) and quick access to the GL controller operation (such as operation mode, screenshot action, date/time adjustment, set timers operation, network monitor display and system menu). There is a subtle difference in the status bar between the HMI display and the Web display (see figure below). In the figure, the top status bar represents the HMI display, identifiable by date/time and localhost log-in status. The bottom status bar represents the Web display (via a remote network access), identifiable by the GL controller hostname and username.  
 
-![Task bar showing common operation buttons and components](https://bitbucket.org/repo/yRoG7Eb/images/1559059139-status-bar-hmi-n-web-001a.PNG)
+![Task bar showing common operation buttons and components](https://espec.com/ewcimg/gl/figures/1559059139-status-bar-hmi-n-web-001a.PNG)
 
 | No.| Name           | Description   |
 |---|------------------|---------------------------------------------------|
@@ -292,7 +292,7 @@ Refer to Section 2.3.3 for details on the separate elements in the standard disp
 
 The floating keyboard is a multifunctional input device for an operator to log in to the system, create or edit a profile, set or perform a system-wide configuration. It has an enable and disable option under the Hamburger menu on the status bar. If it is disabled, a user cannot log in to operate the chamber. When the system (chamber) is powered on, the keyboard is disabled. To control the chamber, the user must enable the keyboard (and its keypad).    
 
-![Floating keyboard](https://bitbucket.org/repo/yRoG7Eb/images/904356026-keyboard-001b.PNG)
+![Floating keyboard](https://espec.com/ewcimg/gl/figures/904356026-keyboard-001b.PNG)
 
 
 | No. | Name         | Description  |
@@ -311,14 +311,14 @@ The following procedure illustrates how to enable (or disable) the floating keyb
 
 * Press the Hamburger menu (1) in the status bar. Check to confirm the floating keyboard is enabled under the system menu. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press the right angle (3) to close the system menu. 
 
-    ![Enable the floating keyboard and keypad](https://bitbucket.org/repo/yRoG7Eb/images/927228904-S4_4_4-step1.PNG)
+    ![Enable the floating keyboard and keypad](https://espec.com/ewcimg/gl/figures/927228904-S4_4_4-step1.PNG)
 
 
 ### 2.4.5 Floating Keypad
 
 The floating keypad is a numerical input device for input parameters. It is enabled or disabled under the keyboard enable/disable options (see Section 2.4.4). If the keyboard is disabled, the keypad is also disabled. In order to use the keypad, the keyboard must be enabled. 
 
-![Floating keypad](https://bitbucket.org/repo/yRoG7Eb/images/3131468203-keypad-001b.PNG)
+![Floating keypad](https://espec.com/ewcimg/gl/figures/3131468203-keypad-001b.PNG)
 
 | No.  | Name          | Description |
 |---|------------------|---------------------------------------------------|
@@ -343,7 +343,7 @@ Turn on the GL controller system and chamber by performing the following procedu
 1. Turn on the circuit breaker of the instrumentation by setting the main power breaker in the ON position. 
 2. The GL controller system starts. Within in a minute, the HMI display comes on. The GL controller system automatically logs the default user in for operation. 
 
-    ![GL controller system touch-screen display](https://bitbucket.org/repo/yRoG7Eb/images/2008961489-S4_3-fig1.PNG)
+    ![GL controller system touch-screen display](https://espec.com/ewcimg/gl/figures/2008961489-S4_3-fig1.PNG)
 
 3. The system is ready for operation. 
 
@@ -355,17 +355,17 @@ Turning off the GL controller system and chamber requires the opposite procedure
 
 When the main power breaker is set in the ON position, within a minute, the display on the HMI will come on. The system automatically logs the default user, called _**localhost**_, in to operate the chamber. The localhost is a special user account that the system grants access to control the GL controller on the HMI. The system status bar (see figure below) indicates the GL controller system is ready for operation. The operator must enable the floating keyboard/keypad, accessible via the system menu (indicated by the arrow), to allow the system to receive any input parameter during operation. 
 
-![Login status on HMI; GL system is ready for operation.](https://bitbucket.org/repo/yRoG7Eb/images/3142074145-S1_6-hmi-login-status-001a.PNG)
+![Login status on HMI; GL system is ready for operation.](https://espec.com/ewcimg/gl/figures/3142074145-S1_6-hmi-login-status-001a.PNG)
 
 If the GL controller is accessed remotely via a Web browser, the user must log in to operate the chamber, as depicted in the figure. The optional floating keyboard/keypad can be enabled for on-screen operation to receive any input parameter during operation. However, the mouse and keyboard of the PC that launched the Web browser can be used to control and operate the chamber. 
 
-![Login status on Web display; GL system is ready for operation.](https://bitbucket.org/repo/yRoG7Eb/images/1615289703-S1_6-web-login-status-001a.PNG)
+![Login status on Web display; GL system is ready for operation.](https://espec.com/ewcimg/gl/figures/1615289703-S1_6-web-login-status-001a.PNG)
 
 ### 2.6.1 System Menu
 
 The system menu provides full access to the system operation and configuration menus. The floating keyboard/keypad can be enabled under this menu to provide login and input support on the system when operating on the HMI. 
 
-![Hamburger Menu](https://bitbucket.org/repo/yRoG7Eb/images/1330325741-hamburger-menu-000c.PNG)
+![Hamburger Menu](https://espec.com/ewcimg/gl/figures/1330325741-hamburger-menu-000c.PNG)
 
 | No.| Name             | Description  |
 |---|------------------|---------------------------------------------------|
@@ -382,17 +382,17 @@ The system menu provides full access to the system operation and configuration m
 
 **System menu** accessed from within the **Monitor** page 
 
-![System menu accessed from under the Monitor menu](https://bitbucket.org/repo/yRoG7Eb/images/1621260357-S1_6_1-image2aa.PNG)
+![System menu accessed from under the Monitor menu](https://espec.com/ewcimg/gl/figures/1621260357-S1_6_1-image2aa.PNG)
 
 **System menu** accessed from within the **Settings** page
 
-![System menu accessed from under the Settings menu](https://bitbucket.org/repo/yRoG7Eb/images/2534120869-S1_6_1-image3aa.PNG)
+![System menu accessed from under the Settings menu](https://espec.com/ewcimg/gl/figures/2534120869-S1_6_1-image3aa.PNG)
 
 ### 2.6.2 Login Status & User Accounts
 
 When an operator logs out of the GL controller system (via HMI or Web browser), all vital operating controls in the UI are locked out, while the chamber continues in its current operating mode. For example, if the user initiates Constant 2 and then logs out, the chamber continues in its Constant 2 mode, as depicted in the figure below. If the user initiates Profile 1 and then logs out, the chamber remains in the program mode until the program completes all the instructions, while all operating controls in the UI are locked out. The status bar displays the diagonal bar over the user icon to indicate the user has logged out.
 
-![GL controller UI is locked out](https://bitbucket.org/repo/yRoG7Eb/images/2961643740-S2_6_2N-login-002a.PNG)
+![GL controller UI is locked out](https://espec.com/ewcimg/gl/figures/2961643740-S2_6_2N-login-002a.PNG)
 
 | No. | Name | Description                |
 |---|------------------|---------------------------------------------------|
@@ -427,23 +427,23 @@ The following procedure illustrates how to log in to the GL controller system us
 
 1. Press the hamburger menu in the status bar.
 
-    ![Access the system menu](https://bitbucket.org/repo/yRoG7Eb/images/661183384-S1_6_3-system-menu-001a.PNG)
+    ![Access the system menu](https://espec.com/ewcimg/gl/figures/661183384-S1_6_3-system-menu-001a.PNG)
 
 2. Check to make sure the keyboard has been enabled. If a diagonal bar is over the keyboard icon, press the keyboard to enable it (see arrow), then press **User** to log in (see arrow).  
 
-    ![Enable the keyboard and log in via the User login prompt](https://bitbucket.org/repo/yRoG7Eb/images/895746391-S1_6_3-step2-001a.PNG)
+    ![Enable the keyboard and log in via the User login prompt](https://espec.com/ewcimg/gl/figures/895746391-S1_6_3-step2-001a.PNG)
 
 3. Press the **User Name** field under the Please Login prompt (see arrow), the keyboard will appear at the bottom; enter **admin** in the User Name field on the keyboard (see arrow) and press the check button (see arrow). Repeat the process for the password. _**_Note:_** To cancel login, press X anytime during user name or password input. 
  
-    ![Log in using the admin user account](https://bitbucket.org/repo/yRoG7Eb/images/701013834-S1_6_3-step3-login-cridens-001a.PNG)
+    ![Log in using the admin user account](https://espec.com/ewcimg/gl/figures/701013834-S1_6_3-step3-login-cridens-001a.PNG)
 
 4. Press the **Submit** button to log in.  
 
-    ![Press Submit to log in](https://bitbucket.org/repo/yRoG7Eb/images/2383628226-S1_6_3-step4-001b.PNG)
+    ![Press Submit to log in](https://espec.com/ewcimg/gl/figures/2383628226-S1_6_3-step4-001b.PNG)
 
 5. The system is now ready for operation under the admin user account.
 
-    ![Successful login; system is ready for operation](https://bitbucket.org/repo/yRoG7Eb/images/3945223490-S1_6_3-step5-001a.PNG)
+    ![Successful login; system is ready for operation](https://espec.com/ewcimg/gl/figures/3945223490-S1_6_3-step5-001a.PNG)
 
 
 **_Note:_** The above procedure can be used to log in to any user account on the system (except the localhost), provided that account exists. Refer to Section 7.4 for details on how to manage user accounts. 
@@ -460,41 +460,41 @@ The following procedure illustrates how to log in to the admin account on the GL
 
 1. Click the user icon on the status bar (see arrow).
 
-    ![Access the user login dialog](https://bitbucket.org/repo/yRoG7Eb/images/2289870150-S1_6_4-step1-001a.PNG)
+    ![Access the user login dialog](https://espec.com/ewcimg/gl/figures/2289870150-S1_6_4-step1-001a.PNG)
 
 2. Click the User Name field and enter **admin** (see arrow). Click the Password field and enter the password for **admin** (see arrow), then press Enter or click the Submit button to log in (see arrow).
 
-    ![Entering the admin login credentials](https://bitbucket.org/repo/yRoG7Eb/images/3778126336-S1_6_4-step2-002a.PNG)
+    ![Entering the admin login credentials](https://espec.com/ewcimg/gl/figures/3778126336-S1_6_4-step2-002a.PNG)
 
 3. The system is now ready for operation under the admin user account.
 
-    ![Successful login; system is ready for operation](https://bitbucket.org/repo/yRoG7Eb/images/3234756050-S1_6_4-step3-001.PNG)
+    ![Successful login; system is ready for operation](https://espec.com/ewcimg/gl/figures/3234756050-S1_6_4-step3-001.PNG)
     
 
 ## 2.7 Three Different Ways to Access GL Controller System Menu 
 
 The GL software system was designed and implemented to be robust, providing the UI with multiple ways to accomplish the same task. This flexibility allows users--novice and expert alike--the ability to access system menus to complete their task effectively and efficiently. As depicted in the following figure, there are three known ways to access the system menu to control and operate the chamber. We outline these three approaches as follows.
 
-![GL system menu; viewed from within the main home page](https://bitbucket.org/repo/yRoG7Eb/images/2771776335-S1_6_1-system-menus.PNG)
+![GL system menu; viewed from within the main home page](https://espec.com/ewcimg/gl/figures/2771776335-S1_6_1-system-menus.PNG)
 
 ### 2.7.1 System Menu via Menu Bar 
 
 The following figure depicts the system menu via the menu bar. The menu bar remains fixed throughout the operation in any operating mode. In addition to the four GL controller menus, this menu bar allows the user to return to the main home page using the home button.
 
-![System menu via menu bar](https://bitbucket.org/repo/yRoG7Eb/images/3531631476-S1_6_1-menubar-000.PNG)
+![System menu via menu bar](https://espec.com/ewcimg/gl/figures/3531631476-S1_6_1-menubar-000.PNG)
 
 
 ### 2.7.2 System Menu via Menu Button 
 
 The following figure depicts the GL controller main home page consisting of four menu buttons for a quick access. These menu buttons are available within the main home page only. Whenever the chamber is powered on from a cold start (i.e., when the main power breaker is set in the ON position), the GL controller system will display the main home page when it is ready for operation. 
 
-![System menu via menu buttons](https://bitbucket.org/repo/yRoG7Eb/images/3652124681-S1_6_1-system-menu-buttons-001a.PNG)
+![System menu via menu buttons](https://espec.com/ewcimg/gl/figures/3652124681-S1_6_1-system-menu-buttons-001a.PNG)
 
 ### 2.7.3 System Menu via Hamburger Button  
 
 The following figure depicts the system menu via the hamburger button in the status bar. As indicated by the arrows, each system menu displays different contents depending on how (i.e., from within what menu page) it was accessed. The system menu on the left was accessed from within the main home page, while the second one on the right was accessed from within the **Setup** page; hence, the highlight menu name. 
 
-![System menu via hamburger button](https://bitbucket.org/repo/yRoG7Eb/images/1496763686-S1_6_3-system-menu-hamburger-butoon-001a.PNG)
+![System menu via hamburger button](https://espec.com/ewcimg/gl/figures/1496763686-S1_6_3-system-menu-hamburger-butoon-001a.PNG)
 
 The system menu also contains (and displays) additional information about the GL controller system that includes end-user license and agreement, user support page for online operation manual, specific version of the GL software system, the embedded operation manual and more. 
 
@@ -507,20 +507,20 @@ The following procedure outlines the steps to manage the beep volume in the even
 
 1. From the main home page, press the hamburger button (1) in the status bar to access the system menu. Press **Configuration** (2), followed by **Set Sound** submenu (3).
 
-    ![Accessing sound setting options](https://bitbucket.org/repo/yRoG7Eb/images/3588522138-S1_7-step1.PNG)
+    ![Accessing sound setting options](https://espec.com/ewcimg/gl/figures/3588522138-S1_7-step1.PNG)
 
 2. By default, the Alarm volume and Warning volume are at maximum setting, as indicated by the volume slider bar.
 
-    ![Alarm and Warning beep level](https://bitbucket.org/repo/yRoG7Eb/images/1253536369-S1_7-step2-000.PNG)
+    ![Alarm and Warning beep level](https://espec.com/ewcimg/gl/figures/1253536369-S1_7-step2-000.PNG)
 
 3. To adjust the beep volume, change the volume level on the slider bar.
 4. To turn off the beep volume, either press the speaker icon (1) or set the volume level on the slider bar to its minimum setting (2). 
 
-    ![Beep volume adjustment](https://bitbucket.org/repo/yRoG7Eb/images/2697260505-S1_7-step4a.PNG)
+    ![Beep volume adjustment](https://espec.com/ewcimg/gl/figures/2697260505-S1_7-step4a.PNG)
 
 5. Press the Save button (3) to save the setting. To cancel the setting, press the Back button (4) and press Yes to confirm the cancel.
 
-    ![Save the beep volume setting](https://bitbucket.org/repo/yRoG7Eb/images/4264269375-S1_7-step5a.PNG)
+    ![Save the beep volume setting](https://espec.com/ewcimg/gl/figures/4264269375-S1_7-step5a.PNG)
 
 | CAUTION |
 |---------|
@@ -536,7 +536,7 @@ The **Set Protection** page allows the operator to enable/disable the HMI autolo
 
 These two options are configurable on the HMI display as depicted in the following figure. 
 
-![Set Protection page with options to enable or disable remote access](https://bitbucket.org/repo/yRoG7Eb/images/2021071933-S6_5-set-protection-001a.png)
+![Set Protection page with options to enable or disable remote access](https://espec.com/ewcimg/gl/figures/2021071933-S6_5-set-protection-001a.png)
 
 | No. | Description |
 |---|----------------------------------------|
@@ -547,7 +547,7 @@ These two options are configurable on the HMI display as depicted in the followi
 
 **_Note:_** Configuration options No. 1, 3 and 4 must be performed directly on the HMI. The following figure depicts the **Set Protection** page when accessed via a Web browser. 
 
-![GL controller UI on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/3007255201-S6_5-set-protection-web-002.png)
+![GL controller UI on a Web browser](https://espec.com/ewcimg/gl/figures/3007255201-S6_5-set-protection-web-002.png)
 
 The following sections provide a quick way to enable (or disable) the remote communication (via TCP/IP or serial) and remote access via a Web browser running on a PC or a handheld device on the local network. For complete operation of the **Set Protection** page, refer to Section 6.5.      
 
@@ -560,15 +560,15 @@ TCP/IP is the default communication protocol used by the GL controller. It offer
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://bitbucket.org/repo/yRoG7Eb/images/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://bitbucket.org/repo/yRoG7Eb/images/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
 
 3. Press the **Monitor and Control** button in the Remote TCP/IP Communication field (see arrow) 
 
-    ![Enabling remote TCP/IP communication](https://bitbucket.org/repo/yRoG7Eb/images/936457416-SN2_10_1-step4-001a.png)
+    ![Enabling remote TCP/IP communication](https://espec.com/ewcimg/gl/figures/936457416-SN2_10_1-step4-001a.png)
 
 Refer to Section 7.1.6 on how to use remote TCP/IP communication via an SSH terminal emulator, called PuTTY. 
 
@@ -583,15 +583,15 @@ The following procedure provides steps to enable local network remote access suc
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press the **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://bitbucket.org/repo/yRoG7Eb/images/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://bitbucket.org/repo/yRoG7Eb/images/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
 
 3. Press the **HTTP/HTTPS Access** button (see arrow), followed by **Yes** to confirm the action.
 
-    ![Enabling local network remote access on GL controller](https://bitbucket.org/repo/yRoG7Eb/images/3200028559-SN2_10_2-step3-001a.png)
+    ![Enabling local network remote access on GL controller](https://espec.com/ewcimg/gl/figures/3200028559-SN2_10_2-step3-001a.png)
 
 4. The GL controller system will reboot to apply the setting. 
 
@@ -613,11 +613,11 @@ Here are two examples of GL controller UI on Google Chrome accessed via its IP a
 
 GL Controller System accessed and displayed via its IP address:
 
-![GL controller on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/2508351595-SN2_10_2-web-access-example1a.png)
+![GL controller on a Web browser](https://espec.com/ewcimg/gl/figures/2508351595-SN2_10_2-web-access-example1a.png)
 
 GL Controller System accessed and displayed via its Hostname:
 
-![GL controller on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/1183325582-SN2_10_2-web-access-example2a.png)
+![GL controller on a Web browser](https://espec.com/ewcimg/gl/figures/1183325582-SN2_10_2-web-access-example2a.png)
 
 ## 2.11 Account Recovery E-mail
 
@@ -635,21 +635,21 @@ This section outlines steps to set up an e-mail account recovery.
 
 2. Log out of localhost by pressing the user localhost icon (see arrow) followed by the **Log Out** button (see arrow).
 
-    ![Logging out of the localhost account](https://bitbucket.org/repo/yRoG7Eb/images/4222829398-S2_11_1-step2-logout-localhost-001a.png)
+    ![Logging out of the localhost account](https://espec.com/ewcimg/gl/figures/4222829398-S2_11_1-step2-logout-localhost-001a.png)
 
 3. Enable the floating keyboard; see Section 2.4.4. 
 
 4. Log in to the admin account using admin credentials, followed by the **Submit** button (see arrow). Refer to Section 2.6.3 for details.  
 
-    ![Logging in to admin account](https://bitbucket.org/repo/yRoG7Eb/images/579487506-S2_11_1-step4-logging-into_admin-001a.png)
+    ![Logging in to admin account](https://espec.com/ewcimg/gl/figures/579487506-S2_11_1-step4-logging-into_admin-001a.png)
 
 5. Access the hamburger button in the status bar (see callout 1), select Configuration (see callout 2), followed by Email (see callout 3). _**Note:** Another way to access Email page is from the home page **Setup** button or the **Setup** menu, then select Configuration and Email._ Our approach here is more direct.
 
-    ![Accessing the Email setup page](https://bitbucket.org/repo/yRoG7Eb/images/1911056020-S2_11_1-step5-system-menu-001ab.png)
+    ![Accessing the Email setup page](https://espec.com/ewcimg/gl/figures/1911056020-S2_11_1-step5-system-menu-001ab.png)
 
 6. To set up admin account recovery, enter your e-mail address in the **Account Recovery E-Mail** field (see top-right arrow). To set alarm alert via e-mail, enter the recipient e-mail address in the **Alarm Recipients** field (see bottom-right arrow). Additional recipient e-mails may be added using the **Add** button.    
 
-    ![Entering e-mail address for admin account recovery](https://bitbucket.org/repo/yRoG7Eb/images/3932164582-S2_11_1-step6-email-setting-001a.png)
+    ![Entering e-mail address for admin account recovery](https://espec.com/ewcimg/gl/figures/3932164582-S2_11_1-step6-email-setting-001a.png)
 
 7. If the GL system is connected the your main network which has access to the Internet, an e-mail test can be done by applying the e-mail button in the bottom of the menu bar (see arrow). If e-mail settings are all correct, apply the **Save** button to save the setting. **_Note:_** *To cancel the Email setup procedure, apply the back-arrow button in the menu bar.* 
 
@@ -664,11 +664,11 @@ This section outlines the steps to recover the admin account and password. It sh
 1. Follow the procedure in Section 2.11.1, Step 1 through Step 3.   
 2. Enter the admin username (admin), then press the **Admin Account Recovery** button (see arrow). 
 
-    ![Accessing the account recovery page](https://bitbucket.org/repo/yRoG7Eb/images/1890319025-S2_11_2-step2-001a.png) 
+    ![Accessing the account recovery page](https://espec.com/ewcimg/gl/figures/1890319025-S2_11_2-step2-001a.png) 
 
 3. (a) If you have set up an account recovery in Section 2.11.1 with your e-mail address, and your GL system is connected to the main network, select the **Send Recovery E-Mail** button (see callout 1). A link to reset the admin account is sent to your e-mail account; open the e-mail and click on the link to access the GL system and set the admin password. (b) If you did not set up an account recovery in Section 2.11.1, copy the contents in the **Message** box (see callout 2) and compose an e-mail based on the given instruction for **To** and **Subject**, ESPEC will respond with a link to access your GL system. (c) Or, with your smartphone, you can use the QR code (see callout 3) to send a message to ESPEC for account recovery. 
       
-    ![Resetting the admin account based on the three options available to you](https://bitbucket.org/repo/yRoG7Eb/images/2696323673-S2_11_2-step3-reset-admin-account-002a.png)
+    ![Resetting the admin account based on the three options available to you](https://espec.com/ewcimg/gl/figures/2696323673-S2_11_2-step3-reset-admin-account-002a.png)
 
 ## 2.12 Language Selection
 
@@ -676,7 +676,7 @@ The GL controller supports multiple languages. The following list outlines the d
 
 The default language is English. The list of available and supported languages on the GL controller system is under the **Set Language** submenu, as depicted in the following figure: **Setup** -> **Configuration** -> **Set Language**. 
 
-![A list of available and supported language on GL controller system](https://bitbucket.org/repo/yRoG7Eb/images/380079532-S2_12-language-selection-001.png)
+![A list of available and supported language on GL controller system](https://espec.com/ewcimg/gl/figures/380079532-S2_12-language-selection-001.png)
 
 This section outlines the procedure to set and select a desired language for the GL controller user interface. Language selection can be set under any user account. 
 
@@ -684,7 +684,7 @@ This section outlines the procedure to set and select a desired language for the
 
 1. Press the **Set Language** button in the home page (see arrow). 
 
-     ![Accessing the Set Language page](https://bitbucket.org/repo/yRoG7Eb/images/602983469-S2_12-step1-Set-Language-button-001a.png)
+     ![Accessing the Set Language page](https://espec.com/ewcimg/gl/figures/602983469-S2_12-step1-Set-Language-button-001a.png)
 
 2. Select the desired language from the list (in the **Set Language** page). 
 
@@ -702,7 +702,7 @@ This section outlines the procedure to set and select a desired language for the
 
 1. Press the hamburger button (see callout 1); select **Configuration** (callout 2), followed by **Set Language** (callout 3)
 
-    ![Accessing Set Language under the system menu](https://bitbucket.org/repo/yRoG7Eb/images/2719949474-S2_12-procedure3a.png)
+    ![Accessing Set Language under the system menu](https://espec.com/ewcimg/gl/figures/2719949474-S2_12-procedure3a.png)
 
 2. Select the desired language from the list (in the **Set Language** page).
 
@@ -726,38 +726,38 @@ The refrigeration capacity is controlled automatically so that it is optimally c
 
 The following procedure outlines the steps to set refrigeration in Auto mode. The procedure assumes that the chamber has already been turned On. If not, set the main power breaker in the ON position. Within a minute, the display on the HMI will come on. The system automatically logs in using the default user account (localhost) to operate the chamber. 
 
-![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/3074297625-S6_2_2-p1-step1.PNG)
+![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/3074297625-S6_2_2-p1-step1.PNG)
 
 
 **_Procedure_**:
 
 1. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Set Mode** (3) to access the **Set Mode** page. 
 
-    ![Enable the floating keyboard in the system menu](https://bitbucket.org/repo/yRoG7Eb/images/764530790-S3_2-step2.PNG)
+    ![Enable the floating keyboard in the system menu](https://espec.com/ewcimg/gl/figures/764530790-S3_2-step2.PNG)
 
 2. Press **Constant 1** in the title bar to access **Constant 1** configuration page. Three constant modes (No. 1, 2, and 3) are available for configuration and operation. While Constant 1 is selected for configuration, the following procedure applies to any of them. 
 
-    ![Select and configure Constant 1 Mode](https://bitbucket.org/repo/yRoG7Eb/images/917521979-S6_2_2-p1-step4a.PNG)
+    ![Select and configure Constant 1 Mode](https://espec.com/ewcimg/gl/figures/917521979-S6_2_2-p1-step4a.PNG)
 
 3. Configuration options are spread over in two pages, as depicted in the figure, to allow configuration for all options, such as Set Point, High & Low Limits, Time Signals and Product Temperature Control (if available). To set Time Signals and Product Temperature Control options, select page 2.    
 
-    ![Constant 1 configuration options](https://bitbucket.org/repo/yRoG7Eb/images/2211636124-S6_2_2-p1-step5.PNG)
+    ![Constant 1 configuration options](https://espec.com/ewcimg/gl/figures/2211636124-S6_2_2-p1-step5.PNG)
 
 4. Press the set point field of temperature (see arrow). Adjust the set point value of temperature in the keypad. Press the check button to apply the input value; or press anywhere outside of the keypad to close it and apply the setting. Set values take effect immediately after the check button is applied and the keypad closes.    
 
-    ![Adjust temperature set point value](https://bitbucket.org/repo/yRoG7Eb/images/41414174-S6_3_step6-001b.PNG)
+    ![Adjust temperature set point value](https://espec.com/ewcimg/gl/figures/41414174-S6_3_step6-001b.PNG)
 
 5. Humidity control can be turned ON/OFF as needed. When the Off button is unlit (black), humidity is OFF. To turn on humidity, press the On button. Press the set point field of humidity (see arrow) to adjust the set point value via the keypad. Press the check button in the keypad to apply the input value. Set values take effect immediately after the check button is applied and the keypad closes.
 
-    ![Setting humidity set point](https://bitbucket.org/repo/yRoG7Eb/images/1582714919-S5_8_3-step7b.PNG)
+    ![Setting humidity set point](https://espec.com/ewcimg/gl/figures/1582714919-S5_8_3-step7b.PNG)
 
 6. As depicted in the figure, refrigeration capacity is available in auto and manual (off, 25%, 50%, 75% and 100%). Default setting is in auto (see arrow). To select between the manual capacity, press the desired refrigeration capacity. The selected option will lit and take effect immediately. 
 
-    ![Set refrigeration to Auto](https://bitbucket.org/repo/yRoG7Eb/images/2003532222-S6_5_1-step4a.PNG)
+    ![Set refrigeration to Auto](https://espec.com/ewcimg/gl/figures/2003532222-S6_5_1-step4a.PNG)
 
 7. When finished setting temperature (and humidity), press the Operation Mode in the Menu bar (1) or press an area near or on the Standby in the status bar (2) to start **Constant 1** mode.  
 
-    ![Returning to the Operation Mode page](https://bitbucket.org/repo/yRoG7Eb/images/1669112367-S6_3-step8-000a.PNG)
+    ![Returning to the Operation Mode page](https://espec.com/ewcimg/gl/figures/1669112367-S6_3-step8-000a.PNG)
 
 
 ## 3.2 Manual Draining/Refill of Humidity Pan 
@@ -772,13 +772,13 @@ The following function diagrams explain the behavior and operation of humidity. 
 
 The following diagram depicts the behavior of humidity control when the temperature in the test area is higher than the temperature set point.
 
-![Example 1: Humidification delay control.](https://bitbucket.org/repo/yRoG7Eb/images/1910060217-S2_3-fig-ex1.PNG)
+![Example 1: Humidification delay control.](https://espec.com/ewcimg/gl/figures/1910060217-S2_3-fig-ex1.PNG)
 
 ### 3.3.2 Example 2
 
 The following diagram depicts the behavior of humidity control when the temperature in the test area is lower than the temperature set point. 
 
-![Example 2: Humidification delay control.](https://bitbucket.org/repo/yRoG7Eb/images/4227507477-S2_3-fig-ex2.PNG)
+![Example 2: Humidification delay control.](https://espec.com/ewcimg/gl/figures/4227507477-S2_3-fig-ex2.PNG)
 
 | **Reference**|
 |--------------|
@@ -796,7 +796,7 @@ This chapter focuses on the constant mode operation. It discusses the method of 
 
 A constant value operation is a method of keeping temperature and humidity in the test area at constant values throughout the operation. Since the operation is performed in constant values for set points, it is called the _**constant value operation**_. The following graph depicts an operation at constant temperature of 30 &deg;C. 
 
-![Graph of constant value operation](https://bitbucket.org/repo/yRoG7Eb/images/1695782616-S3_1-const-temp-op-01.PNG)
+![Graph of constant value operation](https://espec.com/ewcimg/gl/figures/1695782616-S3_1-const-temp-op-01.PNG)
 
 ## 4.2 Constant Temperature (& Humidity) Setting
 
@@ -809,27 +809,27 @@ The following procedure outlines the step for setting up Constant 1 with tempera
 
 1. If the GL controller system is already on, proceed to Step 2. From a cold start, set the main power breaker in the ON position. Within a minute, the touch-screen display will come on. The system automatically logs in using the default localhost user account to operate the chamber.  
 
-    ![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/3074297625-S6_2_2-p1-step1.PNG)
+    ![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/3074297625-S6_2_2-p1-step1.PNG)
 
 2. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Set Mode** (3) to access the **Set Mode** menu. 
 
-    ![Enable the floating keyboard in the system menu](https://bitbucket.org/repo/yRoG7Eb/images/764530790-S3_2-step2.PNG)
+    ![Enable the floating keyboard in the system menu](https://espec.com/ewcimg/gl/figures/764530790-S3_2-step2.PNG)
 
 3. Press **Constant 1** in the title bar to access **Constant 1** configuration page (see arrow). Three constant modes (No. 1, 2, and 3) are available for configuration and operation. 
 
-    ![Select and configure Constant 1 Mode](https://bitbucket.org/repo/yRoG7Eb/images/2344501277-S3_2-step3-002a.PNG)
+    ![Select and configure Constant 1 Mode](https://espec.com/ewcimg/gl/figures/2344501277-S3_2-step3-002a.PNG)
 
 4. Under the **Set Point** panel, configuration options are available for Temperature, Humidity and Refrigeration, followed by **Time Signals**, **Product Temperature Control** (if available) and **High & Low Limits** panels through this scrollable page.    
 
-    ![Constant 1 configuration options](https://bitbucket.org/repo/yRoG7Eb/images/252542159-S3_2-step4-002.PNG)
+    ![Constant 1 configuration options](https://espec.com/ewcimg/gl/figures/252542159-S3_2-step4-002.PNG)
 
 5. To set new temperature set point, press the set point field (see arrow). Adjust the set point value in the keypad. Press the check button (or anywhere outside the keypad) to apply the input value. Set temperature mode by selecting Product or Air (See arrow).     
 
-    ![Adjust temperature set point value](https://bitbucket.org/repo/yRoG7Eb/images/1731941424-S3_2-step5-002-1a.PNG)
+    ![Adjust temperature set point value](https://espec.com/ewcimg/gl/figures/1731941424-S3_2-step5-002-1a.PNG)
 
 6. Humidity control can be turned On/Off as needed. The set point can only be adjusted when humidity is On. When the Off button is unlit (black), humidity is Off. Press the On button (see arrow) to turn it on. Press the set point field (see arrow) to adjust the set point value via the keypad. 
 
-    ![Setting humidity set point](https://bitbucket.org/repo/yRoG7Eb/images/2996209063-S3_2-step6-002a.PNG)
+    ![Setting humidity set point](https://espec.com/ewcimg/gl/figures/2996209063-S3_2-step6-002a.PNG)
 
 ## 4.3 Refrigeration Setting 
 
@@ -840,7 +840,7 @@ In default setting, refrigeration is controlled automatically. This default sett
 
 1. The **Set Point** panel in the figure (below) shows the refrigeration set in Auto mode. 
 
-    ![Refrigeration settings](https://bitbucket.org/repo/yRoG7Eb/images/3555960265-S3_3-step1-001a.PNG)
+    ![Refrigeration settings](https://espec.com/ewcimg/gl/figures/3555960265-S3_3-step1-001a.PNG)
 
 2. To control the refrigeration system manually, select the manual cooling output percentage 25%, 50%, 75% or 100%. Set value takes effect immediately after selection.    
 
@@ -855,7 +855,7 @@ In default setting, refrigeration is controlled automatically. This default sett
 
 The values set with Absolute High and Absolute Low (Abs High and Abs Low) form the range in which temperature and humidity set point can be entered in Constant Setup or Program Setup. These two values set the extreme high and extreme low set points in a chamber operation. Should a temperature in test area rise above the Abs High set point, alarm will be tripped. The same is true if it goes below the Abs Low set point. The following diagram depicts the behavior of these two situations. 
 
-![High/Low limit setup condition](https://bitbucket.org/repo/yRoG7Eb/images/1025545634-S3_4-HL-graph.PNG)
+![High/Low limit setup condition](https://espec.com/ewcimg/gl/figures/1025545634-S3_4-HL-graph.PNG)
 
 Two different scenarios are described as follows. 
 
@@ -875,15 +875,15 @@ The following procedure outlines the steps to adjust Abs High, Abs Low and Upper
 1. Confirm that the floating keyboard has been enabled. Refer to Section 2.4.4.
 2. From within the main home page, press the **Set Mode** button and press **Constant 1** title bar to open its configuration page (see arrow). 
 
-    ![Constant 1 configuration page](https://bitbucket.org/repo/yRoG7Eb/images/1005458508-S3_4a-step2-000a.PNG)
+    ![Constant 1 configuration page](https://espec.com/ewcimg/gl/figures/1005458508-S3_4a-step2-000a.PNG)
 
 3. Press the **Abs. High** value field to bring up the numeric input keypad.
 
-    ![Adjusting Abs. High, Abs. Low temperature/humidity](https://bitbucket.org/repo/yRoG7Eb/images/468327071-S3_4-step3-002a.PNG)
+    ![Adjusting Abs. High, Abs. Low temperature/humidity](https://espec.com/ewcimg/gl/figures/468327071-S3_4-step3-002a.PNG)
 
 4. Enter a new temperature value on the keypad, taking note of the high and low limits. Press the check button to apply the new setting. To cancel the procedure, press the X button. Repeat the same procedure for the upper/lower deviation or humidity setting. 
 
-    ![Enter new temperature setting](https://bitbucket.org/repo/yRoG7Eb/images/1648987967-S3_4-step4-002a.PNG)
+    ![Enter new temperature setting](https://espec.com/ewcimg/gl/figures/1648987967-S3_4-step4-002a.PNG)
 
 ## 4.5 Time Signals 
 
@@ -893,11 +893,11 @@ Two time signals are offered in the standard model. Additional time signals (3 t
 
 **Example 1:** Time signal options using default names. 
 
-![Chamber with eight (8) time signal options](https://bitbucket.org/repo/yRoG7Eb/images/1592840808-S3_5-TS-example-001.PNG)
+![Chamber with eight (8) time signal options](https://espec.com/ewcimg/gl/figures/1592840808-S3_5-TS-example-001.PNG)
 
 **Example 2:** Time signal options using default and custom names 
 
-![Chamber with ten (10) time signal options](https://bitbucket.org/repo/yRoG7Eb/images/3237501349-S3_5-TS-example-002.PNG)
+![Chamber with ten (10) time signal options](https://espec.com/ewcimg/gl/figures/3237501349-S3_5-TS-example-002.PNG)
 
 Time Signal naming is configured under the **Configuration** page of the **Setup** menu. The following procedure outlines the steps to set time signals and customize their names. 
 
@@ -906,27 +906,27 @@ Time Signal naming is configured under the **Configuration** page of the **Setup
 
 1. If the GL controller system is already on and its touchscreen is in sleep mode, tab your finger on the touchscreen and proceed to Step 2. From a cold start, set the main power breaker in the ON position. Within a minute, the touch-screen display will come on. The system automatically logs in using the default localhost user account to operate the chamber.  
 
-    ![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/3074297625-S6_2_2-p1-step1.PNG)
+    ![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/3074297625-S6_2_2-p1-step1.PNG)
 
 2. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Configuration** (3); then press **Time Signal Names** (4). 
 
-    ![Accessing Time Signal Setting](https://bitbucket.org/repo/yRoG7Eb/images/1569113829-S3_5-step3-000b.PNG)
+    ![Accessing Time Signal Setting](https://espec.com/ewcimg/gl/figures/1569113829-S3_5-step3-000b.PNG)
 
 3. To customize the name of Time Signal 1, press the Full name field (1). Enter a new name using the pop-up input keyboard (2). *Note: If the input keyboard does not pop up, it has not been enabled; go back to Step 2.* Press the Check button (3) to apply the setting. Press the Save button (4) to save the setting. Or, press the Back button (5) to cancel the setting (and press Yes to confirm the action).     
 
-    ![Customize Time Signal names](https://bitbucket.org/repo/yRoG7Eb/images/3757672429-S3_5-step3-TS-000b.PNG)
+    ![Customize Time Signal names](https://espec.com/ewcimg/gl/figures/3757672429-S3_5-step3-TS-000b.PNG)
 
 4. Short name (second column) and On/Off buttons (third and fourth columns) can also take descriptive names.
 
-    ![Renaming Time signal 1](https://bitbucket.org/repo/yRoG7Eb/images/2218355775-S3_5-step4-TS-rename.PNG)
+    ![Renaming Time signal 1](https://espec.com/ewcimg/gl/figures/2218355775-S3_5-step4-TS-rename.PNG)
 
 5. Time signal can be operated via the On/Off button. This operation can be set using the On/Off button in the Constant configuration page (Constant 1 setting is depicted in the figure below). In Program mode, time signal is identified by its number (discussed in Chapter 5). As shown below, Time Signal 1 (now called _**Control Ext1**_) is in the OFF position. To turn it on, press the **RUNNING** button. 
 
-    ![Enabling Time Signal operation](https://bitbucket.org/repo/yRoG7Eb/images/1843822913-S3_5-step5-002a.PNG)
+    ![Enabling Time Signal operation](https://espec.com/ewcimg/gl/figures/1843822913-S3_5-step5-002a.PNG)
 
 6. The Full name of a time signal will appear in the standard display area during a Constant or Program operating mode as depicted in the figure. 
 
-    ![How time signal is displayed during an chamber operation](https://bitbucket.org/repo/yRoG7Eb/images/3939821181-S3_5-step6-001a.PNG)
+    ![How time signal is displayed during an chamber operation](https://espec.com/ewcimg/gl/figures/3939821181-S3_5-step6-001a.PNG)
 
 
 ## 4.6 Constant Name 
@@ -938,15 +938,15 @@ The default name of Constant 1 is **constant_1**. This name can be changed to so
 
 1. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Set Mode** (3) to access the **Set Mode** page. 
 
-    ![Enable the floating keyboard in the system menu](https://bitbucket.org/repo/yRoG7Eb/images/764530790-S3_2-step2.PNG)
+    ![Enable the floating keyboard in the system menu](https://espec.com/ewcimg/gl/figures/764530790-S3_2-step2.PNG)
 
 2. Press **Constant 1** in the title bar (see arrow) to access **Constant 1** configuration page. 
 
-    ![Select and configure Constant 1 Mode](https://bitbucket.org/repo/yRoG7Eb/images/244552609-S3_6-step2-accessing-const1-000a.PNG)
+    ![Select and configure Constant 1 Mode](https://espec.com/ewcimg/gl/figures/244552609-S3_6-step2-accessing-const1-000a.PNG)
 
 3. Press the constant name field (1), edit the name using the pop-up keyboard (2) and press the check button (3) to apply the setting. The new name takes effect immediately. 
 
-    ![Renaming Constant 1](https://bitbucket.org/repo/yRoG7Eb/images/136012415-S3_5-step3-002a.PNG)
+    ![Renaming Constant 1](https://espec.com/ewcimg/gl/figures/136012415-S3_5-step3-002a.PNG)
 
 4. The same procedure applies to **Constant 2** and **Constant 3**.
 
@@ -980,19 +980,19 @@ The following procedure outlines the steps to adjust Product Temperature Control
 1. Confirm that the floating keyboard has been enabled. Refer to Section 2.4.4.
 2. From within the main home page, press the **Set Mode** button and press **Constant 1** title bar to open its configuration page (see arrow). 
 
-    ![Constant 1 configuration page](https://bitbucket.org/repo/yRoG7Eb/images/382946587-S3_7-step2-002a.PNG)
+    ![Constant 1 configuration page](https://espec.com/ewcimg/gl/figures/382946587-S3_7-step2-002a.PNG)
 
 3. Press the **Product** button to turn on Product Temperature control (see arrow). With the **Product** option set to ON (button lit), the system performs product temperature control. With the **Product** option set to OFF (button unlit), the system does not perform product temperature control.
 
-    ![Enabling product temperature control feature](https://bitbucket.org/repo/yRoG7Eb/images/21606746-S3_7-step3-002a.PNG)
+    ![Enabling product temperature control feature](https://espec.com/ewcimg/gl/figures/21606746-S3_7-step3-002a.PNG)
 
 4. Scroll up the page and press the **Upper Dev.** value field to bring up the numeric input keypad.
 
-    ![Accessing PTCON Upper/Lower  Dev.](https://bitbucket.org/repo/yRoG7Eb/images/33917969-S3_7-step4-002a.PNG)
+    ![Accessing PTCON Upper/Lower  Dev.](https://espec.com/ewcimg/gl/figures/33917969-S3_7-step4-002a.PNG)
 
 5. Enter upper deviation value on the keypad, taking note of the high and low limits. *Note: The system ignores any value higher or lower than the required range.* Press the check button (or anywhere outside of the keypad) to apply the new setting. New value takes effect immediately. 
 
-    ![Enter new temperature setting](https://bitbucket.org/repo/yRoG7Eb/images/3799326284-S3_7-step5-002a.PNG)
+    ![Enter new temperature setting](https://espec.com/ewcimg/gl/figures/3799326284-S3_7-step5-002a.PNG)
 
 6. Repeat the process for the **Lower Dev.** option. The X button on the keypad can be used to cancel the configuration.
 
@@ -1027,11 +1027,11 @@ The following procedure outlines the steps to start a constant operation mode fo
 
 1. From within the main home page, press the **Operation Mode** menu (1) or button (2). Refer to Section 2.3.2 for details.  
 
-    ![Accessing Constant Operation Mode](https://bitbucket.org/repo/yRoG7Eb/images/4158085756-S3_8_1-step1-main-home-page.PNG)
+    ![Accessing Constant Operation Mode](https://espec.com/ewcimg/gl/figures/4158085756-S3_8_1-step1-main-home-page.PNG)
 
 2. Check the set points (Temperature, Humidity) displayed in the panel of **Constant 1** (see arrow). **_Note:_** To check other options, it may require accessing the **Constant 1** setup page. 
 
-    ![Checking Constant 1 set point values](https://bitbucket.org/repo/yRoG7Eb/images/1211506617-S3_8_1a-step1-000a.PNG)
+    ![Checking Constant 1 set point values](https://espec.com/ewcimg/gl/figures/1211506617-S3_8_1a-step1-000a.PNG)
 
 3. Press the **Constant 1** panel and press Yes in the Attention box to confirm the action to start the operation. 
 
@@ -1044,11 +1044,11 @@ The following procedure outlines the steps to stop a constant operation mode for
 
 1. From within the main home page, press the **Operation Mode** menu (1) or button (2). Refer to Section 2.3.2 for details. 
 
-    ![Accessing the Operation Mode page](https://bitbucket.org/repo/yRoG7Eb/images/4273468635-S3_8_2-step1.PNG)    
+    ![Accessing the Operation Mode page](https://espec.com/ewcimg/gl/figures/4273468635-S3_8_2-step1.PNG)    
 
 2. Press the **Stop** button (1) or **Constant 1** panel (2), then press Yes in the Attention box (3) to confirm the action. 
 
-    ![Stopping Constant 1 Operation Mode](https://bitbucket.org/repo/yRoG7Eb/images/2158917054-S3_8_2a-step2-stop-0002a.PNG)
+    ![Stopping Constant 1 Operation Mode](https://espec.com/ewcimg/gl/figures/2158917054-S3_8_2a-step2-stop-0002a.PNG)
 
 3. **Constant 1** mode is terminated and the system returns to a standby mode.  
 4. To save energy, turn off the circuit breaker when the equipment will not be used for a long time. If the circuit breaker remains in the ON position, the heater that warms up the refrigerator also remains energized.
@@ -1067,7 +1067,7 @@ Chamber operating mode is displayed in the middle of the status bar at all time.
 
 Detailed information of **Constant 2** (i.e., current operating mode) is displayed in the Standard Display area indicated by labels 1, 2 and 3 (in the figure). Their descriptions are listed in the following table. Refrigeration and time signals can be controlled during operation under the setup page of **Constant 2**.
 
-![Information of Temp/Humi for Constant 2 in Home page](https://bitbucket.org/repo/yRoG7Eb/images/1758750591-S3_9A-homepage-001a.PNG)
+![Information of Temp/Humi for Constant 2 in Home page](https://espec.com/ewcimg/gl/figures/1758750591-S3_9A-homepage-001a.PNG)
 
 | No. | Description |
 |---|----------------------------------------|
@@ -1083,11 +1083,11 @@ Starting with Page 1, the display focuses on the main information of the operati
 
 **Monitor Page 1**: Standby Mode
 
-![Monitor Page 1: Information page of Standby mode](https://bitbucket.org/repo/yRoG7Eb/images/2518384625-S4_9_2-page1-stdby-001a.PNG)
+![Monitor Page 1: Information page of Standby mode](https://espec.com/ewcimg/gl/figures/2518384625-S4_9_2-page1-stdby-001a.PNG)
 
 **Monitor Page 1**: Constant Mode
 
-![Monitor Page 1: Information page of Constant mode](https://bitbucket.org/repo/yRoG7Eb/images/267390292-S4_9_2-page1-const-001a.PNG)
+![Monitor Page 1: Information page of Constant mode](https://espec.com/ewcimg/gl/figures/267390292-S4_9_2-page1-const-001a.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -1100,11 +1100,11 @@ Page 2 of **Monitor** displays details of Time Signal outputs and operating stat
 
 **Monitor, Page 2:** Standby Mode 
 
-![Monitor Page 2, displaying information of Standby mode](https://bitbucket.org/repo/yRoG7Eb/images/3369992751-S3_9_3-standby-page2aaa.PNG)
+![Monitor Page 2, displaying information of Standby mode](https://espec.com/ewcimg/gl/figures/3369992751-S3_9_3-standby-page2aaa.PNG)
 
 **Monitor, Page 2:** Constant Mode 
 
-![Monitor Page 2, displaying information of Constant mode](https://bitbucket.org/repo/yRoG7Eb/images/1705672758-S3_9_3-const-page2-001a.PNG)
+![Monitor Page 2, displaying information of Constant mode](https://espec.com/ewcimg/gl/figures/1705672758-S3_9_3-const-page2-001a.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -1119,7 +1119,7 @@ Page 3 of **Monitor** displays details of chamber operating mode: Standby, Const
 
 **Monitor (page3):** Standby Mode
 
-![Detailed page of operating mode](https://bitbucket.org/repo/yRoG7Eb/images/2240131210-S3_9_4-fig-stdby-000aaa.PNG)
+![Detailed page of operating mode](https://espec.com/ewcimg/gl/figures/2240131210-S3_9_4-fig-stdby-000aaa.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -1130,7 +1130,7 @@ Page 3 of **Monitor** displays details of chamber operating mode: Standby, Const
 
 **Constant Mode:** The constant mode page.  
 
-![Details page of Constant Mode](https://bitbucket.org/repo/yRoG7Eb/images/906783355-S3_9_4-fig-const-000aa.PNG)
+![Details page of Constant Mode](https://espec.com/ewcimg/gl/figures/906783355-S3_9_4-fig-const-000aa.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -1142,7 +1142,7 @@ Page 3 of **Monitor** displays details of chamber operating mode: Standby, Const
 
 Page 4 of **Monitor** displays a summary of the current operating mode. It lists all the parameters associated with the current operating mode, including control types and their status, such as temperature (On/Off), humidity (On/Off), time signals (On/Off), refrigeration system (On/Off), etc.    
 
-![Detailed summary of parameters of current Constant Mode](https://bitbucket.org/repo/yRoG7Eb/images/1714391146-S3_9_5-fig-detail-const-000.PNG)
+![Detailed summary of parameters of current Constant Mode](https://espec.com/ewcimg/gl/figures/1714391146-S3_9_5-fig-detail-const-000.PNG)
 
 ### 4.9.6 Monitor: Preview and Program Output
 
@@ -1152,13 +1152,13 @@ Page 5 of **Monitor** is reserved for displaying details of program output and i
 
 Page 6 of **Monitor**, called _**Trend Graph**_, displays detailed scatter plot of data collected from the chamber. This trend graph allows the operator to view a scatter plot of data collected during chamber operation. Data collection can occur in two distinct settings: **Always** and  **Running**. Default setting is **Always**, which means data will be collected during any operating mode. Section 6.3 ("Set Sampling") provides details of these settings.  
 
-![Trend graph of collected data](https://bitbucket.org/repo/yRoG7Eb/images/1180964563-S3_9_7-trend-graph-const-000.PNG)
+![Trend graph of collected data](https://espec.com/ewcimg/gl/figures/1180964563-S3_9_7-trend-graph-const-000.PNG)
 
 By default, the trend graph provides a scatter plot of data points collected during the last hour.  Various options of plot range of data accumulated more than one hour can be selected. Data points collected during operation are stored in the internal memory of the GL controller system; as a data log, it remains stored in internal memory regardless of a power outage or a system shutdown. Data can be downloaded (in whole or in portion) and stored on an external USB device (if connected) or on the local computer if the GL system was accessed remotely. 
 
 Trend graph is made up of different components, as depicted in the following figure. Trend graph in program mode displays similar components (discussed in Chapter 5). 
 
-![Trend graph showing plots of current data from the chamber](https://bitbucket.org/repo/yRoG7Eb/images/1729650781-S3_9_7-trend-graph-const-001a.PNG)
+![Trend graph showing plots of current data from the chamber](https://espec.com/ewcimg/gl/figures/1729650781-S3_9_7-trend-graph-const-001a.PNG)
 
 The nine (9) components called out in the trend graph (above) are described as follows:
 
@@ -1185,7 +1185,7 @@ The nine (9) components called out in the trend graph (above) are described as f
 
 The following is a detailed list of the **Manipulation Buttons**, item 2 in the previous figure (Section 4.9.7). 
 
-![Trend Graph manipulation buttons](https://bitbucket.org/repo/yRoG7Eb/images/3772339018-trend-graph-manip-buttons-001abc.PNG)
+![Trend Graph manipulation buttons](https://espec.com/ewcimg/gl/figures/3772339018-trend-graph-manip-buttons-001abc.PNG)
 
 1. **Auto Refresh**: This Auto Refresh button reconstructs the graph to include data points up to the current time.
 
@@ -1252,17 +1252,17 @@ The features and functionality of program operation are available in two modes i
 
 A program operation changes the settings of the temperature and humidity in the test area in accordance with the instructions and steps contained in the executed program. Instructions in the program control temperature and humidity operation based on the set or specified parameters. The following diagram depicts a sequence of control operation specified by the time, temperature, humidity and ramp for each step. 
 
-![Step-wise program operation](https://bitbucket.org/repo/yRoG7Eb/images/714097117-S4_1-fig-001a.PNG)
+![Step-wise program operation](https://espec.com/ewcimg/gl/figures/714097117-S4_1-fig-001a.PNG)
 
 ## 5.2 Program Setup Panel 
 
 The Program Setup panel is accessible via the **Set Mode** menu. The following figure depicts an empty Program Setup panel with no programs on the list. The panel sets a default program slot, with program number and name as **Program 1**, to start a new program. The plus symbol indicates the slot is available for creating (i.e., adding) a new program.    
 
-![Program Setup panel containing empty list](https://bitbucket.org/repo/yRoG7Eb/images/1416653409-S4_2-prog-setup-panel-001.PNG)
+![Program Setup panel containing empty list](https://espec.com/ewcimg/gl/figures/1416653409-S4_2-prog-setup-panel-001.PNG)
 
 The following figure depicts a Program Setup panel that contains programs on the list as well as empty ones (slot 3 and 5). 
 
-![Program Setup panel containing ](https://bitbucket.org/repo/yRoG7Eb/images/3235188799-S4_1_2-exiting-progs-on-list-001.PNG)
+![Program Setup panel containing ](https://espec.com/ewcimg/gl/figures/3235188799-S4_1_2-exiting-progs-on-list-001.PNG)
 
 Slots 1, 2 and 4 are being occupied by programs with names and number of steps displayed. Slots 3 and 5 are empty; hence, the plus symbols. The GL controller system automatically opens a new slot for the next program as soon as the current one is occupied by a program. However, if programs were initially created in sequential order from slot 1 to 4 (with slot 5 automatically open for the next program), and then a program in slot 3 is deleted, that slot remains open. A new program can be created to occupy slot 3 again. The reason slot 3 still remains open is because program **PAUL4** occupies slot 4, forcing slot 3 to stay on the list, for it was pre-allocated before slot 4. This design was carefully considered to prevent randomly reshuffling programs into different slots that might create confusion after deleting a program out of order. However, if **PAUL4** is deleted, then slots 4 and 5 will collapse, forcing only slot 3 to remain open for the next program.
 
@@ -1274,7 +1274,7 @@ There are only two options associated with creating a new program: (1) create a 
 
 The Program Setup panel has three tabs (or subpages) to provide programming features and options for the selected program, as depicted in the following figure. Their features are listed and described in the table that follows.  
 
-![Three tabs of the Program Setup panel](https://bitbucket.org/repo/yRoG7Eb/images/640037717-S4_2_2-prgm-setup-page-002c.PNG)
+![Three tabs of the Program Setup panel](https://espec.com/ewcimg/gl/figures/640037717-S4_2_2-prgm-setup-page-002c.PNG)
 
 | No. | Name      | Description  |
 |---|------------------|---------------------------------------------------|
@@ -1284,11 +1284,11 @@ The Program Setup panel has three tabs (or subpages) to provide programming feat
 
 **Step-Wise Programming**: A program can be put together by assembling instructions step by step. Parameters such as time, temperature/humidity, product temp control option, type of control mode (i.e., ramp, ramp rate or soak) can all be configured on the fly using the pop-up step panel that opens next to the selected step (see arrow). **_Note:_** The step panel (depicted in the following figure) is actually open and placed between the menu bar and Step 1; it is shown for illustration only. The next figure illustrates the actual layout of this pop-up panel. 
 
-![Creating program using step-wise option](https://bitbucket.org/repo/yRoG7Eb/images/2110777582-S5_3-fig2-001a.PNG)
+![Creating program using step-wise option](https://espec.com/ewcimg/gl/figures/2110777582-S5_3-fig2-001a.PNG)
 
 The following figure depicts the layout and components (and parameters) of the selected step for editing. 
 
-![Components of program step](https://bitbucket.org/repo/yRoG7Eb/images/3576817940-S5_3-step-wise-programming-001a.PNG)
+![Components of program step](https://espec.com/ewcimg/gl/figures/3576817940-S5_3-step-wise-programming-001a.PNG)
 
 | No. | Name      | Description  |
 |---|------------------|---------------------------------------------------|
@@ -1308,11 +1308,11 @@ The following figure depicts the layout and components (and parameters) of the s
 
 **Table-Wise Programming**: A program can be put together by filling in the value for each parameter (such as time, temperature, humidity) and selecting control mode such as product temp, ramp, soak, refrigeration, and time signals can all be selected and configured in one step via this method.
 
-![Creating program using table option](https://bitbucket.org/repo/yRoG7Eb/images/128661161-S4_2_2-create-prgm-table-wise-001a.PNG)
+![Creating program using table option](https://espec.com/ewcimg/gl/figures/128661161-S4_2_2-create-prgm-table-wise-001a.PNG)
 
 **Details**: Program operation modes and other parameters (such as program start conditions, end mode, etc.) can be configured in the **Details** tab. The upper and lower limits of the input range are determined by the temperature (and/or humidity) range of the equipment associated with the Abs.High and Abs.Low limits specified in this tab. Deviation High/Low values, as well as Deviation Soak Control (Dev.Soak Ctrl.) are configured here. Section 5.3.3 discusses these features in detail. 
 
-![Detail page of program creation](https://bitbucket.org/repo/yRoG7Eb/images/1432725829-S4_2_2-create-prgm-detail-wise-001a.PNG)
+![Detail page of program creation](https://espec.com/ewcimg/gl/figures/1432725829-S4_2_2-create-prgm-detail-wise-001a.PNG)
 
 ### 5.3.1 Step-Wise Programming
 
@@ -1326,11 +1326,11 @@ This section outlines the steps to create a program using the step-wise editor p
 2. Press **Set Mode** in the menu bar or the **Set Mode** button in the home page. 
 3. Press Program 1 slot (plus symbol), followed by the **Editor** button (pen icon) in the pop-up window. The X button can be used to cancel the action.
 
-    ![Open program editor](https://bitbucket.org/repo/yRoG7Eb/images/527372288-S5_3_1-step3-003a.PNG)
+    ![Open program editor](https://espec.com/ewcimg/gl/figures/527372288-S5_3_1-step3-003a.PNG)
 
 4. Press the body of Step 1 (see arrow). To cancel the current setting, press the X button. We outline from top to bottom on how to apply each parameter as follows. 
 
-    ![Edit step elemenets](https://bitbucket.org/repo/yRoG7Eb/images/103026662-S5_3_1-step4-002a.PNG)
+    ![Edit step elemenets](https://espec.com/ewcimg/gl/figures/103026662-S5_3_1-step4-002a.PNG)
 
     - **Temperature:** Enter the temperature set point. 
     - **Humidity:** Enable humidity using the **Enable** button (below the Humi set point field); then enter the set point value in the Humi field. **_Note:_** If humidity is not enabled, the numeric value in the Humi field does not take effect. A new numeric value can only be entered if the **Enable** button is activated. If **Ramp Ctrl** or **Soak Ctrl** (to be discussed below) is selected, humidity will be enabled.
@@ -1347,35 +1347,35 @@ This section outlines the steps to create a program using the step-wise editor p
 6. To quickly create an empty step, press the body of the next available step (plus symbol), followed by the checkmark button. 
 7. To edit an existing step (say, Step 2), press the body of the step (see arrow). Modify the contents of Step 2 in the step panel (see arrow). Press the **Details** button to adjust any configuration. Press the checkmark button to apply the new settings. Press the Save button (which becomes visible after closing the step panel with the checkmark) to save the program. 
 
-    ![Editing existing steps](https://bitbucket.org/repo/yRoG7Eb/images/634398287-S5_3_1-step7-003a.PNG)
+    ![Editing existing steps](https://espec.com/ewcimg/gl/figures/634398287-S5_3_1-step7-003a.PNG)
 
 8. To traverse between existing steps within the program, with Step 2 selected as the starting point (see arrow), press the left-arrow button (see arrow) or the right-arrow button (see arrow). Press the checkmark followed by the save button to save the new setting. 
 
-    ![Traversing between existing steps](https://bitbucket.org/repo/yRoG7Eb/images/3726944312-S5_3_1-step8-001a.PNG)
+    ![Traversing between existing steps](https://espec.com/ewcimg/gl/figures/3726944312-S5_3_1-step8-001a.PNG)
 
 9. A selected step may be moved backward or forward using the **Move Before** (<) or **Move After** (>) button. Press the Step 2 header (see arrow), then press the **Move Before** button to move Step 2 to before Step 1. As a result, the locations of Step 1 and Step 2 are swapped. To move Step 2 to the position after Step 3, press the Step 2 header (see arrow), then press the **Move After** button. As a result, the locations of Step 2 and Step 3 are swapped.
 
-    ![Relocating a selected step](https://bitbucket.org/repo/yRoG7Eb/images/2445926883-S4_3_1-step9-001a.PNG)
+    ![Relocating a selected step](https://espec.com/ewcimg/gl/figures/2445926883-S4_3_1-step9-001a.PNG)
     
 10. To insert a step before or after Step 2, press the Step 2 header (see arrow), then press the **Insert Step Before** or **Insert Step After** button to insert a new step in the desired location. The **Delete Step(s)** button can be used to delete the selected step (Step 2, in this case).   
 
-    ![Inserting a step between existing steps](https://bitbucket.org/repo/yRoG7Eb/images/2445926883-S4_3_1-step9-001a.PNG)
+    ![Inserting a step between existing steps](https://espec.com/ewcimg/gl/figures/2445926883-S4_3_1-step9-001a.PNG)
 
 11. To copy contents of Step 2 into a new step between Step 2 and Step 3, press Step 2 header (see arrow) followed by **Copy Step(s)**, then press Step 2 header (again) to confirm the selection; press Step 3 header and press Yes to confirm the action. To cancel the operation, press **No** followed by **Cancel** in the lower corner. 
 
-    ![Copying step contents](https://bitbucket.org/repo/yRoG7Eb/images/2445926883-S4_3_1-step9-001a.PNG)
+    ![Copying step contents](https://espec.com/ewcimg/gl/figures/2445926883-S4_3_1-step9-001a.PNG)
 
 12. To copy a range of steps (say, Step 1 through 2) and put them in between Step 2 and Step 3, press Step 1 header (1) followed by **Copy Step(s)**, then press Step 2 header (2) to confirm the range, press Step 3 header (3) and press Yes (4) to confirm the action. To cancel the operation, press **No** followed by **Cancel** in the lower corner. (Actual programming examples will be provided later.)  
  
-    ![Copying a range of steps](https://bitbucket.org/repo/yRoG7Eb/images/131982083-S4_3_1-step11b.PNG)
+    ![Copying a range of steps](https://espec.com/ewcimg/gl/figures/131982083-S4_3_1-step11b.PNG)
 
 13. To delete a range of steps (say, Step 2 through 3), press Step 2 header (1) followed by **Delete Step(s)**, then press Step 3 header (2) to confirm the range and press Yes (3) to confirm the action. To cancel the operation, press **No** followed by **Cancel** in the lower corner. **_Note:_** Operation can be done in reserve order, namely, starting with Step 2 as the initial step followed by Step 1. 
 
-    ![Deleting Step 2 and 3](https://bitbucket.org/repo/yRoG7Eb/images/1018220975-S4_3_1-step13-000a.PNG)
+    ![Deleting Step 2 and 3](https://espec.com/ewcimg/gl/figures/1018220975-S4_3_1-step13-000a.PNG)
 
 14. To save program (in the current slot), press the **Save** button in the secondary menu (see top arrow). To save program in the next slot, press the **Save** button in the secondary menu (see bottom arrow). 
 
-    ![Saving the program](https://bitbucket.org/repo/yRoG7Eb/images/28056107-S4_2_2-step11-000a.PNG)
+    ![Saving the program](https://espec.com/ewcimg/gl/figures/28056107-S4_2_2-step11-000a.PNG)
 
 | **Reference**: Product Temperature Control |
 |-------------------------------------|
@@ -1433,15 +1433,15 @@ In actual programming, these two counters are nothing more than the combined num
 
 The following figure depicts the actual markings of these two separate counters intersecting their start steps and end steps which form a strange outcome during program execution.  
 
-![S5_3_1-counter-ex4-001a.PNG](https://bitbucket.org/repo/yRoG7Eb/images/2270811692-S5_3_1-counter-ex4-001a.PNG) 
+![S5_3_1-counter-ex4-001a.PNG](https://espec.com/ewcimg/gl/figures/2270811692-S5_3_1-counter-ex4-001a.PNG) 
 
 The program starts from Step 1 to Step 5; these steps are marked by counter 1. When it reaches Step 5, it returns to Step 1 to repeat the cycle marked by that counter (loop 1). Once it completes the cycle at Step 5, it proceeds to Step 6 in the second counter and continues to Step 9. Then it returns to Step 3 to repeat its cycle marked by counter 2. Here is where weird things start to behave: when it reaches Step 5, it returns to Step 1 for counter 1 again until the number cycle is fulfilled (in this case one time). Then it moves to Step 6 and continues to Step 9 until its cycle is complete. It then continues to the next step (Step 10). This weird behavior is depicted in the following figure, with all the steps carried out during execution mapped at the bottom of the screenshot, where both counters repeat the loop once (a total of two cycles in each counter).        
 
-![Trace of steps executed in disordered behavior](https://bitbucket.org/repo/yRoG7Eb/images/2286653660-S5_3_1-counter-ex4-002.PNG)
+![Trace of steps executed in disordered behavior](https://espec.com/ewcimg/gl/figures/2286653660-S5_3_1-counter-ex4-002.PNG)
 
 **Example 5**: Two loops overlapping each other by the end step of the first and the start step of the second loop. Since the repeat cycle marked by each counter is controlled by the end step, a strange behavior occurs when loop 2 returns to its start step that also marks the end step of loop 1. 
 
-![Two counters with end step and start step locked in together](https://bitbucket.org/repo/yRoG7Eb/images/3968327399-S5_3_1-counter-ex5-001.PNG)
+![Two counters with end step and start step locked in together](https://espec.com/ewcimg/gl/figures/3968327399-S5_3_1-counter-ex5-001.PNG)
 
 Program starts with Step 1; when it reaches Step 3, it returns to Step 1 to complete the first loop (counter 1). When the repeat cycle is complete at Step 3, program continues to Step 4 through Step 6, which it then returns to Step 3 to complete the cycle required in counter 2. However, Step 3 marks the repeat cycle for counter 1, which the program must loop back to Step 1. This means every time counter 2 needs to complete its cycle by returning to Step 3, the program is forced to execute counter 1 repeat cycle.
 
@@ -1459,31 +1459,31 @@ This section outlines the steps to create a program using the table-wise editor 
 2. Press **Set Mode** in the menu bar or the **Set Mode** button in the home page.
 3. Press Program 1 slot (plus symbol, first arrow), followed by the Editor button (pen icon, second arrow) in the pop-up window.
 
-    ![Selecting Table-wise program editor](https://bitbucket.org/repo/yRoG7Eb/images/3607149254-S5_3_2-step3-002a.PNG)
+    ![Selecting Table-wise program editor](https://espec.com/ewcimg/gl/figures/3607149254-S5_3_2-step3-002a.PNG)
 
 4. Press the **Table-Wise** subpage (1) to turn on the table-wise editor. The program begins with Step 1 with some preselected parameters, such as the High/Low Dev., preconfigured in the **Details** page.   
 
-    ![Creating program using table option](https://bitbucket.org/repo/yRoG7Eb/images/765730781-S4_3_2-step4-002b.PNG)
+    ![Creating program using table option](https://espec.com/ewcimg/gl/figures/765730781-S4_3_2-step4-002b.PNG)
 
 5. Complete Step 1 by entering parameter values for temperature, humidity and operation time (hour, minute and second) in their designated fields. Click the radio button under Temperature Mode (see arrow) to select control mode from the list. Repeat the same procedure for humidity mode (see arrow) and refrigeration capacity mode (see arrow). Each time signal (TS) can be turned On by placing a checkmark in the box; press on the box under the desired TS. **_Note:_** Time signal control can be turned On/Off after the parameter values are entered. Therefore, Step 1 instructions involve a 2-step process, with time signal control being the last step to complete. 
 
-    ![Complete instructions in Step 1](https://bitbucket.org/repo/yRoG7Eb/images/2813460863-S4_3_2-step5-002a.PNG)
+    ![Complete instructions in Step 1](https://espec.com/ewcimg/gl/figures/2813460863-S4_3_2-step5-002a.PNG)
 
 6. Create Step 2 by pressing the **Append** button and filling in all the required fields with parameter values. Additional program steps can be repeated using the same process. A program consisting of five steps is depicted below. 
 
-    ![Five program steps have been created.](https://bitbucket.org/repo/yRoG7Eb/images/3810732043-S4_3_2-step6-002.PNG)
+    ![Five program steps have been created.](https://espec.com/ewcimg/gl/figures/3810732043-S4_3_2-step6-002.PNG)
 
 7. A new step can be added (inserted) in between existing steps via the **step manipulation** menu, which can be invoked by pressing on an input field (e.g., Hrs field or Set Point field) in the selected step (until the menu appears). In the figure, the Hrs input field of Step 3 (see arrow) was momentarily depressed to bring up the **step manipulation** menu (red rectangle), which consists of **add above**, **delete (x)** and **add below** buttons. A new step can be inserted above or below an existing step using the (+) above or (+) below button. Press the (+) button at Step 2 to insert a new step in between Step 1 and Step 2.  Press the (+) button at Step 4 to insert a new step in between Step 4 and Step 5. 
 
-    ![Inserting steps in between existing steps](https://bitbucket.org/repo/yRoG7Eb/images/3446697236-S4_3_2-step7-002a.PNG)
+    ![Inserting steps in between existing steps](https://espec.com/ewcimg/gl/figures/3446697236-S4_3_2-step7-002a.PNG)
 
 8. The **step manipulation** menu can be shifted along existing steps with the **delete (x)** button on the selected step (see arrows). To delete Step 2, press the input field of Step 2 (see arrow), then press the **delete (x)** button. To delete Step 4, press the input field of Step 4 (see arrow), then press the **delete (x)** button.
 
-    ![Deleting steps using the X button](https://bitbucket.org/repo/yRoG7Eb/images/2061477884-S4_3_2-step8-003ab.PNG)
+    ![Deleting steps using the X button](https://espec.com/ewcimg/gl/figures/2061477884-S4_3_2-step8-003ab.PNG)
 
 9. To save program (in the current slot), press the **Save** button in the secondary menu (1). To save program in the next slot, press the **Save** button in the secondary menu (2).   
 
-    ![Saving current program](https://bitbucket.org/repo/yRoG7Eb/images/1955823295-S4_3_2-step9-003a.PNG)
+    ![Saving current program](https://espec.com/ewcimg/gl/figures/1955823295-S4_3_2-step9-003a.PNG)
 
 
 | **Reference**: Setting Counter Loop (Table-Wise Programming) |
@@ -1494,17 +1494,17 @@ This section outlines the steps to create a program using the table-wise editor 
 
 The **Details** tab contains four separate panels to provide further control and operation of the program. 
 
-![Configuring options in program features and modes](https://bitbucket.org/repo/yRoG7Eb/images/3522713967-S4_3_3-details-page-001ab.PNG)
+![Configuring options in program features and modes](https://espec.com/ewcimg/gl/figures/3522713967-S4_3_3-details-page-001ab.PNG)
 
 **Program Name:** Enter or edit program name. The above figure depicts an example how to edit or enter program name and save the changes. **_Note:_** If program name is not specified, **Program #?** will be used, where ? will be the numeral in sequence of 1, 2, 3, etc.  
 
 **Program Start Conditions:** When you want to perform ramp operation for temperature and/or humidity in Step 1, the Temp and Humi must be enabled. Turn on **Process Value** when you want to start process control from the current temperature and humidity in the test area. Turn on **Set Point** and enter the desired value(s) when you want to set arbitrary temperature and humidity for ramp control. The following figure depicts Temp and Humi start conditions using set point values. 
 
-![Set start conditions for Temp and/or Humi](https://bitbucket.org/repo/yRoG7Eb/images/1759555740-temp-humi-start-conditions-001.PNG)
+![Set start conditions for Temp and/or Humi](https://espec.com/ewcimg/gl/figures/1759555740-temp-humi-start-conditions-001.PNG)
 
 When the **Set Point** option is selected, the start temperature and humidity can be changed. The ramp operation is to control the temperatures from set point of the previous step to that of the present step at a certain ramp. The following figure depicts graphically how ramp control operation is performed from Step 1. 
 
-![Graphs of ramp operation and conditions from Step 1](https://bitbucket.org/repo/yRoG7Eb/images/1123077062-S5_3_3-start-cond-001.PNG)
+![Graphs of ramp operation and conditions from Step 1](https://espec.com/ewcimg/gl/figures/1123077062-S5_3_3-start-cond-001.PNG)
 
 Ramp control operation (temp or humi) will not be performed based on the following two conditions: 
 
@@ -1527,7 +1527,7 @@ To start a new program after the current program is ended, proceed as follows.
 
 **High & Low Limits:** The values set with Abs.High and Abs.Low are the range of values in which data can be entered during programming in the Program Setup page. These values form the range in which temperature and humidity set point can be entered in Program Setup (similar to Constant Setup, see Section 4.4). These two values set the extreme high and extreme low set points in a chamber operation. Should a temperature in test area rise above the Abs High set point, alarm will be tripped. The same is true if it goes below the Abs Low set point. The following diagram depicts the behavior of these two situations. 
 
-![High/Low limit setup condition](https://bitbucket.org/repo/yRoG7Eb/images/1025545634-S3_4-HL-graph.PNG)
+![High/Low limit setup condition](https://espec.com/ewcimg/gl/figures/1025545634-S3_4-HL-graph.PNG)
 
 Two different scenarios are described as follows. 
 
@@ -1563,41 +1563,41 @@ The following procedure outlines the steps to create a program using the Step-Wi
 
 The procedure assumes the chamber has already been turned On, and the GL controller system starts from its home page. If the chamber is not yet turned On, set the main power breaker in the ON position. Within a minute, the touch-screen display will come on. The system automatically logs in using the default user account (localhost) to operate the chamber. 
 
-![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/2850490313-S6_2_3-step0.PNG)
+![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/2850490313-S6_2_3-step0.PNG)
 
 **_Procedure_**:
 
 1. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Set Mode** (3) to access the **Set Mode** page. 
 
-    ![Enable the floating keyboard in the system menu](https://bitbucket.org/repo/yRoG7Eb/images/4051585419-S6_2_3-step1.PNG)
+    ![Enable the floating keyboard in the system menu](https://espec.com/ewcimg/gl/figures/4051585419-S6_2_3-step1.PNG)
 
 2. Press **Program 1** panel (see top arrow), then press the Edit button (see bottom arrow) in the pop-up window to access Program 1 edit page for programming. 
 
-    ![Select Program 1 for profile creation](https://bitbucket.org/repo/yRoG7Eb/images/3607149254-S5_3_2-step3-002a.PNG)
+    ![Select Program 1 for profile creation](https://espec.com/ewcimg/gl/figures/3607149254-S5_3_2-step3-002a.PNG)
 
 3. The step-wise editing page (intended for this example) is displayed by default with Step 1, unedited with 0 operation time and empty trend graph at the bottom. Press the Step 1 body (see arrow) to access its editing template.  
 
-    ![Accessing Step 1 of program](https://bitbucket.org/repo/yRoG7Eb/images/3115392718-S6_2_3-step4.PNG)
+    ![Accessing Step 1 of program](https://espec.com/ewcimg/gl/figures/3115392718-S6_2_3-step4.PNG)
 
 4. Press the **Temp** box (see arrow) and enter 85. Press **Enable** (see arrow) under Humi to turn it on and adjust set value (from 5) to 10 RH. Set operation time to 1 hour: **Hrs** to 1, **Mins** and **Secs** to 0. Step 1 summary page is shown in the right for reference. The first nine time signals are set to Off (unselected).  
 
-    ![Creating Step 1; setting Temp value and duration](https://bitbucket.org/repo/yRoG7Eb/images/2365826148-S4_3_4-step4-000c.PNG)
+    ![Creating Step 1; setting Temp value and duration](https://espec.com/ewcimg/gl/figures/2365826148-S4_3_4-step4-000c.PNG)
 
 5. By default, refrigeration is set to Auto and time signals are set to Off. Press the **Details** button at the bottom of Step 1 summary page (refer to the above figure and/or see arrow in the following figure) to confirm refrigeration and time signals settings. Press the checkmark (see arrow) to complete Step 1 programming. **_Note_**: The right/left buttons are for navigating through program steps forward or backward. Since only one step is being created thus far, these buttons are not yet fully operational. 
 
-    ![Confirm refrigeration and time signals configuration](https://bitbucket.org/repo/yRoG7Eb/images/680538036-S4_3_4-step5-003ab.PNG)
+    ![Confirm refrigeration and time signals configuration](https://espec.com/ewcimg/gl/figures/680538036-S4_3_4-step5-003ab.PNG)
 
 6. Press the **Details Page** (see arrow) to access program details page for configuring program start/stop mode, Absolute High/Low limits for temperature and humidity. **_Note_**: The slider bar and left/right paging buttons are for traversing through program steps. 
 
-    ![Accessing detail page of Step 1](https://bitbucket.org/repo/yRoG7Eb/images/1996146587-S4_3_4-step5-002a.PNG)
+    ![Accessing detail page of Step 1](https://espec.com/ewcimg/gl/figures/1996146587-S4_3_4-step5-002a.PNG)
 
 7. The default program name is **Program 1**. Press the program name field (see arrow) and enter **Humidity Points** for program name. By default, program start mode consists of both temperature and humidity without initial set point values, which means the chamber will raise ambient temperature (inside the chamber) to the set point specified in Step 1. Program will stop when it completes all the steps. Adjust the Absolute High and Low Limits (see arrows) for temperature values as desired. **_Note_**: The High/Low limits only affect the current program being edited; they will not affect any other programs or constant modes. Press the **Save** button (see arrow) to save the settings. 
  
-    ![Set Program name and temp/humi high/low limits](https://bitbucket.org/repo/yRoG7Eb/images/87363343-S6_2_3-step8a.PNG)
+    ![Set Program name and temp/humi high/low limits](https://espec.com/ewcimg/gl/figures/87363343-S6_2_3-step8a.PNG)
 
     **_Note:_** The high/low limit values cannot be set to a value greater than the default high/low limit values set at the factory. Refer to the following figure for detail.  
 
-    ![Absolute high/low Limit and UPPER Deviation Limit of Temperature](https://bitbucket.org/repo/yRoG7Eb/images/1698428879-S6_2_3-figure1.PNG)
+    ![Absolute high/low Limit and UPPER Deviation Limit of Temperature](https://espec.com/ewcimg/gl/figures/1698428879-S6_2_3-figure1.PNG)
 
     **Absolute high/low temperature limits**: These settings are designed to protect the chamber against thermal damage. Set the values to at least 10 &deg;C higher/lower than the target temperature. When tripped, an alarm is generated and the chamber stops running. 
 
@@ -1608,11 +1608,11 @@ The procedure assumes the chamber has already been turned On, and the GL control
 8. The following table outlines the detailed elements for the remaining 14 steps. Repeat Steps 3 through 5 to complete these steps using values in the table. 
 9. The completed program is illustrated in the following figure. The slider bar and paging buttons can now to be used to traverse between program steps. The trend graph illustrates the output of the program, showing what the program will do when it is executed. This trend graph is extremely useful for previewing the program output to study its results. Press the **Save** button (top arrow) to save the program in the current slot (i.e., Program 1). **_Note_**: The **Save As** button (middle arrow) can be used to save the program in a different slot. The reverse button (last arrow) can be used to cancel or revert the action.  
 
-    ![Program 1 with 15 steps](https://bitbucket.org/repo/yRoG7Eb/images/2752159224-S4_3_4-step9-000a.PNG)
+    ![Program 1 with 15 steps](https://espec.com/ewcimg/gl/figures/2752159224-S4_3_4-step9-000a.PNG)
 
 10. Press Yes to confirm the action (saving). Program 1 is now saved in slot 1.   
 
-    ![Saving Program 1](https://bitbucket.org/repo/yRoG7Eb/images/2410566821-S4_3_4-step10-000.PNG)
+    ![Saving Program 1](https://espec.com/ewcimg/gl/figures/2410566821-S4_3_4-step10-000.PNG)
 
 
 ### 5.3.5 Example 2: Creating Program using Table-Wise Method
@@ -1632,33 +1632,33 @@ The following procedure outlines the steps to create a program using the Table-W
 
 The procedure assumes the chamber has already been turned On, and the GL controller system starts from its home page. If the chamber is not yet turned On, set the main power breaker in the ON position. Within a minute, the touch-screen display will come on. The system automatically logs in using the default user account (localhost) to operate the chamber. 
 
-![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/2850490313-S6_2_3-step0.PNG)
+![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/2850490313-S6_2_3-step0.PNG)
 
 **_Procedure_**:
 
 1. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Set Mode** (3) to access the **Set Mode** page. 
 
-    ![Enable the floating keyboard in the system menu](https://bitbucket.org/repo/yRoG7Eb/images/4051585419-S6_2_3-step1.PNG)
+    ![Enable the floating keyboard in the system menu](https://espec.com/ewcimg/gl/figures/4051585419-S6_2_3-step1.PNG)
 
 2. Press **Program 2** panel (see top arrow), then press the Edit button (see bottom arrow) in the pop-up window to access Program 2 edit page for programming. 
 
-    ![Select Program 2 for profile creation](https://bitbucket.org/repo/yRoG7Eb/images/103476112-S5_3_5-step2-002a.PNG)
+    ![Select Program 2 for profile creation](https://espec.com/ewcimg/gl/figures/103476112-S5_3_5-step2-002a.PNG)
 
 3. Press the Table-wise editing page (see arrow) to display the program edit table. 
 
-    ![Selecting Table-Wise programming method](https://bitbucket.org/repo/yRoG7Eb/images/2698228481-S4_3_5-step3-000a.PNG)
+    ![Selecting Table-Wise programming method](https://espec.com/ewcimg/gl/figures/2698228481-S4_3_5-step3-000a.PNG)
 
 4. Edit Step 1 by entering the values as indicated by the four arrows. By default, humidity mode is set to Off. Press the down arrow icon (see arrow) to select On from the menu and enter 10 for humidity set point. The rest of the parameters are set by default. Press the **Append** button (see arrow) to add Step 2 and proceed to the next step. 
 
-    ![Edit Step 1 of Program 2](https://bitbucket.org/repo/yRoG7Eb/images/482900626-S4_3_5-step4-001a.PNG)
+    ![Edit Step 1 of Program 2](https://espec.com/ewcimg/gl/figures/482900626-S4_3_5-step4-001a.PNG)
 
 5. Complete Step 2 of the program by editing the temperature set point to 60 (refer to the table above); the rest of the values and parameters remain the same (as in Step 1). 
 
-    ![Complete Step 2 of the program](https://bitbucket.org/repo/yRoG7Eb/images/2936436928-S4_3_5-step5-000.PNG)
+    ![Complete Step 2 of the program](https://espec.com/ewcimg/gl/figures/2936436928-S4_3_5-step5-000.PNG)
 
 6. Use the values in the above table to complete the remaining 6 steps in the program, as depicted below. The default settings for program start/stop modes are identical to those in Section 5.3.4; and they will be used here also and therefore no need to access the **Details** page (with the exception if program name needs editing). The vertical slider bar and paging buttons (on the right) can be used to traverse through program steps for editing. The horizontal slider bar has two small arrows. The right arrow slides the table leftwards to display the remaining time signals; the left arrow slides back the table. Press the **Save** button to save the program.        
 
-    ![Program 2 completion](https://bitbucket.org/repo/yRoG7Eb/images/2812727144-S4_3_5-step6-000a.PNG)
+    ![Program 2 completion](https://espec.com/ewcimg/gl/figures/2812727144-S4_3_5-step6-000a.PNG)
 
 7. Program 2 is now saved. 
 
@@ -1682,24 +1682,24 @@ In this example, we illustrate how to set up multiple counters in a program, usi
 
 Refer to Section 5.3.4 on how to create a program that consists of 10 steps with the specified temperature and refrigeration, with humidity feature disabled. The table above (without counters) produces the following: 
 
-![Program without counters](https://bitbucket.org/repo/yRoG7Eb/images/2317935606-S5_3_6-image-001.PNG)
+![Program without counters](https://espec.com/ewcimg/gl/figures/2317935606-S5_3_6-image-001.PNG)
 
 **_Procedure_**: Step-Wise Method 
 
 1. Press/click the body of Step 3 (see arrow).
 
-    ![Setting counter with Step 3 as the end step](https://bitbucket.org/repo/yRoG7Eb/images/1447191847-S5_3_6-step2-table-wise-001a.PNG)
+    ![Setting counter with Step 3 as the end step](https://espec.com/ewcimg/gl/figures/1447191847-S5_3_6-step2-table-wise-001a.PNG)
 
 2. Press/click the Details button (see arrow in figure below). 
 3. Enter 1 in the Count field (see arrow). **_Note:_** By default Step 1 is selected for Start Step.
 
-    ![Setting Counter 1 with repeat cycle at Step 3](https://bitbucket.org/repo/yRoG7Eb/images/3059144716-S5_3_6-step3-step-wise-prog-001a.PNG)
+    ![Setting Counter 1 with repeat cycle at Step 3](https://espec.com/ewcimg/gl/figures/3059144716-S5_3_6-step3-step-wise-prog-001a.PNG)
  
 4. Press/click the checkmark button in the step panel (below the Details button).
 5. Press/click the body of Step 9, followed by the Details button. 
 6. Enter 3 in the Count field (see arrow).
 
-    ![Setting Counter 2 with repeat cycle at Step 9](https://bitbucket.org/repo/yRoG7Eb/images/2869678099-S5_3_6-step6-step-wise-prog-001a.PNG) 
+    ![Setting Counter 2 with repeat cycle at Step 9](https://espec.com/ewcimg/gl/figures/2869678099-S5_3_6-step6-step-wise-prog-001a.PNG) 
  
 7. Enter 5 in the Start Step field (see arrow in above figure). 
 8. Press/click the checkmark button.
@@ -1711,15 +1711,15 @@ Refer to Section 5.3.4 on how to create a program that consists of 10 steps with
 
 1. Switch the editor to Table-Wise method (see arrow).
 
-    ![Switching to table-wise editing](https://bitbucket.org/repo/yRoG7Eb/images/2540780506-S5_3_6-example-step1-001a.PNG)
+    ![Switching to table-wise editing](https://espec.com/ewcimg/gl/figures/2540780506-S5_3_6-example-step1-001a.PNG)
  
 2. Press/click the Count column (under Counter) on Step 3 and enter 1 in the cell (see arrow). **_Note:_** By default, 1 is selected for the start step (in the Step cell, see arrow).
 
-    ![Selecting end step of first counter](https://bitbucket.org/repo/yRoG7Eb/images/2074568092-S5_3_6-example-step2-001a.PNG)
+    ![Selecting end step of first counter](https://espec.com/ewcimg/gl/figures/2074568092-S5_3_6-example-step2-001a.PNG)
 
 3. Press/click the Count column (under Counter) on Step 9 and enter 2 in the cell (see arrow). Enter 5 in the Step cell for start step (see arrow).
 
-    ![selecting end step of second counter](https://bitbucket.org/repo/yRoG7Eb/images/3200941779-S5_3_6-example-step3-001a.PNG)
+    ![selecting end step of second counter](https://espec.com/ewcimg/gl/figures/3200941779-S5_3_6-example-step3-001a.PNG)
 
 4. Press/click **Save** (in the secondary menu), followed by Yes to save the changes. 
 
@@ -1732,7 +1732,7 @@ Several operation options are available for managing programs in the GL controll
 
 The following figure depicts a chamber operating in program mode, currently executing Program 1 (see Section 5.3.4). Technically, when a program is executed, the GL controller system loads that program into its memory for execution. This means Program 1 (saved in the secondary storage) can be manipulated as shown by the editing options in the pop-up menu. Notice how slot 3 provides only two options (Editor and Import) compared to slots 1 and 2. 
 
-![Editing, Exporting, Importing options](https://bitbucket.org/repo/yRoG7Eb/images/828421102-S5_4-import-export-opt-001a.PNG)
+![Editing, Exporting, Importing options](https://espec.com/ewcimg/gl/figures/828421102-S5_4-import-export-opt-001a.PNG)
 
 The following table lists the available options for managing and handling programs. Program step(s) manipulation will be discussed in Section 5.5. 
 
@@ -1751,7 +1751,7 @@ The following table lists the available options for managing and handling progra
 
 Programs can be exported to a USB device for backup or stored on a local device that accesses the GL controller remotely (via a Web browser). As depicted in the following figure, program can be exported in JSON, MS Excel or ESPEC Corp. GL compatibility mode via the appropriate icon.  
 
-![Three export options are available](https://bitbucket.org/repo/yRoG7Eb/images/1888251991-S5_4-import-export-003a.PNG)
+![Three export options are available](https://espec.com/ewcimg/gl/figures/1888251991-S5_4-import-export-003a.PNG)
 
 | No. | Description | 
 |---|------------------|
@@ -1765,13 +1765,13 @@ Program filename begins with chamber model and program slot number; e.g., **GL-E
 
 1. Plug in a USB device into the USB port (see arrow) at the front of the chamber. 
 
-    ![External ports](https://bitbucket.org/repo/yRoG7Eb/images/1703896270-S5_4_1N-external-ports-001a.PNG)    
+    ![External ports](https://espec.com/ewcimg/gl/figures/1703896270-S5_4_1N-external-ports-001a.PNG)    
 
 2. Access (or press) **Set Mode** 
 
 3. Press **Program 1**
 
-    ![Exporting Program 1](https://bitbucket.org/repo/yRoG7Eb/images/692073832-S5_4_1-step4-001a.PNG)
+    ![Exporting Program 1](https://espec.com/ewcimg/gl/figures/692073832-S5_4_1-step4-001a.PNG)
 
 4. Export Options: 
 
@@ -1792,19 +1792,19 @@ Imported programs can be created or edited outside of the GL controller in JSON 
 
 1. Plug in a USB device into the USB port (see arrow) at the front of the chamber. 
 
-    ![External ports](https://bitbucket.org/repo/yRoG7Eb/images/1703896270-S5_4_1N-external-ports-001a.PNG)
+    ![External ports](https://espec.com/ewcimg/gl/figures/1703896270-S5_4_1N-external-ports-001a.PNG)
 
 2. Access (or press) **Set Mode** 
 
 3. Press **Program 3**
 
-    ![Importing Program 3](https://bitbucket.org/repo/yRoG7Eb/images/3508985049-S5_4_2-image-001a.PNG)
+    ![Importing Program 3](https://espec.com/ewcimg/gl/figures/3508985049-S5_4_2-image-001a.PNG)
 
 4. A USB folder will be open. Browse the folder to select and import the program. 
 
 5. The imported program is now stored in slot 3. 
 
-    ![Imported program in Slot 3](https://bitbucket.org/repo/yRoG7Eb/images/1493040258-S4_4_2-step6-00-.PNG)
+    ![Imported program in Slot 3](https://espec.com/ewcimg/gl/figures/1493040258-S4_4_2-step6-00-.PNG)
 
 
 ### 5.4.3 Moving/Swapping a Program 
@@ -1816,19 +1816,19 @@ A program can be relocated (moved) into a new slot. For demonstration, Program 3
 
 1. Press Program 3 (see top arrow). Press **Move/Swap** button in the Program 3 drop-down panel (see arrow).  
 
-    ![Selecting Program 3 for Move/Swap operation](https://bitbucket.org/repo/yRoG7Eb/images/2943978485-S5_4_3-step1-003a.PNG)
+    ![Selecting Program 3 for Move/Swap operation](https://espec.com/ewcimg/gl/figures/2943978485-S5_4_3-step1-003a.PNG)
 
 2. The blue pop-up notification (in lower right) indicates Program 3 has been selected for Move/Swap operation. To cancel the action, press **Cancel** in the notification. **_Note:_** Moving over to a different menu will also cancel the Move/Swap action. Click Program 4 (see arrow) to move Program 3 in 4. 
 
-    ![Select Program 4 to move Program 3 in](https://bitbucket.org/repo/yRoG7Eb/images/511542172-S5_4_3-step3-001a.PNG)
+    ![Select Program 4 to move Program 3 in](https://espec.com/ewcimg/gl/figures/511542172-S5_4_3-step3-001a.PNG)
 
 3. Confirm the action with Yes in the dialog box.
 
-    ![Confirm the Move action](https://bitbucket.org/repo/yRoG7Eb/images/4087364197-S5_4_3-step4-001.PNG)
+    ![Confirm the Move action](https://espec.com/ewcimg/gl/figures/4087364197-S5_4_3-step4-001.PNG)
 
 4. Program 3 has been move into Program 4. Slot 3 is now empty, as shown in the figure.
 
-    ![Program 3 has been move and slot3 is now empty](https://bitbucket.org/repo/yRoG7Eb/images/534048827-S5_4_3-step5-001.PNG) 
+    ![Program 3 has been move and slot3 is now empty](https://espec.com/ewcimg/gl/figures/534048827-S5_4_3-step5-001.PNG) 
 
 
 ### 5.4.4 Renaming a Program 
@@ -1839,15 +1839,15 @@ A program can be renamed to something more descriptive. For demonstration, Progr
 
 1. Press Program 2 (see arrow). Press **Rename** button in the Program 2 drop-down panel (see arrow). 
 
-    ![Rename Program 2](https://bitbucket.org/repo/yRoG7Eb/images/2459717929-S5_4_4-step1-002a.PNG)
+    ![Rename Program 2](https://espec.com/ewcimg/gl/figures/2459717929-S5_4_4-step1-002a.PNG)
 
 2. Clear the "Program 2" and enter "TempTest", then press Ok. To cancel the action, press **Cancel**. **_Note:_** Moving over to a different menu will also cancel the Rename action.
 
-    ![Edit program name](https://bitbucket.org/repo/yRoG7Eb/images/4022731286-S5_4_4-step2-002.PNG)
+    ![Edit program name](https://espec.com/ewcimg/gl/figures/4022731286-S5_4_4-step2-002.PNG)
 
 3. Program 2 has been renamed to "TempTest", as shown in the figure. 
 
-    ![Program 2 has been renamed.](https://bitbucket.org/repo/yRoG7Eb/images/395812864-S5_4_4-step3-001.PNG)
+    ![Program 2 has been renamed.](https://espec.com/ewcimg/gl/figures/395812864-S5_4_4-step3-001.PNG)
 
 ### 5.4.5 Previewing a Program 
 
@@ -1857,11 +1857,11 @@ A program can be previewed using the **Preview** button in the program drop-down
 
 1. Press Program 4 (see arrow). Press **Preview** button in the Program 4 drop-down panel (see arrow). 
 
-    ![Selecting Program 4 for preview](https://bitbucket.org/repo/yRoG7Eb/images/1150784192-S5_4_5-step1-002a.PNG)
+    ![Selecting Program 4 for preview](https://espec.com/ewcimg/gl/figures/1150784192-S5_4_5-step1-002a.PNG)
 
 2. By default, contents of Program 4 are displayed for preview in Step-Wise mode. Click Table-Wise option to display Program 4 in that mode. **_Note:_** In preview mode, program and its contents cannot be edited or changed. 
 
-    ![Program 4 in preview mode](https://bitbucket.org/repo/yRoG7Eb/images/3001426492-S5_4_5-step2-001.PNG)
+    ![Program 4 in preview mode](https://espec.com/ewcimg/gl/figures/3001426492-S5_4_5-step2-001.PNG)
 
 3. Press the **Back** button (in the secondary menu) to return to Program Setup.  
 
@@ -1873,11 +1873,11 @@ A program can be deleted from the program list. For demonstration, Program 4 (Hu
 
 1. Press Program 4 (see arrow). Press **Delete** button in the Program 4 drop-down panel (see arrow). 
 
-    ![Selecting Program 4 for removal from the program list](https://bitbucket.org/repo/yRoG7Eb/images/2644696631-S5_4_6-step1-002a.PNG)
+    ![Selecting Program 4 for removal from the program list](https://espec.com/ewcimg/gl/figures/2644696631-S5_4_6-step1-002a.PNG)
 
 2. Program 4 (and its slot) is immediately removed from the list, along with empty slot 5, leaving just slot 3 ready to be populated by a new program. 
 
-    ![Slots prior to slot 4 are available](https://bitbucket.org/repo/yRoG7Eb/images/3848750984-S5_4_6-step2-001a.PNG)
+    ![Slots prior to slot 4 are available](https://espec.com/ewcimg/gl/figures/3848750984-S5_4_6-step2-001a.PNG)
 
 ## 5.5 Editing a Program 
 
@@ -1901,38 +1901,38 @@ Program steps can be removed as individual step or in a range of steps. For demo
 
 3. Press Program 2 (see top arrow), followed by the **Editor** button in the Program 2 drop-down panel. 
 
-    ![Selecting Program 2 for editing](https://bitbucket.org/repo/yRoG7Eb/images/1494949465-S5_5_1-step3-002ab.PNG)
+    ![Selecting Program 2 for editing](https://espec.com/ewcimg/gl/figures/1494949465-S5_5_1-step3-002ab.PNG)
 
 4. Press Step 2 header (see top arrow), followed by the **Delete** button in the drop-down panel (bottom arrow).
 
-    ![Selecting Step 2 in the program](https://bitbucket.org/repo/yRoG7Eb/images/442520040-S5_5_1-step4-001a.PNG)
+    ![Selecting Step 2 in the program](https://espec.com/ewcimg/gl/figures/442520040-S5_5_1-step4-001a.PNG)
 
 5. Press Step 2 header again (see top arrow) to mark the range of steps for deletion, as instructed in the blue pop-up notification (bottom right). Press Yes to confirm the action in the pop-up dialog box. To cancel the current action, press No in the dialog box, followed by the **Cancel** button in the blue pop-up notification (lower right). **_Note:_** Moving over to a different menu (e.g., Table-Wise editing page) will also cancel the current action.  
     
-    ![Marking Step 2 for deletion](https://bitbucket.org/repo/yRoG7Eb/images/4207147614-S5_5_1-step5-001a.PNG)
+    ![Marking Step 2 for deletion](https://espec.com/ewcimg/gl/figures/4207147614-S5_5_1-step5-001a.PNG)
 
 6. Step 2 is removed immediately; and Step 3 now becomes Step 2 (as can be verified by their parameters). Press the **Save** button, followed by Yes in the dialog box, to write the changes back into slot 2.   
 
-    ![Saving the changes in Program 2](https://bitbucket.org/repo/yRoG7Eb/images/1660515446-S5_5_1-step6-001a.PNG)
+    ![Saving the changes in Program 2](https://espec.com/ewcimg/gl/figures/1660515446-S5_5_1-step6-001a.PNG)
 
 
 **_Procedure_**: Delete Step 5 through 7 in the Program
 
 1. Continuing from the previous procedure, press Step 5 header (see arrow), followed by the **Delete** button in the drop-down panel. 
 
-    ![Selecting Step 5 to set range of step removal](https://bitbucket.org/repo/yRoG7Eb/images/2020061316-S5_5_1-step1a-002a.PNG)
+    ![Selecting Step 5 to set range of step removal](https://espec.com/ewcimg/gl/figures/2020061316-S5_5_1-step1a-002a.PNG)
 
 2. Press Step 7 (see arrow) to mark the range of steps for deletion.  
 
-    ![Selecting Step 7 to mark selection](https://bitbucket.org/repo/yRoG7Eb/images/2633614511-S5_5_1-step2a-002a.PNG)
+    ![Selecting Step 7 to mark selection](https://espec.com/ewcimg/gl/figures/2633614511-S5_5_1-step2a-002a.PNG)
 
 3. Press Yes to confirm the action. 
 
-    ![Confirm step 5-7 removal](https://bitbucket.org/repo/yRoG7Eb/images/2810292390-S5_5_1-step3a-002a.PNG)
+    ![Confirm step 5-7 removal](https://espec.com/ewcimg/gl/figures/2810292390-S5_5_1-step3a-002a.PNG)
 
 4. Step 5 through 7 are removed immediately, as shown in the following figure. Press Save (see arrow) to save the changes in the program. 
 
-    ![Save changes to the program](https://bitbucket.org/repo/yRoG7Eb/images/3179553772-S5_5_1-step4a-003a.PNG)
+    ![Save changes to the program](https://espec.com/ewcimg/gl/figures/3179553772-S5_5_1-step4a-003a.PNG)
 
 ### 5.5.2 Moving Steps in a Program  
 
@@ -1949,26 +1949,26 @@ Program step(s) can be moved to a different location, such as before or after a 
 
 Program 2 from Section 5.5.1 is used for demonstration. The original steps and their locations are depicted in the following figure. 
 
-![Contents of Program 2](https://bitbucket.org/repo/yRoG7Eb/images/3572524222-S5_5_2-orig-image.PNG)
+![Contents of Program 2](https://espec.com/ewcimg/gl/figures/3572524222-S5_5_2-orig-image.PNG)
 
 **_Procedure_**: Move Step 3 to after Step 6. 
 
 1. Assuming this activity is continued from Section 5.5.1, proceed to the next step (Step 2). Otherwise, if the GL system is already On, press **Set Mode** in the menu bar or the **Set Mode** button in the home page. Press **Program 2**, followed by the **Editor** button in the drop-down panel.
 2. Press Step 3 (see top arrow). The drop-down panel appears. **_Note:_** To cancel current operation, press X to close out the drop-down panel.
 
-    ![Selecting Step 3 to be moved](https://bitbucket.org/repo/yRoG7Eb/images/1702048269-S5_5_2-step2-001a.PNG)
+    ![Selecting Step 3 to be moved](https://espec.com/ewcimg/gl/figures/1702048269-S5_5_2-step2-001a.PNG)
 
 3. Press **Move After** four times until Step 7 is highlighted as shown below; that is, Step 3 has moved into Step 7 (with Step 7 now becoming Step 6).  
 
-    ![Relocate Step 3 to after Step 7 with **Move After**](https://bitbucket.org/repo/yRoG7Eb/images/722400340-S5_5_2-step3-001a.PNG)
+    ![Relocate Step 3 to after Step 7 with **Move After**](https://espec.com/ewcimg/gl/figures/722400340-S5_5_2-step3-001a.PNG)
 
 4. Press X close the drop-down panel. 
 
-    ![Close the drop-down panel](https://bitbucket.org/repo/yRoG7Eb/images/3886719421-S5_5_2-step4-001a.PNG)
+    ![Close the drop-down panel](https://espec.com/ewcimg/gl/figures/3886719421-S5_5_2-step4-001a.PNG)
 
 5. Press the **Save** button (see arrow) to save the changes. 
 
-    ![Save the changes back in the original program](https://bitbucket.org/repo/yRoG7Eb/images/840120071-S5_5_2-step5-001a.PNG)
+    ![Save the changes back in the original program](https://espec.com/ewcimg/gl/figures/840120071-S5_5_2-step5-001a.PNG)
 
 ### 5.5.3 Inserting Steps in a Program 
 
@@ -1991,11 +1991,11 @@ The following procedure presents both methods using the following parameters for
 1. Assuming this activity is continued from Section 5.5.2, press **Program 2**, followed by the **Editor** button in the drop-down panel. 
 2. Press Step 3 (see arrow), followed by the **Insert Before** button in the drop-down panel (see arrow). **_Note:_** To cancel the current action before committing to insert, press X.  
 
-    ![Inserting new step before Step 3](https://bitbucket.org/repo/yRoG7Eb/images/26673975-S5_5_2-step2-001a.PNG)
+    ![Inserting new step before Step 3](https://espec.com/ewcimg/gl/figures/26673975-S5_5_2-step2-001a.PNG)
 
 3. Step panel is open with parameters prefilled. Modify the parameters using the contents in the above table. Press the **Check** button to apply the settings. **_Note:_** The left or right button in the step panel has the same effect as the **Check** button. However, the X button does not apply the changes; it instead uses (i.e., writes) the default parameters in the inserted step. 
 
-    ![Editing contents for the new step](https://bitbucket.org/repo/yRoG7Eb/images/2059538172-S5_5_2-step3-002a.PNG)
+    ![Editing contents for the new step](https://espec.com/ewcimg/gl/figures/2059538172-S5_5_2-step3-002a.PNG)
 
 4. Press **Save** to apply the changes in Program 2. 
 
@@ -2005,15 +2005,15 @@ The following procedure presents both methods using the following parameters for
 1. Assuming this activity is continued from Section 5.5.2, press **Program 2**, followed by the **Editor** button in the drop-down panel. 
 2. Press the Table-Wise subpage (see arrow). 
 
-    ![Setting Table-wise editing mode](https://bitbucket.org/repo/yRoG7Eb/images/1154104584-S5_5_2-step2a-001a.PNG) 
+    ![Setting Table-wise editing mode](https://espec.com/ewcimg/gl/figures/1154104584-S5_5_2-step2a-001a.PNG) 
 
 3. Press Step 4 (see arrow), then press the add above icon on Step 3 (see arrow).
 
-    ![Inserting new step above Step 3](https://bitbucket.org/repo/yRoG7Eb/images/1635463010-S5_5_3-step3aa-001a.PNG) 
+    ![Inserting new step above Step 3](https://espec.com/ewcimg/gl/figures/1635463010-S5_5_3-step3aa-001a.PNG) 
 
 3. Edit the parameters in Step 3 using the contents in the above table. Press **Save**, followed by Yes in the dialog (pop-up) box to apply the changes in Program 2. 
 
-    ![Saving changes in Program 2](https://bitbucket.org/repo/yRoG7Eb/images/2418808331-S5_5_3-step4a-001a.PNG)
+    ![Saving changes in Program 2](https://espec.com/ewcimg/gl/figures/2418808331-S5_5_3-step4a-001a.PNG)
 
 ### 5.5.4 Cutting/Pasting Steps in a Program 
 
@@ -2032,26 +2032,26 @@ The following procedure outlines the steps to cut Step 3-5 and paste them in fro
 1. Assuming this activity is continued from Section 5.5.3, press **Program 2**, followed by the **Editor** button in the drop-down panel. 
 2. Press Step 3 header, followed by the **Cut/Paste Step(s)** button in the drop-down panel. 
 
-    ![Selecting initial step](https://bitbucket.org/repo/yRoG7Eb/images/2928284305-S5_5_4-step2-001a.PNG)
+    ![Selecting initial step](https://espec.com/ewcimg/gl/figures/2928284305-S5_5_4-step2-001a.PNG)
 
 3. Press Step 5 to mark the range. 
 
-    ![Selecting final step to set the range](https://bitbucket.org/repo/yRoG7Eb/images/2651171131-S5_5_4-step3-002a.PNG) 
+    ![Selecting final step to set the range](https://espec.com/ewcimg/gl/figures/2651171131-S5_5_4-step3-002a.PNG) 
 
 4. Press Step 1, followed by Yes in the dialog box to confirm the action.
 
-    ![Selecting Step 1 to paste the selected steps](https://bitbucket.org/repo/yRoG7Eb/images/2300914669-S5_5_4-step4-001a.PNG)
+    ![Selecting Step 1 to paste the selected steps](https://espec.com/ewcimg/gl/figures/2300914669-S5_5_4-step4-001a.PNG)
 
 5. Step 3-5 should now be pasted in front of Step 1. Press **Save** to save changes to the program, followed by Yes to confirm the action. 
 
-    ![Save the changes to the program](https://bitbucket.org/repo/yRoG7Eb/images/2767006148-S5_5_4-step5-001a.PNG)
+    ![Save the changes to the program](https://espec.com/ewcimg/gl/figures/2767006148-S5_5_4-step5-001a.PNG)
 
 
 ## 5.6 Executing a Program   
 
 Programs are executed in the Program Run panel under the **Operation Mode** menu, which is accessible via the menu bar (1), the button in the home page (2), or the system menu via the hamburger button (3), as depicted in the following figure. Depending on how the home page is configured (i.e., customized), a program may be executed directly from within the home page via the **Start Prog. #** button (4). Any program available in the Program Run panel can be pinned to the home page using the edit button (pen icon) in the secondary menu. Section 5.6.3 explains in detail how to pin a program.
 
-![How to execute a program](https://bitbucket.org/repo/yRoG7Eb/images/3645024435-S5_6-start-stop-program-001a.PNG)
+![How to execute a program](https://espec.com/ewcimg/gl/figures/3645024435-S5_6-start-stop-program-001a.PNG)
 
 | No. | Name | Description  |
 |---|------------------|---------------------------------------------------|
@@ -2062,7 +2062,7 @@ Programs are executed in the Program Run panel under the **Operation Mode** menu
 
 Any program available in the Program Run panel can be executed. The following figure depicts the layout and operation buttons of the Program Run panel. 
 
-![Program Run panel layout and operation buttons](https://bitbucket.org/repo/yRoG7Eb/images/3657323916-S5_6_1-prog-list-001b.PNG)
+![Program Run panel layout and operation buttons](https://espec.com/ewcimg/gl/figures/3657323916-S5_6_1-prog-list-001b.PNG)
 
 | No. | Name         | Description  |
 |---|------------------|---------------------------------------------------|
@@ -2076,7 +2076,7 @@ Any program available in the Program Run panel can be executed. The following fi
 
 To execute a program, press (or click on) the desired program in the panel. The following figure depicts the action to start Program 2. By default, execution begins with Step 1. However, any step can be selected to begin the execution, using the step selection field. The step pager can be used to page through the steps (back and forth). To start the execution, press (or click) **Start Program**. Press **Cancel** to cancel the action. 
 
-![Program execution options and features](https://bitbucket.org/repo/yRoG7Eb/images/1159962881-S5_6_2-start-001a.PNG)
+![Program execution options and features](https://espec.com/ewcimg/gl/figures/1159962881-S5_6_2-start-001a.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -2098,13 +2098,13 @@ To execute a program, press (or click on) the desired program in the panel. The 
 
 **_Note:_** If the GL controller and chamber are operated remotely (via a Web browser), the following error message will appear if the operator has insufficient privilege to execute the program or if the user did not log in to their account.  
 
-![Program execution error messages and queue](https://bitbucket.org/repo/yRoG7Eb/images/960069550-S5_6_2-exec-error-001.PNG)
+![Program execution error messages and queue](https://espec.com/ewcimg/gl/figures/960069550-S5_6_2-exec-error-001.PNG)
 
 ### 5.6.2 Executing a Program from within the Home Page 
 
 To execute a program on the home page, press (or click) **Start Prog #** (see arrow), followed by Yes in the dialog box to commence the action. **_Note:_** If this option is not available, proceed to Section 5.6.3 for details how to pin a program. By default, the **Start Constant 1** is configured to provide the quick execute button. 
 
-![Executing a Program from within the Home Page](https://bitbucket.org/repo/yRoG7Eb/images/3602099353-S5_6_3-execute-in-home-001a.PNG)
+![Executing a Program from within the Home Page](https://espec.com/ewcimg/gl/figures/3602099353-S5_6_3-execute-in-home-001a.PNG)
 
 **_Note:_** If the GL controller and chamber are operated remotely (via a Web browser), the following error message identical to that in Section 5.6.1 will appear if the operator has insufficient privilege to execute the program or if the user did not log in to their account. 
 
@@ -2112,11 +2112,11 @@ To execute a program on the home page, press (or click) **Start Prog #** (see ar
 
 The following procedure outlines the steps to pin a specific program to the home page. By default, **Constant 1** is pinned to the home page (see figure below). The entire home page can be customized using the pin/unpin action via the **Edit** button in the secondary menu (see above figure). 
 
-![Default home page pin setting](https://bitbucket.org/repo/yRoG7Eb/images/3611225745-S5_6_4-home-page-001a.PNG)
+![Default home page pin setting](https://espec.com/ewcimg/gl/figures/3611225745-S5_6_4-home-page-001a.PNG)
 
 The following figure depicts the home page in edit mode. In general, home page editing can be performed during any operating mode. However, it is recommended to perform this action during the standby mode. 
 
-![Home page in edit mode](https://bitbucket.org/repo/yRoG7Eb/images/3605228041-S5_6_4-home-page-002a.PNG)
+![Home page in edit mode](https://espec.com/ewcimg/gl/figures/3605228041-S5_6_4-home-page-002a.PNG)
 
 | No. | Name   | Description |
 |---|------------------|---------------------------------------------------|
@@ -2132,47 +2132,47 @@ The following procedure outlines the steps to pin Program 1 to the home page. St
 
 1. Press **Home** (see arrow), followed by the **Edit** button in the secondary menu (see arrow). 
 
-    ![Activating home page edit mode](https://bitbucket.org/repo/yRoG7Eb/images/3241351464-S5_6_3-execute-in-home-002a.PNG)
+    ![Activating home page edit mode](https://espec.com/ewcimg/gl/figures/3241351464-S5_6_3-execute-in-home-002a.PNG)
 
 2. Press the **Edit** button of **Start Constant 1** (see arrow). 
 
-    ![Editing the Start/Stop button](https://bitbucket.org/repo/yRoG7Eb/images/665574343-S5_6_3-step2-001a.PNG)
+    ![Editing the Start/Stop button](https://espec.com/ewcimg/gl/figures/665574343-S5_6_3-step2-001a.PNG)
 
 3. Press **Operation Mode** (see arrow). **_Note:_** To cancel, press **Close**; to delete the current button, press **Delete**. Use the **Delete** button with caution as it requires adding the widget back into the spot. If you accidentally pressed **Delete**, press **Back** in the secondary menu to cancel this task. Refer to Section 6.12 for details.  
 
-    ![Accessing the Operation Mode](https://bitbucket.org/repo/yRoG7Eb/images/1329716152-S5_6_3-step3-001a.PNG)
+    ![Accessing the Operation Mode](https://espec.com/ewcimg/gl/figures/1329716152-S5_6_3-step3-001a.PNG)
 
 4. Press **Program 1** (see arrow) to select Program 1 (Range Checker).   
 
-    ![Select Program 1](https://bitbucket.org/repo/yRoG7Eb/images/2509727079-S5_6_3-step4-001a.PNG)
+    ![Select Program 1](https://espec.com/ewcimg/gl/figures/2509727079-S5_6_3-step4-001a.PNG)
 
 5. Press **Start Program** (see arrow) to set execution with step 1 by default. A desired step may be selected before pressing **Start Program**. However, in this example, there is only one step; and therefore, step selection is defaulted to step 1.   
 
-    ![Set default step to start execution](https://bitbucket.org/repo/yRoG7Eb/images/1600152636-S5_6_3-step5-001a.PNG)
+    ![Set default step to start execution](https://espec.com/ewcimg/gl/figures/1600152636-S5_6_3-step5-001a.PNG)
 
 6. Press the check mark (see arrow), followed by Yes in the Attention dialog box to save the current settings.  
 
-    ![Saving the changes to the home page](https://bitbucket.org/repo/yRoG7Eb/images/4290535785-S5_6_3-step6-001a.PNG)
+    ![Saving the changes to the home page](https://espec.com/ewcimg/gl/figures/4290535785-S5_6_3-step6-001a.PNG)
 
 7. Program 1 is now pinned to the home page as shown. 
 
-    ![Program 1 pinned to the home page](https://bitbucket.org/repo/yRoG7Eb/images/2745408708-S5_6_3-step7-001a.PNG)
+    ![Program 1 pinned to the home page](https://espec.com/ewcimg/gl/figures/2745408708-S5_6_3-step7-001a.PNG)
 
 ### 5.6.4 Manipulating a Program during its Execution
 
 As stated in Section 5.4, when a program is selected for execution, the GL controller loads that program from its secondary memory (i.e., storage) into its primary memory (i.e., RAM) to start the execution. Thus, during execution, that program can still be loaded (from storage) into the program editor for *editing*, but several editing features are forbidden. If the program has been edited or modified, such as with steps being edited, added or removed, it cannot be saved (in the current program slot), as depicted in the following figure. 
 
-![Program being executed cannot be edited and saved](https://bitbucket.org/repo/yRoG7Eb/images/1693827026-S5_6_4-exec-during-op-001.PNG)
+![Program being executed cannot be edited and saved](https://espec.com/ewcimg/gl/figures/1693827026-S5_6_4-exec-during-op-001.PNG)
 
 However, the edited version may be saved in a different slot under a different name. In addition, that same program cannot be deleted during its execution, as depicted in the following figure. In other words, if you select Program #1 (see arrow), then select **Delete** (see arrow) in the pop-up dialog, an error flag will occur, indicating *cannot delete running program*. 
 
-![Deleting a program during its execution](https://bitbucket.org/repo/yRoG7Eb/images/1336002044-S5_6_4-delete-during-exec-001b.PNG)
+![Deleting a program during its execution](https://espec.com/ewcimg/gl/figures/1336002044-S5_6_4-delete-during-exec-001b.PNG)
 
 ## 5.7 Monitoring Program
 
 Chamber operating mode is displayed in the middle of the status bar at all time. As depicted in the following figure, the chamber is in Program mode. Detailed information of the program being executed is displayed in the Standard Display area (see callout 2 and 3). Their descriptions are listed in the following table. 
 
-![Operating status of program mode](https://bitbucket.org/repo/yRoG7Eb/images/822631156-S5_7_0-monitor-002a.PNG)
+![Operating status of program mode](https://espec.com/ewcimg/gl/figures/822631156-S5_7_0-monitor-002a.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -2188,7 +2188,7 @@ Starting with Page 1, the display focuses on the main information of the operati
 
 **Submonitor, Page 1**: Program Mode 
 
-![Monitor Page 1, displaying information of Program mode](https://bitbucket.org/repo/yRoG7Eb/images/555507061-S5_7_0-monitor-001a.PNG)
+![Monitor Page 1, displaying information of Program mode](https://espec.com/ewcimg/gl/figures/555507061-S5_7_0-monitor-001a.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -2201,7 +2201,7 @@ Submonitor Page 2 displays details of Time Signal outputs and operating status o
 
 **Submonitor, Page 2:** Program Mode 
 
-![Monitor Page 2, displaying information of Program mode](https://bitbucket.org/repo/yRoG7Eb/images/3574379521-S5_7_2-monitor-p2-001a.PNG)
+![Monitor Page 2, displaying information of Program mode](https://espec.com/ewcimg/gl/figures/3574379521-S5_7_2-monitor-p2-001a.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -2216,7 +2216,7 @@ Submonitor Page 3 displays details of chamber operating mode in Standby, Constan
 
 **Submonitor, Page 3:** Program Mode
 
-![Detailed page of operating mode](https://bitbucket.org/repo/yRoG7Eb/images/883617183-S5_7_3-monitor-p3-001aa.PNG)
+![Detailed page of operating mode](https://espec.com/ewcimg/gl/figures/883617183-S5_7_3-monitor-p3-001aa.PNG)
 
 | No. | Description|
 |---|----------------------------------------|
@@ -2229,13 +2229,13 @@ Submonitor Page 3 displays details of chamber operating mode in Standby, Constan
 
 Submonitor Page 4 displays a summary of the current operating mode. It lists all the parameters associated with the current operating mode that include control types and their status, such as temperature (On/Off), humidity (On/Off), time signals (On/Off), refrigeration system (On/Off), etc.    
 
-![Detailed summary of parameters of current Program Mode](https://bitbucket.org/repo/yRoG7Eb/images/2942269458-S5_7_4-monitor-details-002a.PNG)
+![Detailed summary of parameters of current Program Mode](https://espec.com/ewcimg/gl/figures/2942269458-S5_7_4-monitor-details-002a.PNG)
 
 ### 5.7.5 Monitor: Preview and Program Output
 
 Submonitor Page 5 displays details of program output and status. In Standby or Constant mode, this submonitor page is blank. The following figure depicts details of program status, showing set points and process values of temperature and/or humidity, program runtime (both remaining time and elapsed time), and date/time when program will be completed. It also displays program steps and the current step (highlighted) being executed. The scroll bar or paging buttons can be used to preview these steps while the program is being executed. 
 
-![Details outputs of program during execution](https://bitbucket.org/repo/yRoG7Eb/images/923638922-S5_7_5-monitor-preview-002a.PNG)
+![Details outputs of program during execution](https://espec.com/ewcimg/gl/figures/923638922-S5_7_5-monitor-preview-002a.PNG)
 
 | No. | Name | Description |
 |---|------------------|---------------------------------------------------|
@@ -2245,17 +2245,17 @@ Submonitor Page 5 displays details of program output and status. In Standby or C
 
 The following figure illustrates another program containing four steps with Step 4 being carried out. 
 
-![Execution status of a program, step by step](https://bitbucket.org/repo/yRoG7Eb/images/3856978094-S5_7_5-monitor-preview-003.PNG)
+![Execution status of a program, step by step](https://espec.com/ewcimg/gl/figures/3856978094-S5_7_5-monitor-preview-003.PNG)
 
 ### 5.7.6 Monitor: Trend Graph 
 
 Submonitor Page 6, called _**Trend Graph**_, displays detailed scatter plot of data points from the data log (past and present). This graph allows the operator to view a scatter plot of data collected during chamber operation. Data collection can occur in two distinct settings: **Always** and  **Running**. Default setting is **Always**, which means data will be collected during any operating mode. Section 6.3 ("Set Sampling") provides details of these settings.  
 
-![Trend graph of collected data](https://bitbucket.org/repo/yRoG7Eb/images/2746091548-S5_7_6-trend-003.PNG)
+![Trend graph of collected data](https://espec.com/ewcimg/gl/figures/2746091548-S5_7_6-trend-003.PNG)
 
 By default, the trend graph provides a scatter plot of data points collected during the last hour.  Various options of plot range of data accumulated more than one hour can be selected. Data can be downloaded (in whole or in portion) and stored on an external USB device (if connected) or on the local computer if the GL system was accessed remotely. 
 
-![Trend graph showing plots of current data from the chamber](https://bitbucket.org/repo/yRoG7Eb/images/2268754256-S5_7_6-trend-003a.PNG)
+![Trend graph showing plots of current data from the chamber](https://espec.com/ewcimg/gl/figures/2268754256-S5_7_6-trend-003a.PNG)
 
 The trend graph is made up of different components are described as follows:
 
@@ -2274,7 +2274,7 @@ The trend graph is made up of different components are described as follows:
 
 The following is a detailed list of the **Manipulation Buttons**, item 2 in the previous figure (Section 5.7.6). 
 
-![Trend Graph manipulation buttons](https://bitbucket.org/repo/yRoG7Eb/images/3772339018-trend-graph-manip-buttons-001abc.PNG)
+![Trend Graph manipulation buttons](https://espec.com/ewcimg/gl/figures/3772339018-trend-graph-manip-buttons-001abc.PNG)
 
 1. **Auto Refresh**: This Auto Refresh button reconstructs the graph to include data points up to the current time.
 
@@ -2306,11 +2306,11 @@ According to Section 2.3.5, **Setup** can be accessed in two ways: (1) Menu bar,
 
 **Setup via Menu Bar**: This is the primary feature of the menu, where each submenu is accessible under the **Setup** page (depicted in the figure). 
 
-![Setup menu in the menu bar](https://bitbucket.org/repo/yRoG7Eb/images/1028195047-S5-main-setup-menu-000a.PNG)
+![Setup menu in the menu bar](https://espec.com/ewcimg/gl/figures/1028195047-S5-main-setup-menu-000a.PNG)
 
 **System Menu via Hamburger button**: **Setup** can be accessed via the hamburger button in the status bar (see arrow). It provides a direct access via the system menu without affecting the standard display.   
 
-![Setup menu via the system menu of the hamburger button](https://bitbucket.org/repo/yRoG7Eb/images/1370477211-S5-main-setup-sys-menu-000ab.PNG)
+![Setup menu via the system menu of the hamburger button](https://espec.com/ewcimg/gl/figures/1370477211-S5-main-setup-sys-menu-000ab.PNG)
 
 **_Note_**: The **Setup** menu can also be accessed from within the Home page if it is custom configured to contain that menu. 
 
@@ -2493,7 +2493,7 @@ Contents in the trend graph of the **Monitor** menu are dictated by the settings
 
 The **Set Sampling** page consists of three main components: (1) data logging frequency, (2) data logging mode and (3) logging items. It is recommended to clear (i.e., delete) the data log regularly by applying the **Delete all logged Data** button, designated by arrow No. 4 in the following figure, to avoid mass data accumulation both to protect and maintain data storage space and the overall responsiveness of the GL controller system. Data log can be downloaded for archive. Refer to Section 4.9.8 or 5.7.7 for details.   
 
-![Options of the Set Sampling page](https://bitbucket.org/repo/yRoG7Eb/images/3644375677-S5_3-set-sampling-001a.PNG)
+![Options of the Set Sampling page](https://espec.com/ewcimg/gl/figures/3644375677-S5_3-set-sampling-001a.PNG)
 
 | No. | Name               |Description  |
 |---|------------------|---------------------------------------------------|
@@ -2506,7 +2506,7 @@ Data logging is controlled by the sampling frequency and chamber operating mode 
 
 Data points and types (such as, temperature, humidity, etc.) can be manually selected to appear in the trend graph. Selection can be made based on the check mark placed in their respective boxes (see figure below). This page is scrollable to allow all available items be selected and included in the data log. Color decoration can be selected for plot legends. Different logs for a trend graph can be created using the (+) button. The y-axis (vertical) scaling can be adjusted via the Y Axis Max and Y Axis Min buttons. Detailed steps for these settings are discussed in the following sections. 
 
-![Item selection, data type and color options](https://bitbucket.org/repo/yRoG7Eb/images/3968747127-S6_3-set-sampling-003a.PNG)
+![Item selection, data type and color options](https://espec.com/ewcimg/gl/figures/3968747127-S6_3-set-sampling-003a.PNG)
 
 | No. | Description |
 |---|----------------------------------------|
@@ -2530,11 +2530,11 @@ The following procedure outlines the steps to configure data log in any operatin
 
 2. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Setup** (3) followed by **Set Sampling** (4). 
 
-    ![Accessing the Set Sampling page](https://bitbucket.org/repo/yRoG7Eb/images/2960242964-S5_3_1-step1-001a.PNG)
+    ![Accessing the Set Sampling page](https://espec.com/ewcimg/gl/figures/2960242964-S5_3_1-step1-001a.PNG)
 
 3. Press the **Delete all Logged Data** button (see callout 1) to reset data log file. Press the sampling frequency field (see callout 2) and set the value to 5 via the pop-up keypad (not shown). Press the **Always** button (see callout 2). Press the **Save** button to save the current settings. 
  
-    ![Setting up data log file](https://bitbucket.org/repo/yRoG7Eb/images/3028734154-S5_3_1-step3-001aa.PNG)
+    ![Setting up data log file](https://espec.com/ewcimg/gl/figures/3028734154-S5_3_1-step3-001aa.PNG)
 
 4. Data points will consist of the selected items in the default setting. These items are depicted in the above figure with the check mark in their boxes.  
 
@@ -2548,7 +2548,7 @@ The following procedure outlines the steps to configure data log in Program mode
 
 2. Press the **Delete all Logged Data** button (see callout 1) to reset data log file. Press the sampling frequency field (see callout 2) and set the value to 5 via the pop-up keypad (not shown). Press the **Always** button (see callout 2). Press the **Save** button to save the current settings. 
  
-    ![Setting up data log file](https://bitbucket.org/repo/yRoG7Eb/images/3028734154-S5_3_1-step3-001aa.PNG)
+    ![Setting up data log file](https://espec.com/ewcimg/gl/figures/3028734154-S5_3_1-step3-001aa.PNG)
 
 3. Data points will consist of the selected items in the default setting. These items are depicted in the above figure with the check mark in their boxes.
 
@@ -2562,7 +2562,7 @@ This section outlines the steps to create a custom log file for trend graph prev
 
 2. Apply *default* setting and select *status*, *Temp Air SP*, *Temp Prod. SP*, and their counter PV, then save the settings with the **Save** button in the secondary menu. Access **Monitor** and select **Trend** subpage as shown below. 
 
-    ![Default log setting](https://bitbucket.org/repo/yRoG7Eb/images/2342323574-S6_3_3-step2-001.PNG)
+    ![Default log setting](https://espec.com/ewcimg/gl/figures/2342323574-S6_3_3-step2-001.PNG)
 
 3. Press **Setup**, followed by **Set Sampling**.
 
@@ -2584,15 +2584,15 @@ This section outlines the steps to create a custom log file for trend graph prev
 
 8. Press **Monitor**, followed by the **Trend** submonitor page. The log being displayed is the *default* log. 
 
-    ![Trend of default log setting](https://bitbucket.org/repo/yRoG7Eb/images/3813115736-S6_3_3-step8-002.PNG)
+    ![Trend of default log setting](https://espec.com/ewcimg/gl/figures/3813115736-S6_3_3-step8-002.PNG)
 
 9. Press the **Trend** icon in the upper-right (see arrow 1) and check the *custom1* box (arrow 2) to display *custom1* log.   
 
-    ![Selecting custom log](https://bitbucket.org/repo/yRoG7Eb/images/1616083375-S6_3_3-step9-0022a.PNG)
+    ![Selecting custom log](https://espec.com/ewcimg/gl/figures/1616083375-S6_3_3-step9-0022a.PNG)
 
 10. Trend graph based on *custom1* is now displayed, which can be compared to the *default* log. 
 
-    ![Trend graph of custom setting](https://bitbucket.org/repo/yRoG7Eb/images/186329913-S6_3_3-step10-002.PNG)
+    ![Trend graph of custom setting](https://espec.com/ewcimg/gl/figures/186329913-S6_3_3-step10-002.PNG)
 
 ## 6.4 Alarm/Operation History 
 
@@ -2608,11 +2608,11 @@ The quickest way to access and view **Alarm/Operation History** is as follows.
 
 2. Press **Setup** in the menu bar (see arrow 1). Press the **Alarm/Operation History** tab (see arrow 2). 
 
-    ![Accessing the Alarm/Operation History page](https://bitbucket.org/repo/yRoG7Eb/images/4247892763-S5_4-accessing-hist-page-001a.PNG)
+    ![Accessing the Alarm/Operation History page](https://espec.com/ewcimg/gl/figures/4247892763-S5_4-accessing-hist-page-001a.PNG)
 
 The **Alarm/Operation History** consists of three separate subpages, each providing different information of the operation history.
 
-![Operation history of the chamber](https://bitbucket.org/repo/yRoG7Eb/images/3791077674-S5_4-alarm-main-page-001aa.PNG)
+![Operation history of the chamber](https://espec.com/ewcimg/gl/figures/3791077674-S5_4-alarm-main-page-001aa.PNG)
 
 | No. | Name     | Description  | 
 |---|------------------|---------------------------------------------------|
@@ -2625,7 +2625,7 @@ The **Alarm/Operation History** consists of three separate subpages, each provid
 
 Details of alarms and warnings that occurred during chamber operation are tabulated in five separate columns to provide specific information of each event. Events are listed in a top-down order, with recent ones at the top, earlier ones at the bottom.  The table can scroll up or down by swiping the touchscreen in the down/up direction, namely, swipe the touchscreen up to scroll down the table.
 
-![List of Alarm/Warning](https://bitbucket.org/repo/yRoG7Eb/images/2664764610-S5_4_1-alarm-list-002a.PNG)
+![List of Alarm/Warning](https://espec.com/ewcimg/gl/figures/2664764610-S5_4_1-alarm-list-002a.PNG)
 
 | No. | Name    | Description |
 |---|------------------|---------------------------------------------------|
@@ -2644,11 +2644,11 @@ The following procedure outlines the steps to open a trend graph to view details
 
 1. Locate the **Overheating Alarm**, as depicted in the figure below. Press the trend graph icon (see arrow). 
 
-    ![Viewing trend graph and details of the selected alarm](https://bitbucket.org/repo/yRoG7Eb/images/2310942176-S5_4_1-step1-002a.PNG) 
+    ![Viewing trend graph and details of the selected alarm](https://espec.com/ewcimg/gl/figures/2310942176-S5_4_1-step1-002a.PNG) 
 
 2. The timeline in the trend graph indicated that **Overheating Alarm** occurred between 3:41 PM and 3:48 PM (see arrow 1) and was tripped by and during the constant operation. Overheating occurred when the Temp Air process value (PV) reached the SP value. For further analysis, data points of the trend graph may be downloaded via the trend graph manipulation buttons (see arrow 2). Refer to Section 4.9.7 for further details. This trend graph is essentially the trend graph invoked in the **Monitor** page. 
 
-    ![Details of the selected alarm](https://bitbucket.org/repo/yRoG7Eb/images/3000926666-S5_4_1-step2-002a.PNG)
+    ![Details of the selected alarm](https://espec.com/ewcimg/gl/figures/3000926666-S5_4_1-step2-002a.PNG)
 
 3. Press the back button (see arrow 3 in above figure) to return to the Alarm/Warning table.
    
@@ -2657,7 +2657,7 @@ The following procedure outlines the steps to open a trend graph to view details
 
 The second subpage of **Alarm/Operation History** provides a list of chamber operating modes, also consisting of five columns. Operating modes are listed in a top-down order, with recent ones at the top, earlier ones at the bottom. The table can scroll up or down by swiping the touchscreen in the down/up direction, namely, swipe the touchscreen up to scroll down the table. The table in the figure only shows few items on the list; scroll down the table to view earlier operating modes recorded on the table. 
 
-![A table listing operating modes](https://bitbucket.org/repo/yRoG7Eb/images/4127612676-S5_4_2-mode-display-003a.PNG)
+![A table listing operating modes](https://espec.com/ewcimg/gl/figures/4127612676-S5_4_2-mode-display-003a.PNG)
 
 | No. | Name    | Description |
 |---|------------------|---------------------------------------------------|
@@ -2673,11 +2673,11 @@ The following procedure outlines the steps to open a trend graph to view details
 
 1. Locate entry 135 (first column) for the **Alarm**, as depicted in the figure below. Press the trend graph icon (see arrow). 
 
-    ![Viewing trend graph and details of the selected alarm](https://bitbucket.org/repo/yRoG7Eb/images/2676937678-S5_4_2-step1-002a.PNG)
+    ![Viewing trend graph and details of the selected alarm](https://espec.com/ewcimg/gl/figures/2676937678-S5_4_2-step1-002a.PNG)
 
 2. The timeline in the trend graph specifically covers the alarm mode that occurred at 3:41 PM. According to the plot, alarm was tripped due to overheating that occurred when the Temp Air process value (PV) reached the SP value. Data points of this graph may be downloaded (see arrow 2) for analysis. Refer to Section 4.9.7 for further details. 
 
-    ![Details of the selected alarm](https://bitbucket.org/repo/yRoG7Eb/images/3151710646-S5_4_2-step2-002ab.PNG)
+    ![Details of the selected alarm](https://espec.com/ewcimg/gl/figures/3151710646-S5_4_2-step2-002ab.PNG)
 
 3. Press the back button (see arrow 3 in above figure) to return to the operating mode table.
 
@@ -2686,7 +2686,7 @@ The following procedure outlines the steps to open a trend graph to view details
 
 Percentage of each operation mode according to the logged data is presented as a donut chart to provide a quick overview of the overall operating statistics of the chamber, as depicted in the following figure.
 
-![Donut chart display of the overall history of the chamber](https://bitbucket.org/repo/yRoG7Eb/images/3995959319-S5_4-op-stats-001.PNG)
+![Donut chart display of the overall history of the chamber](https://espec.com/ewcimg/gl/figures/3995959319-S5_4-op-stats-001.PNG)
 
 ## 6.5 Set Protection (User Settings)
 
@@ -2694,7 +2694,7 @@ The **Set Protection** page allows the operator to protect the log-in process on
 
 This page also offers other features to extend or limit control on the GL controller system for remote access. The GL controller system offers two unique remote-operation options when it is connected to the local network: (1) remote access via a Web browser on a PC or other web-based device on that local network, and (2) remote access via direct communication with GL native text commands through TCP/IP (LAN communiation) or serial interface. These two options are configurable on the HMI. 
 
-![Set Protection page with options to enable or disable remote access](https://bitbucket.org/repo/yRoG7Eb/images/2021071933-S6_5-set-protection-001a.png)
+![Set Protection page with options to enable or disable remote access](https://espec.com/ewcimg/gl/figures/2021071933-S6_5-set-protection-001a.png)
 
 | No. | Description |
 |---|----------------------------------------|
@@ -2705,7 +2705,7 @@ This page also offers other features to extend or limit control on the GL contro
 
 **_Note:_** Configuration options No. 1, 3 and 4 (in the above table) can only be performed directly on the HMI. If the GL controller system is accessed via a Web browser, only remote TCP/IP or serial communication option is available, as depicted in the following figure. 
 
-![GL controller UI on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/3007255201-S6_5-set-protection-web-002.png)
+![GL controller UI on a Web browser](https://espec.com/ewcimg/gl/figures/3007255201-S6_5-set-protection-web-002.png)
 
 The following procedures provide a quick way to enable (or disable) HMI autologin, remote TCP/IP or serial communication and remote access via a Web browser.      
 
@@ -2728,15 +2728,15 @@ Direct communication with the GL controller at the text-command level is achieva
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://bitbucket.org/repo/yRoG7Eb/images/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://bitbucket.org/repo/yRoG7Eb/images/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
 
 3. Press the **Monitor and Control** button in the Remote TCP/IP Communication field (see arrow) 
 
-    ![Enabling remote TCP/IP communication](https://bitbucket.org/repo/yRoG7Eb/images/936457416-SN2_10_1-step4-001a.png)
+    ![Enabling remote TCP/IP communication](https://espec.com/ewcimg/gl/figures/936457416-SN2_10_1-step4-001a.png)
 
 Refer to Section 7.1.6 for details on how to use remote TCP/IP communication via an SSH terminal emulator, called PuTTY. 
 
@@ -2751,15 +2751,15 @@ The following procedure provides steps to enable local network remote access for
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press the **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://bitbucket.org/repo/yRoG7Eb/images/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://bitbucket.org/repo/yRoG7Eb/images/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
 
 3. Press the **HTTP/HTTPS Access** button (see arrow), followed by **Yes** to confirm the action.
 
-    ![Enabling local network remote access on GL controller](https://bitbucket.org/repo/yRoG7Eb/images/3200028559-SN2_10_2-step3-001a.png)
+    ![Enabling local network remote access on GL controller](https://espec.com/ewcimg/gl/figures/3200028559-SN2_10_2-step3-001a.png)
 
 4. The GL controller system will reboot to apply the setting. 
 
@@ -2783,13 +2783,13 @@ The following figure is the GL controller UI accessed on Google Chrome via the I
 
 http://10.30.200.247/ 
 
-![GL controller on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/2508351595-SN2_10_2-web-access-example1a.png)
+![GL controller on a Web browser](https://espec.com/ewcimg/gl/figures/2508351595-SN2_10_2-web-access-example1a.png)
 
 The following figure is the GL controller UI accessed on Google Chrome via the hostname with: 
 
 http://gl-epl-3.local/
 
-![GL controller on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/1183325582-SN2_10_2-web-access-example2a.png)
+![GL controller on a Web browser](https://espec.com/ewcimg/gl/figures/1183325582-SN2_10_2-web-access-example2a.png)
 
 ## 6.6 ROM/Firmware Information 
 
@@ -2811,7 +2811,7 @@ The **ROM/Firmware Information** page consists of three subpages: (1) Installed 
 
 The **Installed Version** page displays information of the GL controller system that includes name of the package, operating system ID and control version, front-end and back-end versions. 
 
-![Installed version page](https://bitbucket.org/repo/yRoG7Eb/images/2028707115-S5_6_1-subpage1a.PNG)
+![Installed version page](https://espec.com/ewcimg/gl/figures/2028707115-S5_6_1-subpage1a.PNG)
 
 Information on this page can be used to check against the version released by ESPEC.  
 
@@ -2847,11 +2847,11 @@ Manual firmware update can be performed right on the chamber via its HMI. This o
 
 3. Plug the USB device (from step 1) into the USB port as shown:
  
-    ![External ports](https://bitbucket.org/repo/yRoG7Eb/images/1703896270-S5_4_1N-external-ports-001a.PNG)
+    ![External ports](https://espec.com/ewcimg/gl/figures/1703896270-S5_4_1N-external-ports-001a.PNG)
 
 4. Press **Setup** (see arrow 1) followed by **ROM/Firmware Information**; press **Manual Update** subpage (2), then press **Browse** (3) to select the update package from the list on the USB device and press **Accept**. 
 
-    ![Apply firmware update](https://bitbucket.org/repo/yRoG7Eb/images/2491955005-S5_6_3-ROM-info-p3-002ab.PNG)
+    ![Apply firmware update](https://espec.com/ewcimg/gl/figures/2491955005-S5_6_3-ROM-info-p3-002ab.PNG)
 
 5. The system begins to upload the update file which will take several minutes. 
 
@@ -2873,7 +2873,7 @@ Manual firmware update via a local network is another alternative option. Instea
 
 4. Access the **ROM/Firmware Information** page.
 
-    ![Drag and drop the update package](https://bitbucket.org/repo/yRoG7Eb/images/2349967590-S5_6_4-ROM-info-p3-003a.PNG)
+    ![Drag and drop the update package](https://espec.com/ewcimg/gl/figures/2349967590-S5_6_4-ROM-info-p3-003a.PNG)
 
 5. Click **Browse** (see arrow). Navigate to the folder that holds the firmware update package. Drag-and-drop the package in the white box (indicated by the arrow), or click the white box and browse through a folder for the package on the local computer.
 
@@ -2891,7 +2891,7 @@ Manual firmware update via a local network is another alternative option. Instea
 
 The GL controller can rollback its firmware to the previous stable state via the **Rollback** button (depicted in the figure). Rollback can be performed at any time. 
 
-![Rollback a firmware update](https://bitbucket.org/repo/yRoG7Eb/images/4148802009-S5_6_5-rollback-001a.PNG)
+![Rollback a firmware update](https://espec.com/ewcimg/gl/figures/4148802009-S5_6_5-rollback-001a.PNG)
 
 ## 6.7 Set Defrost
 
@@ -2901,7 +2901,7 @@ Frost may form on the cooler in temperature operations below 40 &deg;C. Defrost 
 * If air blowing from the chamber is weak (when the door is opened).
 * If frost or ice forms on test area wall. 
 
-![Operate Defrost mode](https://bitbucket.org/repo/yRoG7Eb/images/3827918121-S8_4_3-defrost-0001b.PNG)
+![Operate Defrost mode](https://espec.com/ewcimg/gl/figures/3827918121-S8_4_3-defrost-0001b.PNG)
 
 There is no automatic defrost operation; hence, this option is greyed out (see above figure). Defrost must be operated manually. The following procedure outlines the general steps to conduct defrost on GL chambers. Refer to your specific chamber manual for instructions on manual defrost operation. 
 
@@ -2909,18 +2909,18 @@ There is no automatic defrost operation; hence, this option is greyed out (see a
 
 1.  Check the main power switch is in the ON position. If the GL controller system is already on and its touchscreen is in sleep mode, tab your finger on the touchscreen and proceed to Step 2. Otherwise, set the main power breaker in the ON position. Within a minute, the touch-screen display will come on. The system automatically logs in using the default user account (called localhost) to operate the chamber. 
 
-    ![Operating Panel at Startup](https://bitbucket.org/repo/yRoG7Eb/images/3959919147-S8_3_8-step1-001.PNG)
+    ![Operating Panel at Startup](https://espec.com/ewcimg/gl/figures/3959919147-S8_3_8-step1-001.PNG)
 
 2. Press the **Hamburger** menu (1) in the status bar. Check to confirm the floating keyboard is enabled. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it. Press **Configuration** (3); then press **Operation Process** (4). 
 
-    ![Accessing Operation Process configuration page](https://bitbucket.org/repo/yRoG7Eb/images/3010205281-S8_3_7-step2-0001a.PNG)
+    ![Accessing Operation Process configuration page](https://espec.com/ewcimg/gl/figures/3010205281-S8_3_7-step2-0001a.PNG)
 
 3. Confirm that the following settings (see arrows) are configured such that the operation is not interrupted or an alarm generated if the chamber is run with the door cracked slightly. 
 
-    ![Disable warning or alarm on door conditions](https://bitbucket.org/repo/yRoG7Eb/images/3269330728-S8_3_7_step2-002a.PNG)
+    ![Disable warning or alarm on door conditions](https://espec.com/ewcimg/gl/figures/3269330728-S8_3_7_step2-002a.PNG)
 
 4. Select one Constant mode (say, Constant 1); make notes of its original settings. Set target temperature to a minimum 70 degrees and set humidity and refrigeration control OFF. (It is unnecessary with temperature-only chambers.)
-    ![Set Temp to 70, Humi/Refrig Off for Constant 1](https://bitbucket.org/repo/yRoG7Eb/images/307414286-S8_4_3-Step4-TH-off-Const1a.PNG)
+    ![Set Temp to 70, Humi/Refrig Off for Constant 1](https://espec.com/ewcimg/gl/figures/307414286-S8_4_3-Step4-TH-off-Const1a.PNG)
 
 5. Start Constant 1 for about 60 minutes with the door closed. 
 
@@ -2934,7 +2934,7 @@ There is no automatic defrost operation; hence, this option is greyed out (see a
 
 Running time meters (i.e., accumulation of operation time) of the vital hardware devices inside the chamber indicate how long each device has been in operation. The high-stage and low-stage compressor, as well as the humidity system, are part of the list. These components are operated by motors; and motors with moving parts are subject to wear. Running time meters are recorded as Total Elapsed time and Time Since Service; they provide information for recommended maintenance when each device has reached its critical service and total runtime.  
 
-![Device total run time](https://bitbucket.org/repo/yRoG7Eb/images/854185372-S5_8-time-meter-page-001a.PNG)
+![Device total run time](https://espec.com/ewcimg/gl/figures/854185372-S5_8-time-meter-page-001a.PNG)
 
 | No.  | Category       | Description                                    |
 |---|------------------|---------------------------------------------------|
@@ -2950,15 +2950,15 @@ If a component has been serviced (or replaced), its record of operation time sho
 
 1. Press **Setup** in the (left) menu bar (see arrow 1). Press **Set Time Meters** (arrow 2). 
 
-    ![Steps to accessing Set Timer Meters from the Menu bar](https://bitbucket.org/repo/yRoG7Eb/images/2310940074-S5_8-step1-001bba.PNG)
+    ![Steps to accessing Set Timer Meters from the Menu bar](https://espec.com/ewcimg/gl/figures/2310940074-S5_8-step1-001bba.PNG)
 
 2. Press the reset button of humidity system (arrow 1). Press Yes (arrow 2).  
 
-    ![Resetting time meters of humidity system](https://bitbucket.org/repo/yRoG7Eb/images/1216486535-S5_8-step2-000a.PNG)
+    ![Resetting time meters of humidity system](https://espec.com/ewcimg/gl/figures/1216486535-S5_8-step2-000a.PNG)
 
 3. The humidity system time meter has been reset.  
 
-    ![Time meter of humidity system has bee nreset](https://bitbucket.org/repo/yRoG7Eb/images/335941189-S5_8-step3-001a.PNG)
+    ![Time meter of humidity system has bee nreset](https://espec.com/ewcimg/gl/figures/335941189-S5_8-step3-001a.PNG)
 
 
 ## 6.9 Set Back Trace 
@@ -2967,7 +2967,7 @@ The GL controller automatically records back trace data during operation. The da
 
 Up to ten back trace data are kept on the list at all time. The first back trace data drops from the list to allow the next back trace data to take the spot; and this process repeats indefinitely in a first-in first-out queue. Back trace data can be manually generated via the **Manual Trigger** button (item 6, below). 
 
-![Back trace page listing back trace data for each alarm occurrence](https://bitbucket.org/repo/yRoG7Eb/images/2707886627-S5_9-back-trace-data-000a.PNG)
+![Back trace page listing back trace data for each alarm occurrence](https://espec.com/ewcimg/gl/figures/2707886627-S5_9-back-trace-data-000a.PNG)
 
 | No. | Category | Description                     |
 |---|------------------|---------------------------------------------------|
@@ -2988,15 +2988,15 @@ The following procedure outlines the steps to access and download the back trace
 
 2. Plug in a USB device into the USB port (see arrow) at the front of the chamber. 
 
-    ![External ports](https://bitbucket.org/repo/yRoG7Eb/images/1703896270-S5_4_1N-external-ports-001a.PNG)
+    ![External ports](https://espec.com/ewcimg/gl/figures/1703896270-S5_4_1N-external-ports-001a.PNG)
 
 3. Press **Setup** in the menu bar (see arrow 1). Press the **Set Back Trace** tab (see arrow 2). 
 
-    ![Accessing the Back Trace page](https://bitbucket.org/repo/yRoG7Eb/images/3438037417-S5_9-step1-001a.PNG)
+    ![Accessing the Back Trace page](https://espec.com/ewcimg/gl/figures/3438037417-S5_9-step1-001a.PNG)
 
 4. Locate alarm ID 003-3000 (see arrow 1). Press the export button (see arrow 2) to export the data file out to the USB device.   
 
-    ![Exporting back trace data for ALM 003-3000](https://bitbucket.org/repo/yRoG7Eb/images/1226316684-S5_9_1-step3-000ab.PNG)
+    ![Exporting back trace data for ALM 003-3000](https://espec.com/ewcimg/gl/figures/1226316684-S5_9_1-step3-000ab.PNG)
 
 5. Back trace data will be stored (automatically) in the external USB device as MS Excel format with extension **.xlsx** with with date/time stamp associated with the alarm.  
 
@@ -3009,15 +3009,15 @@ The back trace data can be created manually in case a diagnostic analysis is nee
 
 1. Press the **Manual Trigger** button (see arrow 6). 
 
-    ![Manually creating back trace data](https://bitbucket.org/repo/yRoG7Eb/images/873379190-S5_9_2-step1-000a.PNG)
+    ![Manually creating back trace data](https://espec.com/ewcimg/gl/figures/873379190-S5_9_2-step1-000a.PNG)
 
 2. The GL controller reads the most recent back trace log and generates the data which may take between 5 to 8 minutes to complete, as indicated by the notification message and the rendering arrow.  
 
-    ![Rendering back trace data](https://bitbucket.org/repo/yRoG7Eb/images/694942249-S5_9_2-step2-002a.PNG)
+    ![Rendering back trace data](https://espec.com/ewcimg/gl/figures/694942249-S5_9_2-step2-002a.PNG)
 
 3. Once data generation is complete, the data file is populated at the bottom of the list. To fetch the data, press the export button (see arrow).   
 
-    ![Back trace data from manual rendering](https://bitbucket.org/repo/yRoG7Eb/images/2413965673-S5_9_2-step3-001a.PNG)
+    ![Back trace data from manual rendering](https://espec.com/ewcimg/gl/figures/2413965673-S5_9_2-step3-001a.PNG)
 
 4. Data file will be exported out to the attached USB device. If this procedure is performed on a PC accessing the GL controller system remotely on a network, the data file will be downloaded and stored in the Downloads folder on the PC. Filename of the data is associated with the current date and the key word ``manual'' with extension **.xlsx**. The data can be open and viewed on MS Excel. 
 
@@ -3025,7 +3025,7 @@ The back trace data can be created manually in case a diagnostic analysis is nee
 
 Data log can be archived as data backup using Samba. This feature (and this page) requires an administrator's privilege to configure the data backup. 
 
-![Data backup via Samba share](https://bitbucket.org/repo/yRoG7Eb/images/2130403341-S6_10-data-download-001.PNG)
+![Data backup via Samba share](https://espec.com/ewcimg/gl/figures/2130403341-S6_10-data-download-001.PNG)
 
 **_Procedure_**:
 
@@ -3039,7 +3039,7 @@ A shared folder must be created on the target server (or computer) that hosts a 
 
 1. Turn on Samba with the check mark in the box to enable the feature. **_Note:_** If this box is not checked, all the required fields are grayed out (cf. previous figure). 
 
-    ![Completing the required fields for Samba data backup](https://bitbucket.org/repo/yRoG7Eb/images/2919750157-S6_10-data-download-002.PNG)
+    ![Completing the required fields for Samba data backup](https://espec.com/ewcimg/gl/figures/2919750157-S6_10-data-download-002.PNG)
 
 2. Set the backup frequency via the drop-down menu. Three options are available: (1) every 5 minutes (default), (2) Once per hour, and (3) Once per day.  
 
@@ -3054,7 +3054,7 @@ A shared folder must be created on the target server (or computer) that hosts a 
 
 The **Accessory** page allows the operator with two control options: (1) HMI screensaver and (2) GL controller power management. The HMI screensaver option is available (and visible) only when operated on the HMI. The following figure depicts both the HMI screensaver and power management options. The hour meter information is posted at the top of this page to indicate how long the instrumentation has been in operation. 
 
-![Accessory page with HMI screensaver and power management options](https://bitbucket.org/repo/yRoG7Eb/images/1616749110-S5_11-accessory-001ab.PNG)
+![Accessory page with HMI screensaver and power management options](https://espec.com/ewcimg/gl/figures/1616749110-S5_11-accessory-001ab.PNG)
 
 | No. | Name       | Description |
 |---|------------------|---------------------------------------------------|
@@ -3080,7 +3080,7 @@ The display and layout of Home and Submonitor Page 2 and Page 3 are customizable
 
 **Home:** The following figure depicts the home page in edit mode. All customizable widgets are indicated by the edit button (see arrow). **_Note:_** Submonitor Page 2 and 3 are similar.
 
-![Home page in edit mode](https://bitbucket.org/repo/yRoG7Eb/images/251006935-S6_12-home-003a.PNG)
+![Home page in edit mode](https://espec.com/ewcimg/gl/figures/251006935-S6_12-home-003a.PNG)
 
 | No. | Name | Description |
 |---|------------------|---------------------------------------------------|
@@ -3090,13 +3090,13 @@ The display and layout of Home and Submonitor Page 2 and Page 3 are customizable
 
 A widget selection window appears when any widget button is activated (see arrows), as depicted in the following figure.
 
-![S6_12-home-003bba.PNG](https://bitbucket.org/repo/yRoG7Eb/images/2901153180-S6_12-home-003bba.PNG)
+![S6_12-home-003bba.PNG](https://espec.com/ewcimg/gl/figures/2901153180-S6_12-home-003bba.PNG)
 
 ### 6.12.1 Widget Page and Selection Options
 
 Four separate menus (**Links**, **Monitor**, **Start/Stop** and **Color**) of the widget page provide different options to customize the functionality of Home, Submonitor Page 2 and Page 3.   
 
-![Widget selection and its menus](https://bitbucket.org/repo/yRoG7Eb/images/3176247319-S6_12-widget-selection-page-001a.PNG)
+![Widget selection and its menus](https://espec.com/ewcimg/gl/figures/3176247319-S6_12-widget-selection-page-001a.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -3192,7 +3192,7 @@ Under this menu, the following can be configured: Set Communication, Operation P
 
 The GL controller system supports four different communication methods: RS485, RS232, GPIB and LAN. The LAN is the standard setting. 
 
-![The Set Communication page](https://bitbucket.org/repo/yRoG7Eb/images/1213643087-S6_1-set-comm-003a.PNG)
+![The Set Communication page](https://espec.com/ewcimg/gl/figures/1213643087-S6_1-set-comm-003a.PNG)
 
 | No. | Name | Description |
 |---|------------------|---------------------------------------------------|
@@ -3208,7 +3208,7 @@ The following figure depicts the RS-485 setup screen. When attempting to communi
 
 **_Note:_** The RS-485 setting used here is the standard protocol. Therefore, the **protocol** selection and **echo back** options are not available.    
 
-![RS-485 protocol and setting](https://bitbucket.org/repo/yRoG7Eb/images/3989606209-S6_1-RS485-cfg-002a.PNG)
+![RS-485 protocol and setting](https://espec.com/ewcimg/gl/figures/3989606209-S6_1-RS485-cfg-002a.PNG)
 
 | No.  | Name   | Description | 
 |---|------------------|---------------------------------------------------|
@@ -3237,7 +3237,7 @@ With the GL controller instrumentation connected to LAN, you can access the cham
 
 **_Note:_** Details of network configuration and Set LAN editing are provided in Chapter 8.  
 
-![LAN network configuration and protocol](https://bitbucket.org/repo/yRoG7Eb/images/3124032764-S7_1_4N-LAN-network-001a.PNG)
+![LAN network configuration and protocol](https://espec.com/ewcimg/gl/figures/3124032764-S7_1_4N-LAN-network-001a.PNG)
 
 | No. | Name     | Description  |
 |---|------------------|---------------------------------------------------|
@@ -3256,7 +3256,7 @@ With the GL controller instrumentation connected to LAN, you can access the cham
 
 With LAN connection, direct communication with the GL controller via its native text commands can be accomplished remotely that can bypass control on the HMI or the Web browser interface. This type of communication can take place via this LAN Communication Test page locally on the HMI or remotely on the Web display. 
 
-![Command prompt and response buffer of LAN Communication Test page](https://bitbucket.org/repo/yRoG7Eb/images/3641070169-S6_1_5-cmd-prompt-001a.PNG)
+![Command prompt and response buffer of LAN Communication Test page](https://espec.com/ewcimg/gl/figures/3641070169-S6_1_5-cmd-prompt-001a.PNG)
 
 | No.  | Name  | Description  | 
 |---|------------------|---------------------------------------------------|
@@ -3269,11 +3269,11 @@ The following procedure outlines the steps to open the command prompt to issues 
 
 1. Press/click **Setup** (in the menu bar or main home page); press/click Configuration; press/click Set Communication; press/click LAN Communication Test (see arrow).  
 
-    ![Command prompt and response buffer](https://bitbucket.org/repo/yRoG7Eb/images/911988068-S6_1_5-cmd-hmi-001a.PNG)
+    ![Command prompt and response buffer](https://espec.com/ewcimg/gl/figures/911988068-S6_1_5-cmd-hmi-001a.PNG)
 
 2. In the command prompt (see arrow), enter: **date?** and press Enter; enter: **rom?** and press Enter; enter: **temp?** and press Enter. Results are shown as follows. 
 
-    ![Command data and response data](https://bitbucket.org/repo/yRoG7Eb/images/609353641-S6_1_5-step2-001a.PNG)
+    ![Command data and response data](https://espec.com/ewcimg/gl/figures/609353641-S6_1_5-step2-001a.PNG)
 
 3. To exit the LAN Communication Test page, access any menu outside of this page. 
 
@@ -3291,7 +3291,7 @@ Examples of GL controller text commands issued on the LAN Communication Test pag
 
 2. Look up the IP address of the GL controller on the Set Communication page, indicated by the IPv4 Address field, under the **eth0** column (see arrow).  
 
-    ![How to locate IP address of GL controller system](https://bitbucket.org/repo/yRoG7Eb/images/3188314483-S6_1_5-network-status-001a.PNG)
+    ![How to locate IP address of GL controller system](https://espec.com/ewcimg/gl/figures/3188314483-S6_1_5-network-status-001a.PNG)
 
 3. Launch PuTTY on your PC and follow the procedure  in the diagram to connect to the GL controller.
     - Enter IP address found in (2). Example: 10.30.200.247
@@ -3299,11 +3299,11 @@ Examples of GL controller text commands issued on the LAN Communication Test pag
     - Select **Raw** for connection type 
     - Click Open to start the communication session
 
-    ![Network configuration on PuTTY](https://bitbucket.org/repo/yRoG7Eb/images/2258019861-S6_1_5-putty-comm-001.PNG) 
+    ![Network configuration on PuTTY](https://espec.com/ewcimg/gl/figures/2258019861-S6_1_5-putty-comm-001.PNG) 
  
 4. Enter "date?" and press Enter; enter "rom?" and press Enter; enter "temp?" and press Enter. Results are shown below.
 
-    ![PuTTY input commands and output responses](https://bitbucket.org/repo/yRoG7Eb/images/1264660407-S6_1_5-putty-cmds-001.PNG) 
+    ![PuTTY input commands and output responses](https://espec.com/ewcimg/gl/figures/1264660407-S6_1_5-putty-cmds-001.PNG) 
  
 5. To end communication, click X and confirm the exit. 
 
@@ -3317,7 +3317,7 @@ Based on this setting, the synchronization can only occur if the GL controller h
 
 On the HMI, date/time information of the GL controller is displayed on the status bar, next to the login status icon. This information is also found on the Set Date/Time page, as depicted in the following figure.  
 
-![Date/Time setting on HMI](https://bitbucket.org/repo/yRoG7Eb/images/138463195-S6_2-datetime-hmi-002aa.PNG)
+![Date/Time setting on HMI](https://espec.com/ewcimg/gl/figures/138463195-S6_2-datetime-hmi-002aa.PNG)
 
 | No.    | Name          | Description   |
 |---|------------------|---------------------------------------------------|
@@ -3341,7 +3341,7 @@ The following procedure outlines the steps to adjust date/time and local time zo
 
 On the Web display, this information can be found on the Set Date/Time page itself, as depicted in the figure. 
 
-![Date/Time setting on Web display](https://bitbucket.org/repo/yRoG7Eb/images/4068765571-S6_2-datetime-web-002a.PNG)
+![Date/Time setting on Web display](https://espec.com/ewcimg/gl/figures/4068765571-S6_2-datetime-web-002a.PNG)
 
 | No.    | Name | Description |
 |---|------------------|---------------------------------------------------|
@@ -3351,7 +3351,7 @@ On the Web display, this information can be found on the Set Date/Time page itse
 
 The following procedure outlines the steps to adjust date and time manually. 
 
-![Manually adjusting date/time](https://bitbucket.org/repo/yRoG7Eb/images/2307331095-S6_2_2-manual-datetime-setting-001bb.PNG)
+![Manually adjusting date/time](https://espec.com/ewcimg/gl/figures/2307331095-S6_2_2-manual-datetime-setting-001bb.PNG)
 
 **_Procedure_**: Manual Date/Time Setting 
 
@@ -3367,7 +3367,7 @@ The following procedure outlines the steps to adjust date and time manually.
 
 If the GL controller does not have access to the Internet, its clock will drift and eventually be out of sync with the real clock. In order to apply autonomous date/time and synchronization, the GL controller must have access to a local time server. This local time server can be added to the top of the NTP list to take priority.      
 
-![NTP setting and adjustment](https://bitbucket.org/repo/yRoG7Eb/images/3188116534-S6_2_3-ntp-001a.PNG)
+![NTP setting and adjustment](https://espec.com/ewcimg/gl/figures/3188116534-S6_2_3-ntp-001a.PNG)
 
 | No.    | Name          | Description |
 |---|------------------|---------------------------------------------------|
@@ -3399,7 +3399,7 @@ To restore the NTP server using Debian date/time protocol, apply the following s
 
 The **Operation Process** page provides options to manage and control the chamber operation when it is interrupted abruptly. In default setting, the chamber will stop any test after resuming from a power outage (that occurred during testing); test operation continues uninterrupted when door is open; door open warning is set to Off.  These three default settings are depicted in the following configure. However, all of them are customizable. 
 
-![Operation Process options](https://bitbucket.org/repo/yRoG7Eb/images/834206548-S6_3-op-process-001a.PNG)
+![Operation Process options](https://espec.com/ewcimg/gl/figures/834206548-S6_3-op-process-001a.PNG)
 
 | No. | Name                | Description  | 
 |---|------------------|---------------------------------------------------|
@@ -3423,13 +3423,13 @@ The following procedure outlines the steps to set the chamber to stop test after
 
 The GL controller supports and allows multiple operators with separate user accounts to control and operate the instrumentation. Each user account has specific roles with read/write privileges to access and operate the system. By default, three user accounts exist on the system, as depicted in the figure. The layout of the **Users** page displays specific roles associated with these users; each may be assigned with specific roles according to the selection in the drop-down list.  
 
-![Users settings page](https://bitbucket.org/repo/yRoG7Eb/images/795481158-S6_4-user-accnt-001a.PNG)
+![Users settings page](https://espec.com/ewcimg/gl/figures/795481158-S6_4-user-accnt-001a.PNG)
 
 For HMI operation, the localhost user has specific roles to operate and control the chamber, including settings in the configuration menu. Refer to the following table.  
 
 For remote access and operation via a network, each user with specific roles on read/write privileges can log in to the GL controller system to operate the chamber. Refer to the following table. 
 
-![The nomenclature of the User Settings submenu](https://bitbucket.org/repo/yRoG7Eb/images/1045510844-S6_4-user-accnt-002a.PNG)
+![The nomenclature of the User Settings submenu](https://espec.com/ewcimg/gl/figures/1045510844-S6_4-user-accnt-002a.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -3446,7 +3446,7 @@ For remote access and operation via a network, each user with specific roles on 
 
 The following procedure outlines the steps to create a user account (called technician) and set certain access privileges to the menu properties. The user can access all operation menus except **Setup**.  
 
-![Creating or Adding a new user account](https://bitbucket.org/repo/yRoG7Eb/images/260381379-S6_4_1-add-user-002a.PNG)
+![Creating or Adding a new user account](https://espec.com/ewcimg/gl/figures/260381379-S6_4_1-add-user-002a.PNG)
 
 **_Procedure_**:
 
@@ -3474,7 +3474,7 @@ The following procedure outlines the steps to remove a user account from the GL 
 
 Conditions of the attainment range and the attainment time can be used to determine whether the chamber has reached the exposure temperature (i.e., set points). The status where the process value falls within the attainment range of the set point for a certain period of time or longer is considered as a set point attainment; that the control is being attained.
 
-![Attainment range settings](https://bitbucket.org/repo/yRoG7Eb/images/2858873299-S6_5-attainment-range-001.PNG)
+![Attainment range settings](https://espec.com/ewcimg/gl/figures/2858873299-S6_5-attainment-range-001.PNG)
 
 The processing of controlling attainment range is active in the following conditions. 
 
@@ -3484,7 +3484,7 @@ The processing of controlling attainment range is active in the following condit
 
 The attainment range must be smaller than the upper and lower deviations, as depicted in the following graph. 
 
-![Temp/Humi attainment range setup](https://bitbucket.org/repo/yRoG7Eb/images/1645091637-S6_5-attainment-setpoint-graph-001.PNG)
+![Temp/Humi attainment range setup](https://espec.com/ewcimg/gl/figures/1645091637-S6_5-attainment-setpoint-graph-001.PNG)
 
 **_Procedure_**: 
 
@@ -3523,7 +3523,7 @@ The names of time signals may be defined by the user. As depicted in the followi
 
 **_Note:_** The number of available time signals depend on the options and/or specifications of the chamber. 
 
-![Names and labels of time signals](https://bitbucket.org/repo/yRoG7Eb/images/3557207195-S6_7-TS-005a.PNG)
+![Names and labels of time signals](https://espec.com/ewcimg/gl/figures/3557207195-S6_7-TS-005a.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -3534,7 +3534,7 @@ The names of time signals may be defined by the user. As depicted in the followi
 
 Once defined, time signal names and labels will appear in the display monitor, Constant and Program setup pages. 
 
-![Effects of time signal names and labels](https://bitbucket.org/repo/yRoG7Eb/images/4168980682-S6_7-TS-006-eg01-eg02a.PNG)
+![Effects of time signal names and labels](https://espec.com/ewcimg/gl/figures/4168980682-S6_7-TS-006-eg01-eg02a.PNG)
 
 The following procedure outlines the steps to customize the time signal names and their On/Off properties (labels), using Time Signal 1 as an example. 
 
@@ -3543,7 +3543,7 @@ The following procedure outlines the steps to customize the time signal names an
 1. Access the **Time Signal Names** page based on the menu sequence: Setup > Configuration > Time Signal Names. If this performance is done via the HMI, refer to Section 2.4.4 and 2.4.5 on how to enable the keyboard/keypad for input.  
 2. Enter "Dry Air Purge" in the field indicated by callout 1; enter "DAP" indicated by callout 2, "Start" by callout 3 and "Stop" by callout 4. 
 
-    ![Example: Customizing Time Signal 1 with descriptive names](https://bitbucket.org/repo/yRoG7Eb/images/3022334899-S6_7-step2-002a.PNG)
+    ![Example: Customizing Time Signal 1 with descriptive names](https://espec.com/ewcimg/gl/figures/3022334899-S6_7-step2-002a.PNG)
 
 3. Save the setting using the **Save** icon (callout 5) and confirm the action in the pop-up dialog. 
 
@@ -3561,19 +3561,19 @@ The **Display Setup** page provides a number of customization options for user i
 
 The label associated with each button indicates its specific setting and behavior. As depicted in the following figure, the highligted buttons indicate the selected options. To customize the setting, press the desired button.
 
-![Display options on HMI setting](https://bitbucket.org/repo/yRoG7Eb/images/3796118120-S6_9-hmi-display-001.png)
+![Display options on HMI setting](https://espec.com/ewcimg/gl/figures/3796118120-S6_9-hmi-display-001.png)
 
 ### 7.9.2 Display Setup on Web Display  
 
 The label associated with each button indicates its specific setting and behavior. As depicted in the following figure, the highligted buttons indicate the selected options. To customize the setting, press the desired button. 
 
-![Display options on Web display setting](https://bitbucket.org/repo/yRoG7Eb/images/1505897642-S6_3-web-001.PNG)
+![Display options on Web display setting](https://espec.com/ewcimg/gl/figures/1505897642-S6_3-web-001.PNG)
 
 ## 7.10 Set Option 
 
 The **Set Option** has a few setting options on proportional band, integral and derivative.  
 
-![GL controller set option](https://bitbucket.org/repo/yRoG7Eb/images/3355872501-S6_10-set-option-001.PNG)
+![GL controller set option](https://espec.com/ewcimg/gl/figures/3355872501-S6_10-set-option-001.PNG)
 
 ## 7.11 Set Language 
 
@@ -3581,7 +3581,7 @@ The GL controller supports multiple languages. The following list outlines the d
 
 The default language is English. The list of available and supported languages on the GL controller system is under the **Set Language** submenu, as depicted in the following figure: **Setup** -> **Configuration** -> **Set Language**. 
 
-![A list of available and supported language on GL controller system](https://bitbucket.org/repo/yRoG7Eb/images/380079532-S2_12-language-selection-001.png)
+![A list of available and supported language on GL controller system](https://espec.com/ewcimg/gl/figures/380079532-S2_12-language-selection-001.png)
 
 Several options are available for selecting a language. The following procedures outline the steps to set and select a desired language for the GL controller user interface. Language selection can be set under any user account and via HMI or remote Web access. 
 
@@ -3593,7 +3593,7 @@ Select a language from within the Home page.
 
 1. Press the **Set Language** button in the home page (see arrow). 
 
-     ![Accessing the Set Language page](https://bitbucket.org/repo/yRoG7Eb/images/602983469-S2_12-step1-Set-Language-button-001a.png)
+     ![Accessing the Set Language page](https://espec.com/ewcimg/gl/figures/602983469-S2_12-step1-Set-Language-button-001a.png)
 
 2. Select the desired language from the list (in the **Set Language** page). 
 
@@ -3620,7 +3620,7 @@ Select a language via the hamburger button.
 
 1. Press the hamburger button (see callout 1); select **Configuration** (callout 2), followed by **Set Language** (callout 3)
 
-    ![Accessing Set Language under the system menu](https://bitbucket.org/repo/yRoG7Eb/images/2719949474-S2_12-procedure3a.png)
+    ![Accessing Set Language under the system menu](https://espec.com/ewcimg/gl/figures/2719949474-S2_12-procedure3a.png)
 
 2. Select the desired language from the list (in the **Set Language** page).
 
@@ -3629,7 +3629,7 @@ Select a language via the hamburger button.
 Two most important features in the **Set Email** page, among other things, are the **admin** password recovery (i.e., revert to factory setting) and automatic alert emails to authorized users. Both features require that the GL controller system has access to the Internet.  
 
 
-![Email configuration page](https://bitbucket.org/repo/yRoG7Eb/images/1708017426-S6_12-set-email-001ab.PNG)
+![Email configuration page](https://espec.com/ewcimg/gl/figures/1708017426-S6_12-set-email-001ab.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -3656,7 +3656,7 @@ To access the Email setup page, be sure to log in as admin (see Section 2.6.3), 
 
 **_Note:_** Section 2.11 also addresses this topic in details and provides a step-by-step setup.
 
-![Enter the admin email for password recovery](https://bitbucket.org/repo/yRoG7Eb/images/512749482-S6_12_1-password-recovery-002a.PNG)
+![Enter the admin email for password recovery](https://espec.com/ewcimg/gl/figures/512749482-S6_12_1-password-recovery-002a.PNG)
 
 **_Procedure_**: 
 
@@ -3678,7 +3678,7 @@ The following procedure outlines the steps to set up e-mail alert to receive not
 
 3. Additional email can be added by clicking the **Add** button. 
 
-    ![Setting alert email options](https://bitbucket.org/repo/yRoG7Eb/images/40339246-S6_12_2-step4-email-setting-001a.PNG)
+    ![Setting alert email options](https://espec.com/ewcimg/gl/figures/40339246-S6_12_2-step4-email-setting-001a.PNG)
  
 4. The **X** button can be used to remove unwanted email address from the list.  
 
@@ -3695,21 +3695,21 @@ This section outlines the steps to recover the admin account and password. It sh
 1. Follow the procedure in Section 2.11.1, Step 1 through Step 3.   
 2. Enter the admin username (admin), then press the **Admin Account Recovery** button (see arrow). 
 
-    ![Accessing the account recovery page](https://bitbucket.org/repo/yRoG7Eb/images/1890319025-S2_11_2-step2-001a.png) 
+    ![Accessing the account recovery page](https://espec.com/ewcimg/gl/figures/1890319025-S2_11_2-step2-001a.png) 
 
 3. (a) If you have set up an account recovery in Section 2.11.1 with your e-mail address, and your GL system is connected to the main network, select the **Send Recovery E-Mail** button (see callout 1). A link to reset the admin account is sent to your e-mail account; open the e-mail and click on the link to access the GL system and set the admin password. (b) If you did not set up an account recovery in Section 2.11.1, copy the contents in the **Message** box (see callout 2) and compose an e-mail based on the given instruction for **To** and **Subject**, ESPEC will respond with a link to access your GL system. (c) Or, with your smartphone, you can use the QR code (see callout 3) to send a message to ESPEC for account recovery. 
       
-    ![Resetting the admin account based on the three options available to you](https://bitbucket.org/repo/yRoG7Eb/images/2696323673-S2_11_2-step3-reset-admin-account-002a.png)
+    ![Resetting the admin account based on the three options available to you](https://espec.com/ewcimg/gl/figures/2696323673-S2_11_2-step3-reset-admin-account-002a.png)
 
 ## 7.13 Set Sound 
 
 The **Set Sound** page offers two options to control the Alarm volume and Warning volume. By default, both volumes are set to maximum level.  
 
-![Alarm and Warning beep level](https://bitbucket.org/repo/yRoG7Eb/images/2321439942-S6_13-sound-page-001.PNG)
+![Alarm and Warning beep level](https://espec.com/ewcimg/gl/figures/2321439942-S6_13-sound-page-001.PNG)
 
 The slider bar on each volume control can be used to adjust volume setting. The speaker icon at each slider bar can be used to turn off the volume or turn it on to maximum level.
 
-![Volume control and adjustment](https://bitbucket.org/repo/yRoG7Eb/images/421474405-S6_13-sound-setting-001aa.PNG)
+![Volume control and adjustment](https://espec.com/ewcimg/gl/figures/421474405-S6_13-sound-setting-001aa.PNG)
 
 | No. | Name | Description |
 |---|------------------|---------------------------------------------------|
@@ -3737,11 +3737,11 @@ Frequently used tasks can be automated by creating and running as a set of instr
 
 **_Note:_** Macros operation page is inaccessible when operated locally; this menu is grayed out on the HMI. It is accessible and available for operation only via a remote access on a Web browser, as shown in the figure below.
 
-![Macros menu and its accessibility](https://bitbucket.org/repo/yRoG7Eb/images/1027942748-S6_15-macros-web-001a.PNG)
+![Macros menu and its accessibility](https://espec.com/ewcimg/gl/figures/1027942748-S6_15-macros-web-001a.PNG)
 
 When activated (via the button in the above figure), the **Macros** operation page (with its classic user interface) is displayed and operated completely inside the GL controller main display area, as depicted in the following figure.   
 
-![Macros operation page](https://bitbucket.org/repo/yRoG7Eb/images/3442052129-S6_15-macros-ui-002.PNG) 
+![Macros operation page](https://espec.com/ewcimg/gl/figures/3442052129-S6_15-macros-ui-002.PNG) 
 
 The following figure depicts the **Macros** setup page with a default scripted action called **Alarm Emails**. The lock symbol indicates that the contents of the **Alarm Emails** script cannot be modified, since it was generated by the GL controller. 
 
@@ -3959,7 +3959,7 @@ This chapter discusses the networking features of the GL controller operation as
 
 As stated in Section 2.1, the GL controller is capable of operating as a standalone system or as a networked system. When the GL controller is connected to a network, its UI can be accessed via a Web browser from any device (e.g., PC, laptop, handheld, smartphone) on the network using either the IP address or the hostname of the GL controller. The entire GL controller system and chamber can be controlled remotely via this Web browser. The following figure depicts the GL controller UI on Google Chrome Web browser, accessed via its IP address. 
 
-![GL controller as a networked system](https://bitbucket.org/repo/yRoG7Eb/images/3796224613-S2_1_2N-gl-homepage-network-003a.PNG)
+![GL controller as a networked system](https://espec.com/ewcimg/gl/figures/3796224613-S2_1_2N-gl-homepage-network-003a.PNG)
 
 The GL controller is programmed to join a DHCP (Dynamic Host Configuration Protocol) network using an IP address provided by the DHCP server.  On a network that does not support DHCP, the GL controller uses its preconfigured IP address (called fallback IP) to join the network; this fallback IP address is based on a Class C private network configuration. The GL controller can also be configured using a specific static protocol with static IP address to join any static network domain. 
 
@@ -4000,20 +4000,20 @@ The following procedure illustrates how to connect the GL controller system to a
 
 1.  Plug a Cat5 or Cat6 Ethernet cable into the RJ-45 Ethernet port at the rear of the chamber (see arrow); this can be done while the GL controller system is still running. **_Note:_** Ethernet connection on the GL controller, like any other network devices, is hot-pluggable. 
 
-    ![Connecting Ethernet cable](https://bitbucket.org/repo/yRoG7Eb/images/4166753972-S7-step2-001a.PNG)
+    ![Connecting Ethernet cable](https://espec.com/ewcimg/gl/figures/4166753972-S7-step2-001a.PNG)
 
 2.  Plug the other end of the cable into an Ethernet port (or a router) that connects to the main network.
 
-    ![DHCP network setup](https://bitbucket.org/repo/yRoG7Eb/images/1766916705-S8_3N-step2-001a.PNG)
+    ![DHCP network setup](https://espec.com/ewcimg/gl/figures/1766916705-S8_3N-step2-001a.PNG)
     
 
 3.  After about 30 seconds, press the hamburger menu in the status bar (1), followed by Configuration (2) and Set Communication (3) in the system menu, as depicted in the following figure.
 
-    ![Looking up GL controller hostname and IP address](https://bitbucket.org/repo/yRoG7Eb/images/2575102693-S7_3_1-step3-002a.PNG)
+    ![Looking up GL controller hostname and IP address](https://espec.com/ewcimg/gl/figures/2575102693-S7_3_1-step3-002a.PNG)
 
 4. The hostname of this GL controller system is **GL-EPL-3-P300**, indicated by callout (1). The hostname of your GL controller will be different and unique, which is associated with the registered serial number. The IP address of the GL controller is listed next to **IPv4 Address**, indicated by callout (2); it is shown as **10.30.100.190**. **_Note:_** The IP address of the GL controller is assigned to **eth0**. Thus, the IP address under the **eth0** column is the one used by the GL controller to join the main network. The IP address (192.168.1.100) assigned to (and listed under) **eth1** is for internal communication between the GL controller and the PLC.
 
-    ![Hostname and IP address of GL controller](https://bitbucket.org/repo/yRoG7Eb/images/1833686550-S7_3_1-step4-002a.PNG)
+    ![Hostname and IP address of GL controller](https://espec.com/ewcimg/gl/figures/1833686550-S7_3_1-step4-002a.PNG)
 
 5.  Connect a PC or a laptop based on the diagram illustrated in step 2. Turn on the computer and confirm that it is connected to the same network that the GL controller is a part of. 
 
@@ -4037,7 +4037,7 @@ This section outlines the steps to set up a private static network connection be
 
 By default, if the GL controller detects a network signal on its **eth0** Ethernet port, it first applies DHCP protocol to request an IP address. If the request fails, the  preconfigured IP address 192.168.0.83, called fallback IP, is used to join the network.
 
-![Fallback IP address](https://bitbucket.org/repo/yRoG7Eb/images/2985967273-S7_4_1-gl-fallback-cfg-001a.PNG)
+![Fallback IP address](https://espec.com/ewcimg/gl/figures/2985967273-S7_4_1-gl-fallback-cfg-001a.PNG)
 
 | No. | Category | Description                   |
 |---|------------------|---------------------------------------------------|
@@ -4066,7 +4066,7 @@ The following procedure outlines the steps to configuration a static network pro
 
 2. Set up Ethernet connection as depicted in the diagram. 
 
-    ![Static network configuration](https://bitbucket.org/repo/yRoG7Eb/images/3958540732-S8_4_1N-gl-static-class-C-network-001a.PNG)
+    ![Static network configuration](https://espec.com/ewcimg/gl/figures/3958540732-S8_4_1N-gl-static-class-C-network-001a.PNG)
 
 3. With the PC turned on, hold down the **Windows** key and press **R** to launch the Run Command dialog box.
 
@@ -4096,11 +4096,11 @@ The following procedure outlines the steps to configuration a static network pro
 
 11. Returning to the GL controller: On the GL controller HMI, press the hamburger menu in the status bar (1), followed by Configuration (2) and Set Communication (3) in the system menu, as depicted below.
 
-    ![Looking up GL controller hostname and IP address](https://bitbucket.org/repo/yRoG7Eb/images/3032867281-S7_4_1-step11-001a.PNG)
+    ![Looking up GL controller hostname and IP address](https://espec.com/ewcimg/gl/figures/3032867281-S7_4_1-step11-001a.PNG)
 
 12. The fallback IP address used by the GL controller is listed next to **IPv4 Address** under **eth0** (see arrow), shown as **192.168.0.83**. **_Note:_** The GL controller IP address is assigned to **eth0**. The IP address (192.168.1.100) assigned to (and listed under) **eth1** is for internal communication between the GL controller and the PLC.
 
-    ![Fallback IP address used by GL](https://bitbucket.org/repo/yRoG7Eb/images/993438973-S7_4_1-fallback-ip-001a.PNG)
+    ![Fallback IP address used by GL](https://espec.com/ewcimg/gl/figures/993438973-S7_4_1-fallback-ip-001a.PNG)
 
 13. To access the GL controller, open a Web browser on your PC and navigate to:  http://192.168.0.83/
 
@@ -4109,7 +4109,7 @@ The following procedure outlines the steps to configuration a static network pro
 
 If multiple PCs are required to access and control the chamber, a network hub can be used to connect all PCs with the GL controller, as depicted in the diagram. The GL controller system will use its fallback IP 192.168.0.83. All PCs on the network must use IP address 192.168.0.x, where x is unique for each PC.
 
-![GL controller static network with multiple PCs](https://bitbucket.org/repo/yRoG7Eb/images/414296829-S8_4_2N-gl-fallback-static-IP-001a.PNG)
+![GL controller static network with multiple PCs](https://espec.com/ewcimg/gl/figures/414296829-S8_4_2N-gl-fallback-static-IP-001a.PNG)
 
 **_Procedure_**:
 
@@ -4139,19 +4139,19 @@ The fallback IP configuration in the Set LAN page will be replaced with that giv
 
 2. Set up Ethernet connection as depicted in the following diagram.
 
-    ![Static network configuration](https://bitbucket.org/repo/yRoG7Eb/images/2178670663-S8_5N-gl-custom-static-step2-001a.PNG)
+    ![Static network configuration](https://espec.com/ewcimg/gl/figures/2178670663-S8_5N-gl-custom-static-step2-001a.PNG)
 
 3. On the GL controller HMI, press the hamburger button (1) in the status bar. Check to confirm the floating keyboard is enabled under the system menu. A diagonal bar over the keyboard indicates it is disabled. Press the keyboard (2) to enable it; press Configuration (3), followed by Set Communication (4), as depicted in the figure.
 
-    ![Looking up GL controller hostname and IP address](https://bitbucket.org/repo/yRoG7Eb/images/956115099-S7_5-step3-002a.PNG)
+    ![Looking up GL controller hostname and IP address](https://espec.com/ewcimg/gl/figures/956115099-S7_5-step3-002a.PNG)
 
 4. Press Set LAN (Network Setup) page, then uncheck the DHCP box (see arrow 1); enter **10.30.200.247** in IP address field (see arrow 2). Enter the rest of the parameters listed in the table above, as depicted in the figure. Press Save (arrow 3) and confirm the action. 
 
-    ![Configure custom static IP](https://bitbucket.org/repo/yRoG7Eb/images/3913041737-S7_5-step4-custom-static-001aa.PNG)
+    ![Configure custom static IP](https://espec.com/ewcimg/gl/figures/3913041737-S7_5-step4-custom-static-001aa.PNG)
 
 5. Back on the Set Communication page, confirm that your custom IP setting is displayed under the **eth0** column, as depicted in the following figure. 
 
-    ![Confirming static IP address](https://bitbucket.org/repo/yRoG7Eb/images/1286559998-S7_5-step5-001a.PNG)
+    ![Confirming static IP address](https://espec.com/ewcimg/gl/figures/1286559998-S7_5-step5-001a.PNG)
 
 6. Confirm that the computer on the network uses the same network protocol. Launch a Web browser on the computer. 
 
@@ -4164,7 +4164,7 @@ The fallback IP configuration in the Set LAN page will be replaced with that giv
 
 GL controller can communicate with each other on the local network. The hostname in the status bar itself is a clickable link; when clicked, a drop-down menu displays a list of clickable links to other GL controller or ESPEC Web Controller systems detected on the local network.
 
-![List of GL Controller on the local network](https://bitbucket.org/repo/yRoG7Eb/images/2210352599-S8-network-monitor-001aa.PNG)
+![List of GL Controller on the local network](https://espec.com/ewcimg/gl/figures/2210352599-S8-network-monitor-001aa.PNG)
 
 | No. | Name | Description | 
 |---|------------------|---------------------------------------------------|
@@ -4394,17 +4394,17 @@ This short example illustrates how to remove **TESTS** from the Monitor tab.
 2. Click the **About/License Terms** submenu (see arrow)
 3. The first subpage of **About/License Terms** appears and the hamburger menu collapses (refer to Figure in Section 10.1).
 
-![Accessing About/License Terms in the status bar](https://bitbucket.org/repo/yRoG7Eb/images/3073468097-gl-status-bar-sys-menu-000a.PNG)
+![Accessing About/License Terms in the status bar](https://espec.com/ewcimg/gl/figures/3073468097-gl-status-bar-sys-menu-000a.PNG)
 
 This submenu provides three subpages, as depicted in the following figure, with the hamburger menu shown as a pre-access action. Details of these subpages are discussed in the following sections. 
 
-![Subpage 1: Software Information of GL Controller](https://bitbucket.org/repo/yRoG7Eb/images/3200454759-system-menu-firmware-002a.PNG)
+![Subpage 1: Software Information of GL Controller](https://espec.com/ewcimg/gl/figures/3200454759-system-menu-firmware-002a.PNG)
 
 ## 10.1 GL Software Information & ESPEC Support Page
 
 The first page (by default) displays general information of the GL controller software, namely, its current firmware version, installed version, package name and version number, date and time firmware was created/installed, etc.
 
-![GL Controller Software Information & Support Page](https://bitbucket.org/repo/yRoG7Eb/images/2495806591-system-menu-001a.PNG)
+![GL Controller Software Information & Support Page](https://espec.com/ewcimg/gl/figures/2495806591-system-menu-001a.PNG)
 
 | No. | Description |
 |----|-------------------------|
@@ -4416,7 +4416,7 @@ The firmware version number (see arrow No. 1) can be used to check against the c
 
 If your GL controller is part of a network system with access to the Internet and the GL controller is accessed via a Web browser from a PC, the *Web Controller Support Page* link (see arrow No. 2), when clicked, points to the support page  on ESPEC website for software download or other support on chamber/software related questions, as depicted in the following figure. Click the back-arrow button (in the upper-left page) to return to the GL controller system.
 
-![ESPEC customer support page](https://bitbucket.org/repo/yRoG7Eb/images/254095340-system-menu-support-page-001.PNG)
+![ESPEC customer support page](https://espec.com/ewcimg/gl/figures/254095340-system-menu-support-page-001.PNG)
 
 **_Note:_** On the HMI, *Web Controller Support Page* link is blocked (inoperative), even when the GL controller system has access to the Internet. 
 
@@ -4424,7 +4424,7 @@ If your GL controller is part of a network system with access to the Internet an
 
 By default, subpage 2 opens and displays the overview of the software license, its legal aspect, and its practical application and usage that all end-users must acknowledge and abide to in order to use the product. 
 
-![End-User's Agreement & Copy Right Notice](https://bitbucket.org/repo/yRoG7Eb/images/2924605868-system-menu-p2-copyright-end-user-001a.PNG)
+![End-User's Agreement & Copy Right Notice](https://espec.com/ewcimg/gl/figures/2924605868-system-menu-p2-copyright-end-user-001a.PNG)
 
 The main focus of this page is on end-user agreement and terms of service. It lists different modules and functions used in the GL controller software which are governed by various license terms and copyrights. End-users are encouraged to view this page in its entirety, including the respective licenses applied to each of them. This page implies that, by using this software (i.e., GL controller software), end-users have read, understood and accepted all the terms outlined herein.
 
@@ -4438,7 +4438,7 @@ The GL controller operation manual is available in two different formats: online
 2. Click the **About/License Terms** submenu (see arrow)
 3. Click subpage 3 (see red arrow in the following figure)
 
-![Embedded ESPEC GL Controller Software, User's Manual](https://bitbucket.org/repo/yRoG7Eb/images/2864348590-system-menu-p3-embedded-manual-001b.PNG)
+![Embedded ESPEC GL Controller Software, User's Manual](https://espec.com/ewcimg/gl/figures/2864348590-system-menu-p3-embedded-manual-001b.PNG)
 
 By default, the first page (or title page) of the document is displayed (see callout No. 1). To access a specific chapter or section, click the table of contents (callout No. 2).   
 
@@ -4530,7 +4530,7 @@ Programming optional features.
 
 The following figure depicts the loops created by the program in the above table. 
 
-![Program with multiple looped counters](https://bitbucket.org/repo/yRoG7Eb/images/3818980958-appdxa-2-3.PNG) 
+![Program with multiple looped counters](https://espec.com/ewcimg/gl/figures/3818980958-appdxa-2-3.PNG) 
 
 
 ## B.1 Specification of HMI (Touch Screen Display) 
@@ -4544,7 +4544,7 @@ The following figure depicts the loops created by the program in the above table
 The GL controller software is an embedded computer powered by Debian
 GNU/Linux distribution running as the operating system (OS). The embedded computer hardware is an x86 64-bit architecture system board, called AAEON UP2Board, designed by AEEON. The following figure depicts the top view of the system board. 
 
-![Top view of the AAEON Up2Square Board](https://bitbucket.org/repo/yRoG7Eb/images/3394677708-up2board.PNG)
+![Top view of the AAEON Up2Square Board](https://espec.com/ewcimg/gl/figures/3394677708-up2board.PNG)
 
 The following hardware specifications are taken from the manufacturer/vendor website: The specs listed in the above table may be found here: [AEEON](https://www.aaeon.com/en/product/detail/iot-gateway-maker-boards-up-squared/specification).
 
@@ -4568,7 +4568,7 @@ The following hardware specifications are taken from the manufacturer/vendor web
 
 For reference, the following figure depicts the Up2Board installed inside the electrical box of the test chamber. 
 
-![AEEON Up2Board inside the electrical box of GL chamber](https://bitbucket.org/repo/yRoG7Eb/images/4146339678-up2board-inst-002.jpg)
+![AEEON Up2Board inside the electrical box of GL chamber](https://espec.com/ewcimg/gl/figures/4146339678-up2board-inst-002.jpg)
 
 ## D.1 FAQ
 
