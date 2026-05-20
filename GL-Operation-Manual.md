@@ -278,13 +278,13 @@ Contents associated with each menu in the menu bar are displayed in the standard
 
 **Home** page and Standard Display: 
 
-![Home: Display area and activate menu](https://bitbucket.org/repo/87eopek/images/3129471487-S4_4_3-fig1B.PNG)
+![Home: Display area and activate menu](https://espec.com/ewcimg/gl/figures/3129471487-S4_4_3-fig1B.PNG)
 
 Refer to Section 2.3.1 for details on the separate elements in the standard display area of the **Home** page. 
 
 **Monitor** page and Standard Display: 
 
-![Monitor: Display area and activate menu](https://bitbucket.org/repo/87eopek/images/908849024-S4_4_3-fig2B.PNG)
+![Monitor: Display area and activate menu](https://espec.com/ewcimg/gl/figures/908849024-S4_4_3-fig2B.PNG)
 
 Refer to Section 2.3.3 for details on the separate elements in the standard display area of the **Monitor** page. 
 
@@ -1216,11 +1216,11 @@ If data from Section 4.9.7 were downloaded via the **Export CSV** and not via th
 
 The following figure displays the CSV file which was directly opened with MS Excel. The time stamp in the first column is wrong; it is still based on UTC time stamp indicated by the arrows. 
 
-![Data file improperly open in MS Excel](https://bitbucket.org/repo/kMrjrgg/images/3599308467-raw-data-downlaoded-001a.PNG)
+![Data file improperly open in MS Excel](https://espec.com/ewcimg/gl/figures/3599308467-raw-data-downlaoded-001a.PNG)
 
 The following figure displays the same CSV file which was properly imported into MS Excel with the correct time stamp conversion for local time indicated by the arrows. 
 
-![Data file properly imported into MS Excel](https://bitbucket.org/repo/kMrjrgg/images/3580293698-imported-data-downlaoded-001a.PNG)
+![Data file properly imported into MS Excel](https://espec.com/ewcimg/gl/figures/3580293698-imported-data-downlaoded-001a.PNG)
 
 The proper way to handle this CSV file is to import it using the following procedure to render the correct conversion of the UTC time to the local time on all data points. 
 
@@ -1397,11 +1397,11 @@ The following are few examples and guidelines on how to set up counters in a pro
 
 **Example 1:** Two counters in a program, each contains a group of steps, can be set up such that they perform the loop independently in the order that they appear (from left to right in the diagram). 
 
-![Two separate counters in a program](https://bitbucket.org/repo/kMrjrgg/images/1994035793-S5_3_1-counter-ex1-001.PNG)
+![Two separate counters in a program](https://espec.com/ewcimg/gl/figures/1994035793-S5_3_1-counter-ex1-001.PNG)
 
 The following figure depicts the actual markings of these two separate counters within the program. 
 
-![Actual program containing two separate coutners](https://bitbucket.org/repo/kMrjrgg/images/3647257293-S5_3_1-counter-ex1-002.PNG)  
+![Actual program containing two separate coutners](https://espec.com/ewcimg/gl/figures/3647257293-S5_3_1-counter-ex1-002.PNG)  
 
 To study the behavior and output of the above program, perform the following steps. 
 
@@ -1415,21 +1415,21 @@ To study the behavior and output of the above program, perform the following ste
 
 **Example 2:** Two counters nested in a program; the inner counter (Counter B) is performed first inside Counter A.
 
-![Two separate counters nested within the program](https://bitbucket.org/repo/kMrjrgg/images/2591358377-S5_3_1-counter-ex2-001.PNG)
+![Two separate counters nested within the program](https://espec.com/ewcimg/gl/figures/2591358377-S5_3_1-counter-ex2-001.PNG)
 
 The following figure depicts the actual markings of these two separate counters nested inside the program.
 
-![Actual program containing two nested counters](https://bitbucket.org/repo/kMrjrgg/images/1348622529-S5_3_1-counter-ex2-002.PNG)
+![Actual program containing two nested counters](https://espec.com/ewcimg/gl/figures/1348622529-S5_3_1-counter-ex2-002.PNG)
 
 **Example 3:** On paper, two counters nested inside one another on the same start and end steps can be considered as "combining" the number of cycles.
 
-![Two separate counters combine the total number of cycles](https://bitbucket.org/repo/kMrjrgg/images/3037704782-S5_3_1-counter-ex3-001.PNG)
+![Two separate counters combine the total number of cycles](https://espec.com/ewcimg/gl/figures/3037704782-S5_3_1-counter-ex3-001.PNG)
 
 In actual programming, these two counters are nothing more than the combined number of cycles, thus, using a single loop to achieve the goal by repeating the number cycles 9 (6+3) times.
 
 **Example 4:** Here is an example of an unusual counter setup which should be avoided. Logically, it is an impossible setup in which the start steps and end steps of the two counters intersecting one another. With the GL controller, it is not an impossible but an abnormal setup. To avoid unpredictable program behavior and outcome, no two (or more) counters should be configured with their start steps and end steps intersecting each other, as shown below.    
 
-![An impossible counter nesting](https://bitbucket.org/repo/kMrjrgg/images/4175884769-S5_3_1-counter-ex4-001.PNG)
+![An impossible counter nesting](https://espec.com/ewcimg/gl/figures/4175884769-S5_3_1-counter-ex4-001.PNG)
 
 The following figure depicts the actual markings of these two separate counters intersecting their start steps and end steps which form a strange outcome during program execution.  
 
@@ -2322,7 +2322,7 @@ The following sections describe these submenus in the order they appear accordin
 
 The **Timers** tab provides a quick way to apply the Macro Editor to automate a simple macro action to extend the operating mode of the chamber. There are two timer types: One-time timer and repeated timer.  The one-time timer or one-shot timer allows an operator to set up a single (hence, one-time) operation on the chamber, while the repeated timer permits an operator to set up a repeated operation on the chamber. The repeated timer will operate indefinitely until it is disabled. The following figure depicts these two timer types. 
 
-![Example of one-time and repeated timer operation](https://bitbucket.org/repo/87eopek/images/4083199896-illustrationtimer--001a.PNG)
+![Example of one-time and repeated timer operation](https://espec.com/ewcimg/gl/figures/4083199896-illustrationtimer--001a.PNG)
 
 1. **One-Time**: This timer fires the constant mode operation at 3:06:58 PM on 9/6/2023. The timer instruction and 3:06:58 PM must be configured ahead of time, later than the current time in order for the operation to take effect. For this reason, the GL controller date/time must synchronize with the current or local date/time (refer to **Date/Time Settings** under the **Settings** menu for detail). The one-shot timer is date/time dependent. 
 
@@ -2345,15 +2345,15 @@ The following example illustrates how to set a one-shot timer to switch the cham
 3. Touch or click the **ADD TIMER** bar
 4. Select/confirm that **One Time** is selected from the drop-down list of the **Timer** type; by default, **One Time** is selected.
 
-    ![Setting a one-time automation](https://bitbucket.org/repo/87eopek/images/689094357-one-shot-timer-000a.PNG)
+    ![Setting a one-time automation](https://espec.com/ewcimg/gl/figures/689094357-one-shot-timer-000a.PNG)
 
 5. Touch or click the date/time field under the **Timer Properties** and apply the calendar and time to set the desired time. **Note**: Date and time must be ahead of the current date and time on the GL controller system. 
 
-    ![Set date/time for a one-shot action](https://bitbucket.org/repo/87eopek/images/3455739059-date-time-001aaa.PNG)
+    ![Set date/time for a one-shot action](https://espec.com/ewcimg/gl/figures/3455739059-date-time-001aaa.PNG)
 
     **Note**: For a one-time operation, it is easier to use the Offset button (on the right of the date/time field) to adjust the future time, as depicted by the arrows in the following figure. Here, the GL controller will add the time to the current time to calculate when this action will fire.
    
-    ![Using the time-offset calculator](https://bitbucket.org/repo/87eopek/images/2503503837-calendar-offset-001aa.PNG)
+    ![Using the time-offset calculator](https://espec.com/ewcimg/gl/figures/2503503837-calendar-offset-001aa.PNG)
    
 6. Under **Operation**, select **Program: Run Program**
 
@@ -2363,7 +2363,7 @@ The following example illustrates how to set a one-shot timer to switch the cham
 
 9. Apply the setting with the **APPLY** button
 
-    ![Program mode for a one-time start](https://bitbucket.org/repo/87eopek/images/1332814146-set-program-mode-1.PNG)
+    ![Program mode for a one-time start](https://espec.com/ewcimg/gl/figures/1332814146-set-program-mode-1.PNG)
 
     **Note**: Both the **Save** and **APPLY** buttons provide the same effect. Either button can be used to save the settings and apply the action.  
 
@@ -2375,7 +2375,7 @@ The one-shot or repeated timer can be removed from or added to the **Timers** li
 
 To add a new timer and use it, simply apply the **ADD TIMER** button. The following figure illustrates how a second timer is added to switch the chamber from a program mode (activated by the first timer) to **Constant**. Here, program from slot 21 gets executed (by the timer in the first line) at 1:20:15 PM, with execution time to last several hours. The timer in line 2 will switch the chamber to **Constant** mode at 2:00:00 PM. 
 
-![Setting additional one-shot timer after the first](https://bitbucket.org/repo/87eopek/images/2397509582-set-new-timmer-003.PNG)
+![Setting additional one-shot timer after the first](https://espec.com/ewcimg/gl/figures/2397509582-set-new-timmer-003.PNG)
 
 Different timers on the list can be enabled or disabled using the **Enabled** box. Additional timer can be added to the **Timers** list and updated to take effect, provided the time is set for future time. 
 
@@ -2401,11 +2401,11 @@ The following example illustrates how to configure a one-shot timer to stop the 
 
 8. Apply the setting with the **APPLY** button. The timer is now saved in the Macros list. 
 
-    ![Scheduled a one-time timer to set chamber in Constant mode](https://bitbucket.org/repo/87eopek/images/122092262-p300-timer-prog-to-const-001.PNG)
+    ![Scheduled a one-time timer to set chamber in Constant mode](https://espec.com/ewcimg/gl/figures/122092262-p300-timer-prog-to-const-001.PNG)
 
 9. The timer is activated at the set time, as depicted in the Macros list under the Operation Timer 1 script. To view the Operation Timer 1 action, access the Settings menu and select Macros from the submenu. 
 
-    ![Macros action recorded on the one-time Timer](https://bitbucket.org/repo/87eopek/images/4142389927-p300-timer-prog-to-const-001a.PNG)
+    ![Macros action recorded on the one-time Timer](https://espec.com/ewcimg/gl/figures/4142389927-p300-timer-prog-to-const-001a.PNG)
 
 ### 6.1.4 Program Mode: Weekly Repetition  
 
@@ -2435,7 +2435,7 @@ With a weekly repeated timer, a program can start on a certain day, at a certain
 
 11. Apply the setting using the **APPLY** button. The complete configuration is depicted in the following example. 
 
-    ![Single-day weekly timer](https://bitbucket.org/repo/87eopek/images/2240313602-p300-timer-prog-repeatedly-001.PNG)
+    ![Single-day weekly timer](https://espec.com/ewcimg/gl/figures/2240313602-p300-timer-prog-repeatedly-001.PNG)
 
 This timer can be disabled or enabled by manipulating the **Enabled** box. If you stop the program or switch the chamber to a different mode (such as, **Constant**), while this timer is still enabled, the selected program will recur on Tuesday at 4:00 PM the following week. To disable the timer permanently, it must be removed from the list (with the X and APPLY button).
 
@@ -2465,11 +2465,11 @@ The following example illustrates how to execute a program on a daily basis, fro
 
 10. Apply the settings with the **APPLY** button. The complete configuration is depicted in the following figure. 
 
-    ![Timer setting for everyday of the week](https://bitbucket.org/repo/kMrjrgg/images/777446160-es102-prog-run-weekly-001b.PNG)
+    ![Timer setting for everyday of the week](https://espec.com/ewcimg/gl/figures/777446160-es102-prog-run-weekly-001b.PNG)
 
 The following trend graph is a result of the timer from a different chamber (used for illustration here) with its configuration set to run over several days. The trend graph was produced by extrapolating the data from the last three days (Friday through Sunday). It shows how program was repeated each day at 6:05 PM and ended shortly before 9:00 AM, as indicated by the status bar at the bottom of the graph. The chamber was put in a **Standby** mode until 6:05 PM, at which time the program recurred.
 
-![Trend graph of chamber controlled by a timer](https://bitbucket.org/repo/87eopek/images/2656486419-ex10_7_4ab.PNG)
+![Trend graph of chamber controlled by a timer](https://espec.com/ewcimg/gl/figures/2656486419-ex10_7_4ab.PNG)
 
 This timer can be disabled or enabled by manipulating the **Enabled** box. If you stop the program or switch the chamber to a different mode (such as, **Constant**), while this timer is still enabled, the selected program will recur on the next day. To disable it permanently, the timer can be removed from the list (with the X and APPLY button).  
 
@@ -2479,7 +2479,7 @@ The **Timers** list may contain multiple timers with different instructions for 
 
 The following figure depicts a list of multiple timers, each with a specific function and operation, which has been prepared to execute in the top-to-bottom paradigm. 
 
-![Multiple sequential timer oeprations](https://bitbucket.org/repo/87eopek/images/3002991730-multiple-tiemrs-s1076.PNG)
+![Multiple sequential timer oeprations](https://espec.com/ewcimg/gl/figures/3002991730-multiple-tiemrs-s1076.PNG)
 
 Each entry in the above figure is added after the previous one (above it) has been executed. All of which are enabled by default. Only timer 1 (top line) and timer 4 (bottom line) remain in effect, since the middle two are one-shot timers. In addition, the last timer is also a one-shot timer and it will end after the program it has executed has ended. Each timer causes action to take over the previous one. 
 
@@ -2820,7 +2820,7 @@ Information on this page can be used to check against the version released by ES
 
 The **Over-the-Air Update** page displays information about automatic update and remote management service. The process provides remote service support with risk tolerant and efficient over-the-air update via a cloud service provider (called Mender IO) through a unique registration number linked to each GL controller system (and chamber). 
 
-![Over-the-Air Update setup page](https://bitbucket.org/repo/kMrjrgg/images/1079910449-S5_6_2-subpage2a.PNG)
+![Over-the-Air Update setup page](https://espec.com/ewcimg/gl/figures/1079910449-S5_6_2-subpage2a.PNG)
 
 Automatic firmware update is enabled by default with the check mark in the box (depicted in the figure). Over-the-Air update can only happen if the target GL controller system has access to the Internet. This update option can be disabled by the customer by unchecking the box. If a new update package is available, update process will commence when the target chamber is in standby mode. 
 
@@ -2877,15 +2877,15 @@ Manual firmware update via a local network is another alternative option. Instea
 
 5. Click **Browse** (see arrow). Navigate to the folder that holds the firmware update package. Drag-and-drop the package in the white box (indicated by the arrow), or click the white box and browse through a folder for the package on the local computer.
 
-    ![Manual update configuration](https://bitbucket.org/repo/kMrjrgg/images/3439596792-offline-local-network-firmware-update-001a.PNG)
+    ![Manual update configuration](https://espec.com/ewcimg/gl/figures/3439596792-offline-local-network-firmware-update-001a.PNG)
 
 6. Once an update package has been loaded, the system begins to install the new firmware, as shown in the following figure. 
 
-    ![System moves to perform firmware update](https://bitbucket.org/repo/kMrjrgg/images/560545122-firmware-update-manual-003.PNG)
+    ![System moves to perform firmware update](https://espec.com/ewcimg/gl/figures/560545122-firmware-update-manual-003.PNG)
 
 7. Click **REBOOT**, as indicated in the figure, to restart the system.
 
-    ![Firmware update is complete](https://bitbucket.org/repo/kMrjrgg/images/1919695065-firmware-update-manual-004.PNG)    
+    ![Firmware update is complete](https://espec.com/ewcimg/gl/figures/1919695065-firmware-update-manual-004.PNG)    
 
 ### 6.6.5 Rollback Firmware 
 
@@ -3110,19 +3110,19 @@ Four separate menus (**Links**, **Monitor**, **Start/Stop** and **Color**) of th
 
 **General Links:** The general links page consists of widget selection options from four different categories as depicted in the figure. 
 
-![General Link page](https://bitbucket.org/repo/kMrjrgg/images/1849484488-S6_12_1-links-001.PNG)
+![General Link page](https://espec.com/ewcimg/gl/figures/1849484488-S6_12_1-links-001.PNG)
 
 **Monitor Links:** The monitor links page consists of four separate display categories for monitoring options, as depicted in the figure.  
 
-![Monitor Link page](https://bitbucket.org/repo/kMrjrgg/images/313774186-S6_12_1-monitor-001.PNG)
+![Monitor Link page](https://espec.com/ewcimg/gl/figures/313774186-S6_12_1-monitor-001.PNG)
 
 **Operation Links:** The operation links page consists of two separate categories related to *Constant Run* and *Program Run* options. 
 
-![Operation Link page](https://bitbucket.org/repo/kMrjrgg/images/1969713226-S6_12_1-startstop-001.PNG)
+![Operation Link page](https://espec.com/ewcimg/gl/figures/1969713226-S6_12_1-startstop-001.PNG)
 
 **Color Options:** The color option page consists of a list of different color selection used for decoration or personalization, as depicted in the figure. 
 
-![Color selection options](https://bitbucket.org/repo/kMrjrgg/images/2953613789-S6_12_1-colors-001.PNG)
+![Color selection options](https://espec.com/ewcimg/gl/figures/2953613789-S6_12_1-colors-001.PNG)
 
 ### 6.12.2 General Widget Editing Procedure
 
@@ -3136,19 +3136,19 @@ The following procedure outlines the general steps to edit the links on the Home
 
 3. Press the edit button in the secondary menu (see arrow).
 
-    ![Set the Home page in edit mode](https://bitbucket.org/repo/kMrjrgg/images/1006079423-S6_12_2-step3-001a.PNG)
+    ![Set the Home page in edit mode](https://espec.com/ewcimg/gl/figures/1006079423-S6_12_2-step3-001a.PNG)
 
 4. Press the edit button of the desired widget to be edited (see arrow). Example: Edit the *Start Prog. 1* widget.   
 
-    ![Select a widget or link for editing](https://bitbucket.org/repo/kMrjrgg/images/4269976903-S6_12_2-step4-001a.PNG)
+    ![Select a widget or link for editing](https://espec.com/ewcimg/gl/figures/4269976903-S6_12_2-step4-001a.PNG)
 
 5. Select a new widget to replace the current one. Example: Select *Set Sampling* (see arrow). **_Note:_** Program 2 or 3, etc., may be selected. This example illustrates that any widget can be used as a replacement. To remove the selected (current) widget, press **Delete**; to close the widget selection window, press **Close**. 
 
-    ![Select a new widget or delete the current one](https://bitbucket.org/repo/kMrjrgg/images/4259717268-S6_12_2-step5-001aa.PNG)
+    ![Select a new widget or delete the current one](https://espec.com/ewcimg/gl/figures/4259717268-S6_12_2-step5-001aa.PNG)
 
 6. Press the check button, followed by Yes (in dialog box), to save the setting. Or, press the back button followed by Yes to cancel the editing task.
 
-    ![Save new settings or cancel entire operration](https://bitbucket.org/repo/kMrjrgg/images/4111005989-S6_12_2-step6-001a.PNG)
+    ![Save new settings or cancel entire operration](https://espec.com/ewcimg/gl/figures/4111005989-S6_12_2-step6-001a.PNG)
 
 ### 6.12.3 General Widget Creating Procedure
 
@@ -3162,21 +3162,21 @@ The following procedure outlines the general steps to create a new link on the H
 
 3. Press the edit button in the secondary menu (see arrow).
 
-    ![Set the Home page in edit mode](https://bitbucket.org/repo/kMrjrgg/images/1006079423-S6_12_2-step3-001a.PNG)
+    ![Set the Home page in edit mode](https://espec.com/ewcimg/gl/figures/1006079423-S6_12_2-step3-001a.PNG)
 
 4. Press the plus (+) button to create a new widget (see arrow). 
 
-    ![Creating a new widget](https://bitbucket.org/repo/kMrjrgg/images/1671121483-S6_12_3-step4-001a.PNG)
+    ![Creating a new widget](https://espec.com/ewcimg/gl/figures/1671121483-S6_12_3-step4-001a.PNG)
 
 5. The new widget is placed at the bottom of the display area (scroll down if necessary to access it).
 
 6. Press (or Click) and drag the widget to a desired location. 
 
-    ![Positioning the widget in the layout](https://bitbucket.org/repo/kMrjrgg/images/2751405702-S6_12_3-step6-001a.PNG)
+    ![Positioning the widget in the layout](https://espec.com/ewcimg/gl/figures/2751405702-S6_12_3-step6-001a.PNG)
 
 7. Press the edit button of the widget to create a new link (see arrow). 
 
-    ![Editing the new widget](https://bitbucket.org/repo/kMrjrgg/images/2095987255-S6_12_3-step7-001a.PNG)
+    ![Editing the new widget](https://espec.com/ewcimg/gl/figures/2095987255-S6_12_3-step7-001a.PNG)
 
 8. Repeat steps 4 through 6 in Section 6.12.2. 
 
@@ -3745,7 +3745,7 @@ When activated (via the button in the above figure), the **Macros** operation pa
 
 The following figure depicts the **Macros** setup page with a default scripted action called **Alarm Emails**. The lock symbol indicates that the contents of the **Alarm Emails** script cannot be modified, since it was generated by the GL controller. 
 
-![Macros main display page](https://bitbucket.org/repo/kMrjrgg/images/3517169944-macros-main-page-001a.PNG)
+![Macros main display page](https://espec.com/ewcimg/gl/figures/3517169944-macros-main-page-001a.PNG)
 
 The submenu of **Macros** consists of four main operation buttons for managing and manipulating the macro scripted profiles.
 
@@ -3765,7 +3765,7 @@ The submenu of **Macros** consists of four main operation buttons for managing a
 
 A macro script can be created to contain various trigger options. The **Create New** button, when clicked, launches the macro editor, within which the operator can compose the macro scripts to set different alert and trigger options. The components of the macro editor are listed as follows: 
 
-![Macro trigger modes/options](https://bitbucket.org/repo/kMrjrgg/images/3811481287-P300-macro-editor-trigger-type-001a.PNG)
+![Macro trigger modes/options](https://espec.com/ewcimg/gl/figures/3811481287-P300-macro-editor-trigger-type-001a.PNG)
 
 1. **Name**: A macro has a unique name to identify its action or task. 
 
@@ -3775,15 +3775,15 @@ A macro script can be created to contain various trigger options. The **Create N
 
     * **Always**: The macro will run every time. This type of trigger is not recommended.
 
-         ![Trigger mode with always option](https://bitbucket.org/repo/kMrjrgg/images/81948110-P300-trigger-always-001.PNG)
+         ![Trigger mode with always option](https://espec.com/ewcimg/gl/figures/81948110-P300-trigger-always-001.PNG)
 
     * **Never (Manual Only)**: The macro must be manually triggered by an authorized operator or an API request.
 
-         ![Trigger mode with manual](https://bitbucket.org/repo/kMrjrgg/images/3306130436-P300-macro-manual-trigger-001.PNG)
+         ![Trigger mode with manual](https://espec.com/ewcimg/gl/figures/3306130436-P300-macro-manual-trigger-001.PNG)
 
     * **Program State**: The macro script will run when an execution state in the selected program has changed based on the parameters listed in the following figure.
 
-         ![P300-macro-prog-state-001a.PNG](https://bitbucket.org/repo/kMrjrgg/images/2155600691-P300-macro-prog-state-001a.PNG)
+         ![P300-macro-prog-state-001a.PNG](https://espec.com/ewcimg/gl/figures/2155600691-P300-macro-prog-state-001a.PNG)
 
          * **Program State**: Under the Program State options (drop-down menu in the above figure), a trigger alert can happen when there is a change in the program execution (designated as Program Changed), when a program has started or stopped (Program Started, Program Stopped); or a step within the executed program has changed (Step Changed), or a step has started or stopped (Step Started, Step Stopped). All of these options can be incorporated into the Program State trigger type. 
          * **Program**: A specific program may be selected to trigger the effect if the condition is met. If **Any** (default setting) is selected, any program will cause the trigger effect if the trigger condition during execution is met. 
@@ -3791,22 +3791,22 @@ A macro script can be created to contain various trigger options. The **Create N
 
     * **Alarm State**: The macro will run when the state of an alarm has changed. The parameters that specify the alarm state are listed in the drop-down menu shown in the following figure. The alarm list is chamber and PLC dependent. 
 
-         ![Trigger alarm options](https://bitbucket.org/repo/kMrjrgg/images/2246722414-P300-trigger-alarm-state-001a.PNG)
+         ![Trigger alarm options](https://espec.com/ewcimg/gl/figures/2246722414-P300-trigger-alarm-state-001a.PNG)
    
     * **Date/Time Trigger**: The macro will run at a specified time or date and time with periodic operation. When the date/time matches the configured "Month", "Day of the Month", "Year", "Day of the Week", "Hour", "Minute", and "Second" the macro will fire. This operation can be configured for a one-time trigger or a periodic trigger, as depicted in the following figures. 
 
-         ![One-shot trigger based on date/time settings](https://bitbucket.org/repo/kMrjrgg/images/4216476246-P300-macro-date-time-trigger-one-shot-002.PNG)
-         ![Periodic trigger based on date/time settings](https://bitbucket.org/repo/kMrjrgg/images/3675414021-P300-trigger-datetime-periodic-001.PNG)
+         ![One-shot trigger based on date/time settings](https://espec.com/ewcimg/gl/figures/4216476246-P300-macro-date-time-trigger-one-shot-002.PNG)
+         ![Periodic trigger based on date/time settings](https://espec.com/ewcimg/gl/figures/3675414021-P300-trigger-datetime-periodic-001.PNG)
 
     * Additional trigger types can be selected from the trigger list that include time signals, loop temperature, custom expression and logical operations. All of which have the same programming or scripting paradigm based on specific parameters and trigger conditions. A single macro script can be created to monitor a list of programs, their status or conditions, using a set of complex logical operations selected from the list of trigger types (such as, **and**, **or**, **not**). 
 
 4. **Multiple Trigger Types**: Additional trigger types can be added via the (+/-) button, with options to insert additional trigger type using **Insert Before** or **Insert After** buttons. Trigger type can be removed from the list via the **Delete** button.
 
-    ![Three trigger types in macro script](https://bitbucket.org/repo/kMrjrgg/images/3590729099-P300-macro-3-trigger-001.PNG)
+    ![Three trigger types in macro script](https://espec.com/ewcimg/gl/figures/3590729099-P300-macro-3-trigger-001.PNG)
 
 5. **APPEND**: The action or actions of the trigger (item 3, above) can be implemented in the body of the **Operations** template. The **APPEND** button can be applied to add and compose the trigger operations. The components of the trigger operations are outlined as follows: 
 
-    ![Components of trigger oeprations](https://bitbucket.org/repo/kMrjrgg/images/4157574869-P300-macro-operations-002a.PNG)
+    ![Components of trigger oeprations](https://espec.com/ewcimg/gl/figures/4157574869-P300-macro-operations-002a.PNG)
 
      | Label | Name   | Description |
      |------|-----------------|------------------------------------------------|
@@ -3822,19 +3822,19 @@ A macro script can be created to contain various trigger options. The **Create N
 
 6. **Operations**: Components of the trigger **Operations** are outlined in the previous and the following figure. The default operation type is **E-Mail: Send a custom email**. Different operation types can be selected from the list. Each selected type is used in the conditional statement to trip the operation. Multiple types can be implemented by applying the (+/-) button. The operation type thus consists of three fields: (1) who to send the alert, (2) subject of the alert, (3) message of the alert.  Multiple operations can be added using the **APPEND** button to create additional or multiple operations. 
 
-    ![Options of trigger components](https://bitbucket.org/repo/kMrjrgg/images/2901991376-P300-macro-operation-001c.PNG)
+    ![Options of trigger components](https://espec.com/ewcimg/gl/figures/2901991376-P300-macro-operation-001c.PNG)
 
 7. **File Manipulation**: Three file manipulation options are available in the main macro editor when the **Create New** option is applied. These are **Export to local file**, **Import from local file** and **Save**. 
 
-    ![File manipulation buttons](https://bitbucket.org/repo/kMrjrgg/images/4293313447-P300-macro-file-buttons-001.PNG)
+    ![File manipulation buttons](https://espec.com/ewcimg/gl/figures/4293313447-P300-macro-file-buttons-001.PNG)
 
     After the macro script has been composed and saved, additional options are available as follows: 
 
-    ![File manipulation options for macro editing](https://bitbucket.org/repo/kMrjrgg/images/2811041385-P300-macro-file-buttons-002.PNG)
+    ![File manipulation options for macro editing](https://espec.com/ewcimg/gl/figures/2811041385-P300-macro-file-buttons-002.PNG)
 
     The current macro script can be deleted from the macro editor with the **Delete** button (trash bin). A warning appears to reconfirm the action. 
 
-    ![Reconfirm the deletion of macro script](https://bitbucket.org/repo/kMrjrgg/images/2949811339-macro-delete-001.PNG)
+    ![Reconfirm the deletion of macro script](https://espec.com/ewcimg/gl/figures/2949811339-macro-delete-001.PNG)
 
     This script can be invoked to test its operation by applying the **person** icon. If the macro operation involves sending out an alert e-mail, the recipient on the e-mail list will immediately receive the e-mail alert. The GL controller can send out e-mail alerts only if it has access to the Internet because, by default, it uses SMTP Office 365 for the email protocol. 
 
@@ -3852,15 +3852,15 @@ The following example illustrates a simple macro script to send out an e-mail al
 
 4. Click the type field under the **Trigger** type and select **Alarm State** from the list (as shown).
 
-    ![Select Alarm State type from the list](https://bitbucket.org/repo/kMrjrgg/images/3382272209-P300-alarm-state-type-001.PNG)
+    ![Select Alarm State type from the list](https://espec.com/ewcimg/gl/figures/3382272209-P300-alarm-state-type-001.PNG)
 
 5. Click the **Alarm State** field and select **Tripped** from the drop-down list as its parameter (as shown). 
 
-    ![Set trip parameter for the Alarm State](https://bitbucket.org/repo/kMrjrgg/images/1086519463-P300-alarm-state-type-002.PNG)
+    ![Set trip parameter for the Alarm State](https://espec.com/ewcimg/gl/figures/1086519463-P300-alarm-state-type-002.PNG)
 
 6. Confirm that **Any** is selected under the Alarms option. The complete selection type, state and alarms options is depicted below.  
 
-    ![Parameters of alarm trigger type](https://bitbucket.org/repo/kMrjrgg/images/3946241683-P300-alarm-state-type-003.PNG)
+    ![Parameters of alarm trigger type](https://espec.com/ewcimg/gl/figures/3946241683-P300-alarm-state-type-003.PNG)
 
 7. Click **APPEND** to add the operations instructions. 
 
@@ -3876,13 +3876,13 @@ The following example illustrates a simple macro script to send out an e-mail al
 
 13. Click the **Save** button. The macro list now has the macro script listed by its file name. If you attempt to exit the macro editor (by clicking on other submenus or menus), a warning message will appear (as shown below).
 
-    ![Macro script must be save before exiting the pane](https://bitbucket.org/repo/kMrjrgg/images/235526585-const-temp-setting-f4t-warning-00.PNG)
+    ![Macro script must be save before exiting the pane](https://espec.com/ewcimg/gl/figures/235526585-const-temp-setting-f4t-warning-00.PNG)
 
 14. To test the macro script, click the **person** icon. The operator should receive an e-mail alert from the GL controller. 
 
 The complete macro script is depicted in the following figure. 
 
-![Macro profile with Alarm alert](https://bitbucket.org/repo/kMrjrgg/images/2534645778-P300-macro-operation-002a.PNG)
+![Macro profile with Alarm alert](https://espec.com/ewcimg/gl/figures/2534645778-P300-macro-operation-002a.PNG)
 
 ### 7.15.3 Example: Macro Script with Program State and Alarm Alert
 
@@ -3903,7 +3903,7 @@ Here is an example of the use of two logical **Or** conditions of the trigger ty
     * The last option on step number is set as default for the trigger to apply at any step. 
     * Click the (+/-) and select **Insert After** to add a new trigger type, as shown in the figure. 
 
-        ![Inserting additional trigger type](https://bitbucket.org/repo/kMrjrgg/images/1688259577-macro-example-002a.PNG)
+        ![Inserting additional trigger type](https://espec.com/ewcimg/gl/figures/1688259577-macro-example-002a.PNG)
 
     * Click the Type field and select **Or** from the drop-down list.
     * Click the Type field and select **Program State** from the drop-down list.
@@ -3912,7 +3912,7 @@ Here is an example of the use of two logical **Or** conditions of the trigger ty
     * The last option on step number is set as default for the trigger to apply at any step.
     * Apply the (+/-) button to add two more trigger type steps to contain the logical **Or** and **Alarm State** as depicted in the following figure which depicts the complete configuration of the conditional statements in the trigger logic:
 
-        ![Trigger setup logic](https://bitbucket.org/repo/kMrjrgg/images/1707337315-macro-example-003.PNG)
+        ![Trigger setup logic](https://espec.com/ewcimg/gl/figures/1707337315-macro-example-003.PNG)
 
 5. Click **APPEND** under the **Operations** block to create the first step of the trigger operation. 
     * Confirm that **If** condition is selected (by default).
@@ -3922,11 +3922,11 @@ Here is an example of the use of two logical **Or** conditions of the trigger ty
     * Enter subject title in the Subject block.
     * Enter a brief message in the Message Body block. The complete configuration is illustrated as follows:
 
-        ![Conditions for trigger actions](https://bitbucket.org/repo/kMrjrgg/images/2572712087-macro-example-step2-002.PNG)
+        ![Conditions for trigger actions](https://espec.com/ewcimg/gl/figures/2572712087-macro-example-step2-002.PNG)
     
 6.  Click the operation step number (number 1 in the circle, as shown below) and select **Insert After** to add a new step to the trigger operation.  
 
-    ![Inserting additional step of trigger operation](https://bitbucket.org/repo/kMrjrgg/images/786399888-macro-example-step2-003a.PNG)
+    ![Inserting additional step of trigger operation](https://espec.com/ewcimg/gl/figures/786399888-macro-example-step2-003a.PNG)
 
     * Confirm that **If** condition is selected (by default).
     * Click the Type field and select **Alarm State** from the list.
@@ -3937,18 +3937,18 @@ Here is an example of the use of two logical **Or** conditions of the trigger ty
     * Enter subject title in the Subject block.
     * Enter a brief message in the Message Body block to indicate alarm has been tripped. The complete configuration is illustrated as follows:
 
-    ![Conditions for step trigger operation](https://bitbucket.org/repo/kMrjrgg/images/3090880437-macro-example-step2-003.PNG)
+    ![Conditions for step trigger operation](https://espec.com/ewcimg/gl/figures/3090880437-macro-example-step2-003.PNG)
     
 7. Click **Save** to save this macro scripted profile. 
 8. **Testing the Macro Script**: Click the **person** icon to test and run the macro script. 
 
     * If the run is successful (that is, no errors are found in the script), a **Successful** message appears and an e-mail alert is sent to the recipient(s) listed in the Recipients block.
 
-        ![A macro script ran successfully](https://bitbucket.org/repo/kMrjrgg/images/4092544407-run-macro-003.PNG)
+        ![A macro script ran successfully](https://espec.com/ewcimg/gl/figures/4092544407-run-macro-003.PNG)
 
     * If the run failed, an error message appears as shown below. The macro script does not work.  
 
-        ![A macro script failed, errors found in the script](https://bitbucket.org/repo/kMrjrgg/images/349251575-run-macro-error-003.PNG)
+        ![A macro script failed, errors found in the script](https://espec.com/ewcimg/gl/figures/349251575-run-macro-error-003.PNG)
 
 
 # 8 Network Setup & Remote Access
@@ -4074,11 +4074,11 @@ The following procedure outlines the steps to configuration a static network pro
 
 5. Point and Right-Click the “Local Area Connection” icon, then click Properties from the drop-down menu (follow the arrows in the figure). **_Note:_** The Local Area Connection icon is the one connected to the GL controller (or a hub). It is important to access the correct icon in case the PC has multiple Ethernet ports.
 
-    ![Selecting the right Local Area Connection](https://bitbucket.org/repo/kMrjrgg/images/316319689-static-cfg-1a.PNG)
+    ![Selecting the right Local Area Connection](https://espec.com/ewcimg/gl/figures/316319689-static-cfg-1a.PNG)
 
 6.  In the “Local Area Connection Properties” window, confirm that the check mark is placed in front of “Internet Protocol Version 4 (TCP/IPv4)”, as depicted in the figure. If not, check it. Click to highlight “Internet Protocol Version 4 (TCP/IPv4)” and then click Properties in the lower-right corner.
 
-    ![Setting TCP/IPv4 properties](https://bitbucket.org/repo/kMrjrgg/images/2493799905-static-cfg-2a.PNG)
+    ![Setting TCP/IPv4 properties](https://espec.com/ewcimg/gl/figures/2493799905-static-cfg-2a.PNG)
 
 7. In the “Internet Protocol Version (TCP/IPv4) Properties” window, turn on the radio button for “Use the following IP address:” and enter the IP address (192.168.0.84), subnet mask (255.255.255.0) and gateway (192.168.0.1), as shown in the following figure.
 
@@ -4090,7 +4090,7 @@ The following procedure outlines the steps to configuration a static network pro
 
 9. Turn on “Validate settings upon exit” with a check mark and click OK, as illustrated in the following figure.
 
-    ![The complete static IP config on the TCP/IPv4 connection](https://bitbucket.org/repo/kMrjrgg/images/2958266862-static-cfg-3a.PNG)
+    ![The complete static IP config on the TCP/IPv4 connection](https://espec.com/ewcimg/gl/figures/2958266862-static-cfg-3a.PNG)
 
 10.  Click OK to close “Local Area Connection Properties” window. Close out the Network window.
 
@@ -4177,7 +4177,7 @@ GL controller can communicate with each other on the local network. The hostname
 
 The Network Monitor page can operate as a central server monitor where all the GL controller and ESPEC Web Controller systems on the local network can be displayed on a single monitor, as depicted in the following figure. An operator can remotely monitor and manage all the GL controller and ESPEC Web Controller systems from a centralized location. In this discussion, we will refer to both the GL controller and other ESPEC Web Controller systems as **_EWC devices_** or **_EWC_**.
 
-![Network Monitor page displaying all EWC devices on the local network](https://bitbucket.org/repo/87eopek/images/3981361552-network-monitor-001aa.PNG)
+![Network Monitor page displaying all EWC devices on the local network](https://espec.com/ewcimg/gl/figures/3981361552-network-monitor-001aa.PNG)
 
 To access and manage the Network Monitor page, 
 
@@ -4192,23 +4192,23 @@ To access and manage the Network Monitor page,
 
 The following figure illustrates the layout of the Network Monitor page with seven (7) important components. Each is listed and described as follows:  
 
-![Components and menu options of the Network Monitor page](https://bitbucket.org/repo/87eopek/images/3312785380-network-monitor-page-001a1.PNG)
+![Components and menu options of the Network Monitor page](https://espec.com/ewcimg/gl/figures/3312785380-network-monitor-page-001a1.PNG)
 
 1. **Back Button**: This button closes the Network Monitor page and returns to the **Overview** of EWC. 
 2. **Refresh Button**: The refresh button updates the display of the Network Monitor page to apply any new configuration. 
 3. **Monitor Tab**: By default, only one tab with default name **ALL CHAMBERS** is active and ready to populate the selected EWC devices (as depicted in the above figure). Multiple tabs with unique and descriptive names can be created to display different groups of EWC devices. 
 4. **EWC on the Network**: By default, each EWC is displayed with its hostname for identification, but a unique name may be created in place of the hostname.  As shown in the above figure, each EWC is displayed based on its operating status, such as Standby, Constant or Program, using it's default color. Each EWC can be accessed directly and displayed inside the Monitor tab as shown in the following figure for F4T-EP-RD.  To close  F4T-EP-RD, click the X button on the top right. To open it entirely in a new Web browser tab, click the expand button next to its hostname.
 
-    ![EWC displayed inside the Network Monitor tab](https://bitbucket.org/repo/87eopek/images/2622322270-ewc-open-inside-monitor-page-001.PNG)
+    ![EWC displayed inside the Network Monitor tab](https://espec.com/ewcimg/gl/figures/2622322270-ewc-open-inside-monitor-page-001.PNG)
 
     The color coding scheme allows the operator to quickly identify a chamber with issues, such as the one depicted in the following figure. 
 
-    ![Chamber error identifiable by its color](https://bitbucket.org/repo/87eopek/images/1392474873-chamber-error-001.PNG)
+    ![Chamber error identifiable by its color](https://espec.com/ewcimg/gl/figures/1392474873-chamber-error-001.PNG)
    
 6. **Monitor Area**:  The monitor area is based on the size of the monitor screen which defines the real estate of the display to accommodate EWC devices.  
 7. **Edit Layout**: The **Edit Layout** (pen icon) is a clickable link/button that provides the edit menu with options to create additional tabs to populate EWC devices, as shown below. 
 
-    ![Edit Layout and its menu options](https://bitbucket.org/repo/87eopek/images/4269699095-edit-menu-002b.PNG)
+    ![Edit Layout and its menu options](https://espec.com/ewcimg/gl/figures/4269699095-edit-menu-002b.PNG)
 
     From left to right, the four buttons are: Revert (back button), Save, Add Chamber/Device, Edit/Create Tab. Detailed operations of these buttons will be discussed in the following section.       
 
@@ -4218,21 +4218,21 @@ The following figure illustrates the layout of the Network Monitor page with sev
 
 When Network Monitor page is open for the first time, it has an empty tab with default tab name **ALL CHAMBERS**. 
 
-![Empty network monitor tab](https://bitbucket.org/repo/87eopek/images/3569009129-network-monitor-tab-001.PNG)  
+![Empty network monitor tab](https://espec.com/ewcimg/gl/figures/3569009129-network-monitor-tab-001.PNG)  
 
 The **Edit Layout** (pen icon) button can be used to edit or create new tabs to populate and display EWC devices. The four buttons in the menu (labeled in the figure) can be used to manage and edit the layout. 
 
-![Edit Layout features](https://bitbucket.org/repo/87eopek/images/3437174497-edit-menu-002aa.PNG)
+![Edit Layout features](https://espec.com/ewcimg/gl/figures/3437174497-edit-menu-002aa.PNG)
 
 These four buttons are described as follows: 
 
 1. **Edit Tab**: The default tab name **All Chambers** can be edited via this button. Additional tabs can be added via the **+** button. Any tab on the list can be removed with the trash bin button. The up/down arrows on the right can be used to select a tab to be edited.  
 
-    ![Editing network tabs](https://bitbucket.org/repo/87eopek/images/2734111444-edit-menu-001a2.PNG)
+    ![Editing network tabs](https://espec.com/ewcimg/gl/figures/2734111444-edit-menu-001a2.PNG)
 
 2. **Add Chamber/Device**: A new EWC device can be selected to add into the display tab via (1) the **Create New** button or (2) the EWC list as shown in the following figure. The first option permits manual configuration, while the second option applies the default settings for the selected EWC device which includes hostname, IP address, type of EWC and its version, as depicted in the following figure (for WebDev25). 
 
-    ![Adding new EWC devices](https://bitbucket.org/repo/87eopek/images/1416981892-edit-menu-001a1.PNG)
+    ![Adding new EWC devices](https://espec.com/ewcimg/gl/figures/1416981892-edit-menu-001a1.PNG)
 
 3. **Save**: To apply all settings made in the network tab, the **Save** button must be applied. 
 4. **Revert**: This is the back button to exit the **Edit Layout**.
@@ -4247,48 +4247,48 @@ In this section, we provide a step-by-step example how to set up and configure a
 2. Log in as admin or as a user with Network Monitor privilege. 
 3. Click the E logo or the hostname of EWC. 
 
-    ![Accessing the Network Monitor page](https://bitbucket.org/repo/87eopek/images/3817190245-example1-001.PNG)
+    ![Accessing the Network Monitor page](https://espec.com/ewcimg/gl/figures/3817190245-example1-001.PNG)
 
 4. Click the **Network Monitor** link on the drop-down menu.
 5. Click **Edit Layout** (pen icon) in the Network Monitor page.
 
-    ![Accessing the Edit Layout option](https://bitbucket.org/repo/87eopek/images/756686761-ex1-step5.PNG)
+    ![Accessing the Edit Layout option](https://espec.com/ewcimg/gl/figures/756686761-ex1-step5.PNG)
 
 6. Click the **Add Chamber/Device** button. Two options are available for adding the EWC device into the Monitor tab: (1) Create New and (2) Select from the drop-down list. The first option is for a manual configuration; the second option applies the default configuration. Option 2 will be used for this example. From the drop-down menu, click to select the desired EWC to populate the Monitor tab. 
 
-    ![Selecting EWC to populate the Monitor tab](https://bitbucket.org/repo/87eopek/images/3877497672-ex-2-step6.PNG)
+    ![Selecting EWC to populate the Monitor tab](https://espec.com/ewcimg/gl/figures/3877497672-ex-2-step6.PNG)
     
     Default configuration of the selected EWC has been applied as shown in the pop-up window, which includes hostname, IP address, type of EWC and version. 
     
-    ![Accept default setting](https://bitbucket.org/repo/87eopek/images/3454823858-ex-2a-step6.PNG)
+    ![Accept default setting](https://espec.com/ewcimg/gl/figures/3454823858-ex-2a-step6.PNG)
     
     Click **ACCEPT** to populate this device in the Monitor tab. 
 
-    ![First EWC populated in the Monitor tab](https://bitbucket.org/repo/87eopek/images/3453184212-ex-2b-step6.PNG)
+    ![First EWC populated in the Monitor tab](https://espec.com/ewcimg/gl/figures/3453184212-ex-2b-step6.PNG)
 
 7. Apply step 6 again to add two additional EWC devices from the list. The selected EWC devices will be populated below the first one in a single-column profile. The check mark in each box indicates the device selection.  
 
-    ![Adding a second EWC](https://bitbucket.org/repo/87eopek/images/460455672-ex-2-step7.PNG)
+    ![Adding a second EWC](https://espec.com/ewcimg/gl/figures/460455672-ex-2-step7.PNG)
 
 8. The pen icon appearing in each EWC object indicates that the Monitor tab is still in edit mode. Click and drag to relocate or arrange each EWC in the Monitor tab, as shown below.    
 
-    ![Rearranging EWC devices in the Monitor tab](https://bitbucket.org/repo/87eopek/images/3732380629-ex-2-step8.PNG)
+    ![Rearranging EWC devices in the Monitor tab](https://espec.com/ewcimg/gl/figures/3732380629-ex-2-step8.PNG)
 
 9. Click **Save** to apply the settings. The Network Monitor page configuration is complete with three EWC devices in the Monitor tab (called **ALL CHAMBERS**). 
 
-    ![Selected EWC devices in the Monitor tab](https://bitbucket.org/repo/87eopek/images/4243869309-ex-2-step9.PNG)
+    ![Selected EWC devices in the Monitor tab](https://espec.com/ewcimg/gl/figures/4243869309-ex-2-step9.PNG)
 
 10. Each EWC in the Monitor tab is a clickable link that, when clicked, opens the selected EWC inside the Network Monitor page, as depicted below. 
 
-    ![EWC opened inside the Monitor tab](https://bitbucket.org/repo/87eopek/images/2251353925-scp220-001.PNG)
+    ![EWC opened inside the Monitor tab](https://espec.com/ewcimg/gl/figures/2251353925-scp220-001.PNG)
 
     The expand button (1) next to the hostname can be used to open WebDemoSCP220 in a new Web browser tab so that the Network Monitor page is free to manage other EWC devices. The X button (2) can be used to exit and close WebDemoSCP220 to get back to the Network Monitor page. 
 
 11. The back button (indicated by the arrow) can be used to return to the host EWC for its chamber control and operation. 
 
-    ![Returning to the **Overview** page](https://bitbucket.org/repo/87eopek/images/3640026851-ex2-step11.PNG)
+    ![Returning to the **Overview** page](https://espec.com/ewcimg/gl/figures/3640026851-ex2-step11.PNG)
 
-    ![The host EWC in **Overview** home page](https://bitbucket.org/repo/87eopek/images/3504587795-original-ewc-001.PNG)
+    ![The host EWC in **Overview** home page](https://espec.com/ewcimg/gl/figures/3504587795-original-ewc-001.PNG)
 
     The E logo (in the **Overview** page) and the back button (in the Network Monitor page) can be used to toggle back and forth between the EWC's Overview page and its Network Monitor page to monitor other EWC devices on the network. The toggle operation can be performed during any operating mode of the host EWC, not just in Standby as shown in the figure. 
 
@@ -4305,25 +4305,25 @@ This short example illustrates how to create and add a new Monitor tab (called *
 3. Click **Network Monitor** link on the drop-down menu.
 4. Click **Edit Layout** (pen icon).
 
-    ![Access the Edit Layout option](https://bitbucket.org/repo/87eopek/images/3613019116-ex2-step4.PNG)
+    ![Access the Edit Layout option](https://espec.com/ewcimg/gl/figures/3613019116-ex2-step4.PNG)
 
 5. Click **Edit Tabs**; then, click **+** in the **Tab Editor** window and edit the Display Name field with **TESTS**, and click **CLOSE**.
 
-    ![Creating TESTS in Tab Editor](https://bitbucket.org/repo/87eopek/images/2058622900-ex2-step4b.PNG)
+    ![Creating TESTS in Tab Editor](https://espec.com/ewcimg/gl/figures/2058622900-ex2-step4b.PNG)
 
 6. Click the **TESTS** tab, then click **Add Chamber/Device** to select and populate two EWC devices. 
 
-    ![Populating two EWC devices in TESTS](https://bitbucket.org/repo/87eopek/images/3482745320-ex2-step6.PNG)
+    ![Populating two EWC devices in TESTS](https://espec.com/ewcimg/gl/figures/3482745320-ex2-step6.PNG)
 
     Rearrange the layout and click **Save** to complete the configuration.  
     
 7. **TESTS** tab and **ALL CHAMBERS** tab can be toggled to display two groups of EWC devices, as illustrated in the following figure. An active tab is highlighted and underlined in blue (as indicated by the arrows). 
 
-    ![Toggling between two Monitor tabs](https://bitbucket.org/repo/87eopek/images/3398004567-ex2-step7abc.PNG)
+    ![Toggling between two Monitor tabs](https://espec.com/ewcimg/gl/figures/3398004567-ex2-step7abc.PNG)
 
 8. Additional tabs may be created and added into the tab bar by repeating steps 5-7, as depicted in the following figure. 
 
-    ![Multiple Monitor tabs in the tab bar](https://bitbucket.org/repo/87eopek/images/1525972342-ex2-step8a.PNG)
+    ![Multiple Monitor tabs in the tab bar](https://espec.com/ewcimg/gl/figures/1525972342-ex2-step8a.PNG)
 
 ### 9.4.2 Removing an EWC Device
 
@@ -4333,7 +4333,7 @@ This short example illustrates how to remove an EWC device from a Monitor tab. A
 2. Click the **Edit Layout** (pen icon).
 3. Click the pen icon of the WebDev25 object, then click **DELETE** in the Chamber/Device Editor window as shown in the following figure. 
 
-    ![Deleting WebDev25](https://bitbucket.org/repo/87eopek/images/1239063280-ex3-step3.PNG)
+    ![Deleting WebDev25](https://espec.com/ewcimg/gl/figures/1239063280-ex3-step3.PNG)
 
 4. Click **Save** to apply new settings to this tab. Only two EWC devices remain in this tab.
 
@@ -4346,7 +4346,7 @@ This short example illustrates how to manually add a new EWC device (using WebDe
 3. Click the **Add Chamber/Device** button and click **Create New**.
 4. Apply the following steps to the Chamber/Device Editor: 
 
-    ![Editing the Monito Tab](https://bitbucket.org/repo/87eopek/images/1146931544-ex4-step4.PNG)
+    ![Editing the Monito Tab](https://espec.com/ewcimg/gl/figures/1146931544-ex4-step4.PNG)
 
     * Click the **Show on Tab** spin button to select **TESTS** from the list.
 
@@ -4363,11 +4363,11 @@ This short example illustrates how to manually add a new EWC device (using WebDe
 5. Click **Save**.
 6. Click the **TESTS** tab to view its new display and notice that WebDev25 is now identified as **MyWebDev25**. 
 
-    ![Viewing new display of TESTS tab](https://bitbucket.org/repo/87eopek/images/356898404-ex4-step11.PNG)
+    ![Viewing new display of TESTS tab](https://espec.com/ewcimg/gl/figures/356898404-ex4-step11.PNG)
 
 Warning! At step 4 above, it is crucial to enter the correct IP address, since the system tries to locate the device based on that IP address on its network. A wrong IP address would produce an EWC error as depicted in the following figure. Here, steps 1-5 were repeated to create a new EWC device with a non-existing IP address.  
 
-![Unknown EWC device](https://bitbucket.org/repo/87eopek/images/1775694629-ex4-step12.PNG) 
+![Unknown EWC device](https://espec.com/ewcimg/gl/figures/1775694629-ex4-step12.PNG) 
 
 To remove a misconfigured EWC device, such as **MYTEST2**, refer to the previous example on **Removing an EWC Device**. 
 
@@ -4379,7 +4379,7 @@ This short example illustrates how to remove **TESTS** from the Monitor tab.
 3. Click **Edit Tabs**.
 4. In the Tab Editor window, click to select **TESTS** in the tab list, then click the trash bin (to remove it) and click CLOSE. 
 
-    ![Removing TESTS tab from the list](https://bitbucket.org/repo/87eopek/images/402015291-ex3-step4-5.PNG)
+    ![Removing TESTS tab from the list](https://espec.com/ewcimg/gl/figures/402015291-ex3-step4-5.PNG)
   
 5. Click **Save** to apply the changes. **TESTS** tab is now removed from the Monitor tab and no longer appears in the tab bar.
 
