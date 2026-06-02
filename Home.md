@@ -1,6 +1,6 @@
 This Wiki page contains documentation, supporting resources, and end-user manuals for the GL Controller software system.   
 
-# GL Controller Manuals: Version 4.0.0-8
+# GL Controller Manuals: HMI Version 4.0.0-8
 
 The following list provides operation manuals for the GL controller. Select a link below or on the right to view the corresponding manual.
 
