@@ -2,53 +2,53 @@
 
 # 1 Introduction
 
-This manual explains the correct equipment usage procedures for users of the GL controller; it is primarily intended for trained engineers and technicians. Please carefully read this manual to ensure satisfactory and safe usage of the GL controller software and test chamber. 
+This manual provides instructions for the proper operation of the GL Controller. It is intended primarily for trained engineers and technicians.
+
+Please read this manual carefully to help ensure the safe and satisfactory operation of the GL Web Controller software and the test chamber.
 
 ## 1.1 For restricted use
 
-The test chamber should be operated by experienced engineers or persons who have received training in proper usage from an experienced engineer. 
+The test chamber should be operated only by experienced engineers or by personnel who have received proper operating training from an experienced engineer.
 
-*Definition of an experienced engineer*:
-  A person who understands the purpose of chamber operations and controls; who has received training in the operation method, daily maintenance and inspections, etc.; who can foresee and prevent risks associated with common sources of hazards, such as electricity, etc. 
+**Definition of an experienced engineer:**
+An experienced engineer is a person who understands the purpose of chamber operation and control; has been trained in operating procedures, daily maintenance, inspections, and related tasks; and is capable of identifying, anticipating, and preventing risks associated with common hazards, including electrical hazards.
 
 ## 1.2 Safety Indications
 
 The following safety indications are used throughout this manual. The following table lists different signs that represent the degrees of danger to users. 
 
-|        |                   |
-|--------|-------------------|
-| DANGER | Means that extremely dangerous consequences may arise, with the risk of death or serious injury to the user, if the chamber is handled improperly. |
-| WARNING| Means that extremely dangerous consequences may arise, with the risk of death or serious injury to the user, if the chamber is handled improperly. |
-| CAUTION| Means that extremely dangerous consequences may arise, with the risk of death or serious injury to the user, if the chamber is handled improperly. |
-
+  Symbol | Meaning                 |
+|---------|-------------------------|
+| DANGER | Indicates an imminently hazardous situation that, if the chamber is handled improperly, could result in death or serious injury.   |
+| WARNING| Indicates a potentially hazardous situation that, if the chamber is handled improperly, could result in death or serious injury.  |
+| CAUTION| Indicates a potentially hazardous situation that, if the chamber is handled improperly, could result in minor or moderate injury, or damage to the chamber or surrounding equipment. |
 
 The following labels instruct users to take note and to avoid danger.
 
-|        |                   |
-|--------|-------------------|
-| PROHIBIT | Means that extremely dangerous consequences may arise, with the risk of death or serious injury to the user, if the chamber is handled improperly. |
-| Imperative Action Required   | Means that extremely dangerous consequences may arise, with the risk of death or serious injury to the user, if the chamber is handled improperly. |
-
+|  Symbol | Meaning                 |
+|---------|-------------------------|
+| PROHIBIT | Indicates an action that must not be performed. Failure to observe this instruction may result in injury, equipment damage, or unsafe chamber operation. |
+| REQUIRED ACTION  | Indicates an action that must be performed to ensure safe and proper operation of the chamber. Failure to follow this instruction may result in injury, equipment damage, or unsafe chamber operation. |
 
 The following labels indicate information on physical damage and environmental contamination.
 
-|        |                   |
-|--------|-------------------|
-| Notice | This mark means dangerous consequences may arise, with the possibility of damage to equipment and facilities or environmental pollution, if the equipment is handled incorrectly.  |
+|  Symbol | Meaning                 |
+|---------|-------------------------|
+| NOTICE | Indicates a situation that, if the equipment is handled incorrectly, may result in equipment or facility damage, or environmental pollution. |
 
 ## 1.3 Keywords
 
 The following keywords are used throughout this manual.
 
-|        |                   |
-|--------|-------------------|
-| **Note**   | Provides information necessary for gaining full performance from the GL controller system or to prevent damage to the equipment. |
-| **Procedure** | Explains how to operate the GL controller system on a step-by-step basis. |
-| **Reference** | Offers additional information | 
+|  Symbol    | Meaning                 |
+|------------|-------------------------|
+| **Note**   | Provides information needed to obtain full performance from the GL controller system or to help prevent equipment damage. |
+| **Procedure** | Provides step-by-step instructions for operating the GL controller system.    |
+| **Reference** | Provides additional information related to the topic.    |
 
 | CAUTION |
 |---------|
-| **This equipment is capable of being operated remotely.** When operating this equipment in or around the test area, ensure that it is not being remotely operated by LAN or transmitted communication. If there is any chance it is being operated remotely, take necessary precautions to coordinate awareness from all operators locally and remotely. There is a risk of testing starting suddenly during operation and causing injury to the operator. <br><br> Ensure the equipment clearly displays that it is being operated remotely; and also properly notify the operator. | 
+| **This equipment can be operated remotely.** When operating this equipment in or near the test area, verify that it is not being operated remotely through a LAN or other communication interface. If remote operation is possible, take appropriate precautions to ensure that all local and remote operators are aware of the equipment status. Testing may start suddenly during operation, which could result in injury to personnel. <br><br> Clearly indicate when the equipment is being operated remotely, and properly notify all affected operators. | 
 
 ## 1.4 Display used in this Manual
 
