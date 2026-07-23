@@ -3,5 +3,13 @@
 **Need help?** Contact [ESPEC Support Page](https://espec.com/na/products/controllers/gl_controller) | [ESPEC Web Controller Support Page: PDF](https://espec.com/na/support/wc_support)
 
 **Version:** v4.0 | **Last Updated:** May 2026  
-© 2026 ESPEC North America, Inc.  
+
+## Copyright Notice
+
+Copyright © 2026 ESPEC North America, Inc. All rights reserved.
+
+The documentation, illustrations, screenshots, and other original
+materials contained in this wiki are the property of ESPEC North
+America, Inc., unless otherwise indicated.
+
 Created & Maintained by Paul Nong-Laolam
