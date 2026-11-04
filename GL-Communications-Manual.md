@@ -4,16 +4,25 @@
 
 ## 1.1 Communication Protocol
 
-The communication protocol of the GL controller system is a general-purpose communication tool that allows communication between the conventional equipment, such as a computer and the GL controller via a communication interface. This interface makes it possible to control the chamber, including monitoring operation status, controlling operation or executing program with commands sent from the computer. The GL controller system can be configured to support different communication types, as described in the following sections. 
-
+The communication protocol of the GL Controller System allows communication between external equipment, such as a computer, and the GL Controller through a supported communication interface. Using commands sent from the computer, an operator can monitor chamber status, control chamber operation, and run programs. The GL Controller System supports several communication types, as described in the following sections.
 
 ### 1.1.1 TCP/IP Ethernet Interface 
 
-TCP/IP (Transmission Control Protocol/Internet Protocol) is the standard, foundational protocol suite that governs how data is packaged, addressed, and transmitted, ensuring reliable communication between network devices. The GL controller Ethernet interface is based on TCP/IP. The communication port for the TCP socket assigned for the GL controller is 10001.
+TCP/IP (Transmission Control Protocol/Internet Protocol) is a suite of communication protocols used to exchange data between devices on a network. The GL Controller’s Ethernet communication uses TCP/IP and is provided by the ESPEC Web Controller, HMI Software Version 4.1 (EWC V4.1). TCP port 10001 or 57732 is used for socket communication with the GL Controller.
 
-The GL controller supports DHCP (Dynamic Host Control Protocol) or static network configurations. By default, the GL controller applies DHCP to join the network, using an IP address assigned by the DHCP server. If DHCP service is not available, it uses a preconfigured Class C network protocol to set its IP address (called *fallback IP*) as follows:
+| Communication protocol | Port Number |
+|---------------|---------------|
+| TCP/IP        | 10001    | 
+| TCP/IP        | 57732   |
 
-IP Address: 192.168.0.83; Subnet Mask: 255.255.255.0; Gateway: 192.168.0.1
+Ethernet communication for the GL Controller is provided by the EWC V4.1. The EWC V4.1 supports automatic network configuration through DHCP (Dynamic Host Configuration Protocol) or manual configuration using a static IP address. By default, it uses DHCP to obtain an IP address and other network settings from a DHCP server. If it cannot obtain an IP address through DHCP, it uses the following preconfigured fallback IP address and subnet mask:
+
+| Network Setting | Fallback Value|
+|---------------|---------------|
+| IP Address    | 192.168.0.83  | 
+| Subnet Mask   | 255.255.255.0 |
+| Gateway       | 192.168.0.1   |
+
 
 This protocol occurs when GL is connected directly to a computer or a network hub without the DHCP service.
 
@@ -228,7 +237,7 @@ The delay time for the setting command is 0.5 seconds or longer. For a command w
 
 ## 2.1 GL Instrumentation 
 
-As previously mentioned, the GL controller system supports four different communication types: RS-485, RS-232, GPIB and LAN. The LAN communication is standard; and, by default, it is available on all GL controller systems. These communication methods are listed in the Set Communication page, as depicted in the following figure. 
+The GL Controller System supports LAN, RS-485, RS-232, and GPIB communication. LAN communication is standard on all GL Controller Systems. The following figure shows the communication options on the Set Communication page.
 
 ![GL controller Set Communication Page](https://espec.com/ewcimg/gl/figures/3795705619-S6_1-set-comm-003a.PNG)
 
