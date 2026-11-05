@@ -10,7 +10,7 @@ The communication protocol of the GL Controller System allows communication betw
 
 TCP/IP (Transmission Control Protocol/Internet Protocol) is a suite of communication protocols used to exchange data between devices on a network. The GL Controller’s Ethernet communication uses TCP/IP and is provided by the ESPEC Web Controller, HMI Software Version 4.1 (EWC V4.1). TCP port 10001 or 57732 is used for socket communication with the GL Controller.
 
-| Communication protocol | Port Number |
+| Communication Protocol | Port Number |
 |---------------|---------------|
 | TCP/IP        | 10001    | 
 | TCP/IP        | 57732   |
@@ -46,7 +46,7 @@ GP-IB (General Purpose Interface Bus) is a standard parallel interface used for 
 
 The GP-IB conforms to IEEE-488 which uses a communication cable compatible with IEEE-488 standard protocol. 
 
-**_Note:_** GP-IB communication is currently not supported on the GL controller system.  
+**_Note:_** GP-IB communication is currently not supported on the GL Controller System.  
 
 ## 1.2 Communication Process 
 
@@ -165,7 +165,7 @@ Understanding the difference between "program operation" and "remote operation" 
 | Type     | Description |
 |----------|------------------------------|
 |Advantage | Operations are managed on the chamber until the program ends and are not affected by computer operations (including network connection issues and computer shutdown). |
-|Disadvantage | No restrictions on the number of programs but storage space on the GL controller system may affect how many programs can be stored. | 
+|Disadvantage | No restrictions on the number of programs but storage space on the GL Controller System may affect how many programs can be stored. | 
 
 
 ### 1.5.2 Remote Operation
@@ -179,7 +179,7 @@ Understanding the difference between "program operation" and "remote operation" 
 
 ## 1.6 Data Transfer Specifications
 
-The following procedure outlines the steps to send commands to and receive responses from the GL controller system.
+The following procedure outlines the steps to send commands to and receive responses from the GL Controller System.
 
 **_Procedure:_**
 
@@ -190,7 +190,7 @@ The following procedure outlines the steps to send commands to and receive respo
 
 ### 1.6.1 TCP/IP Communication 
 
-The following diagram outlines the communication path taking place between the GL controller system and the computer that hosts the communication protocol. 
+The following diagram outlines the communication path taking place between the GL Controller System and the computer that hosts the communication protocol. 
 
 The diagram depicts the two sets of arrowed paths (setting commands and monitor commands) taking place between the two devices. The first set occurs when a processable setting command is received and processed successfully. The second set occurs when a processable monitor command is received.
 
@@ -239,35 +239,33 @@ The delay time for the setting command is 0.5 seconds or longer. For a command w
 
 The GL Controller System supports LAN, RS-485, RS-232, and GPIB communication. LAN communication is standard on all GL Controller Systems. The following figure shows the communication options on the Set Communication page.
 
-![GL controller Set Communication Page](https://espec.com/ewcimg/gl/figures/3795705619-S6_1-set-comm-003a.PNG)
+![GL controller Set Communication Page](https://espec.com/ewcimg/gl/figures/S2_1-comm-page-002a.png)
 
 | No. | Name | Description |
 |--|--------|-------------------------|
 | 1 | Path Indicator | Path to Set Communication; it indicates the path to the Set Communication via the Menu bar or the Hamburger menu |
 | 2 | Communication Type | Lists of available communication protocols: RS-485, RS-232, GPIB, LAN. The LAN communication is standard, which is available on all GL controller systems. |
-| 3 | LAN Communication | Configuration page for LAN communication; it is the standard setting. |
+| 3 | Set LAN | Configuration page for LAN communication; it is the standard setting. |
 | 4 | Network Status | Displays network status, interface and configuration protocol |
+| 5 | Communication Test | Remote communication test via the GL native text commands. |
 
 ### 2.1.1 RS-485 Communication Setup 
 
 RS-485 (Recommended Standard-485) is a serial interface for multi-point communication lines that was adopted by the Electronic Industries Association (EIA). Note: The RS-485 used here is the standard protocol. Echo back and protocol selection options are not available.  
 
-The following figure depicts the RS-485 setup screen. If this communication type is available on your GL controller system, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer).  When attempting to communicate via the RS-485 protocol, make sure that the configuration on the client side has a matching set of parameters as illustrated in the figure (described in the accompanying table). This setting overrides any parameter on the client device.   
+The following figure depicts the RS-485 setup screen. If this communication type is available on your GL controller system, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer).  When attempting to communicate via the RS-485 protocol, make sure that the configuration on the client side has a matching set of parameters as illustrated in the figure (described in the accompanying table). This setting overrides any parameter on the client device.
 
-![RS-485 Communication Setup Parameters](https://espec.com/ewcimg/gl/figures/1502608451-S6_1-RS485-cfg-002a.PNG)
+![RS-485 Communication Setup Parameters](https://espec.com/ewcimg/gl/figures/S2_1_1-rs485-interface-001a.png)
 
 | No.| Name | Description |
 |--|--------|-------------------------|
-|1	|Address|	Specify the address number from 1 to 16. The address number is assigned to identify the chamber. Make sure that it is not the same as the address of other chambers. |
-|2  | Delimiter| End packet signal with delimiter with option CR, LF or CR + LF. Make sure to select CR + LF (default setting). |
-|3  | Baud Rate| Select from 4800, 9600, and 19200. Default setting is 9600. |
-|4  |	Parity| Select from None, Odd, and Even. Default setting is None.|
-|5  |	Data Bits| Select from 8 and 7. Default setting is 8bits. |
-|6  |	Stop Bits| Select from 1 and 2. Default setting is 1. |
-
-The following figure depicts settings for address and delimiter for RS-485 communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
-
-![RS-485 Communication Setup](https://espec.com/ewcimg/gl/figures/42887218-gl-rs485-002.png)
+|1	|COMM. Mode | Remote communication mode: Disabled, Monitor Only, Monitor and Control | 
+|2  |Address|	Specify the address number from 1 to 16. The address number is assigned to identify the chamber. Make sure that it is not the same as the address of other chambers. |
+|3  | Delimiter| End packet signal with delimiter with option CR, LF or CR + LF. Make sure to select CR + LF (default setting). |
+|4  | Baud Rate| Select from 4800, 9600, and 19200. Default setting is 9600. |
+|5  |	Parity| Select from None, Odd, and Even. Default setting is None.|
+|6  |	Data Bits| Select from 8 and 7. Default setting is 8bits. |
+|7  |	Stop Bits| Select from 1 and 2. Default setting is 1. |
 
 **_Procedure:_** 
 
@@ -289,15 +287,15 @@ The following figure depicts settings for address and delimiter for GPIB communi
 
 2. Set the address and delimiter (refer to example in the figure above). After completing the settings, return to the Monitor Screen.
 
-**_Note:_** GPIB communication is currently unsupported on the GL controller system. 
+**_Note:_** GPIB communication is currently unsupported on the GL Controller System. 
 
 ### 2.1.3 RS-232 Communication Setup
 
-RS-232C (Recommended Standard-232) is a serial interface widely adopted for transmission between computers and peripheral devices. It is based on a communication standard of the EIA. If this communication type is available on your GL controller system, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer). The setting requires specific baud rate and data transmission parameters as depicted below. 
+RS-232C (Recommended Standard-232) is a serial interface widely adopted for transmission between computers and peripheral devices. It is based on a communication standard of the EIA. If this communication type is available on your GL Controller System, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer). The setting requires specific baud rate and data transmission parameters as depicted below. 
 
 The following figure depicts settings for address and delimiter for RS-23 2C communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
 
-![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/2602447355-gl-rs232-cfg-001.png)
+![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/S2_1_3-rs232-interface-001.png)
 
 **_Procedure:_**
 
@@ -308,37 +306,39 @@ The following figure depicts settings for address and delimiter for RS-23 2C com
 
 **_Note:_** The difference between RS232C and RS485 is the addressing. The default address used by RS485 is 1, while RS232C does not require one. It can be provided in the communication protocol, but it will ignore it. 
 
-### 2.1.4 TCP/IP Network Interface Setup 
+### 2.1.4 TCP/IP Network Interface Setup
 
-As stated in Section 1.1.1, the GL controller supports both DHCP and static network configurations. By default, the GL controller uses DHCP to join the network, using an IP address provided by the DHCP server. The IP address used by the GL controller (on a DHCP network) is depicted in the following figure. 
+The GL Controller System supports automatic network configuration through DHCP or manual configuration using a static IP address. By default, DHCP is enabled, allowing the system to obtain an IP address and other network settings from a DHCP server. The following figure shows an example of a DHCP-assigned IP address displayed on the Set Communication page.
 
-![IP address used by GL provided by DHCP server](https://espec.com/ewcimg/gl/figures/3899166613-set-comm-002a.png)
+![IP address used by GL provided by DHCP server](https://espec.com/ewcimg/gl/figures/S2_1_4-ip-dhcp-setting-001a.png)
 
 **_Procedure:_** How to get to the network status in the above figure
 
-1. At the GL home page on the HMI, press the **Setup** button or the gear icon in the menu bar on the left.
+1. Select **Setup** (or **Setup** button on the Home page)
 
-2. Press **Configuration**
+2. Select **Configuration**
 
-3. Press **Set Communication** and scroll down the page if necessary. 
+3. Select **Set Communication** and scroll down the page if necessary. 
 
 The IP address in the red box (referenced by the arrow) is the one provided by the DHCP server and is being used by the GL controller in question. It is illustrated here as an example. If this box displays 192.168.0.83, then the GL controller is using its fallback IP address on a network without DHCP service. 
 
 The network setting on the PC that communicates with the GL controller must be configured using the same Class C network protocol with the recommended IP address as follows: 
 
-* IP Address: 192.168.0.84
-* Subnet Mask: 255.255.255.0
-* Gateway: 192.168.0.1
-* Preferred DNS server: 8.8.8.8
-* Alternate DNS server: 8.8.4.4
+| Network Parameter | Recommended Value |
+|-----------|------------|
+| IP Address | 192.168.0.84 |
+| Subnet Mask | 255.255.255.0 |
+| Gateway | 192.168.0.1 |
+| Preferred DNS Server | 8.8.8.8 |
+| Alternate DNS Server | 8.8.4.4 |
 
 As depicted in the following figure, the Set LAN screen displays the DHCP checkbox and the fallback network settings to be used by the GL controller in the absence of a DHCP service.
 
-![DHCP protocol and Fallback IP address](https://espec.com/ewcimg/gl/figures/2974727816-set-LAN-002a.png)
+![DHCP protocol and Fallback IP address](https://espec.com/ewcimg/gl/figures/S2_1_4-network-parameters-001a.png)
 
 The five fields below the DHCP box can be configured for the GL controller to completely use a static network protocol. The DHCP box must be unchecked in order to use the setting, as depicted in the following figure. 
 
-![LAN network configuration and protocol](https://espec.com/ewcimg/gl/figures/3953050056-S6_1_4-LAN-001a.PNG)
+![LAN network configuration and protocol](https://espec.com/ewcimg/gl/figures/S2_1_4-dhcp-setting-003a.png)
 
 **_Note:_** If the DHCP box is unchecked but the fallback network paramters remain unchanged, the GL controller will use 192.168.0.83 as a static network IP address. 
 
@@ -346,9 +346,9 @@ The following table provides a breakdown of TCP/IP configuration.
 
 |No.| 	Name	|Description|
 |--|--------|-------------------------|
-|1 |Hostname | Displays the hostname of the GL controller system; it can be used to access the GL controller UI via a Web browser. |
+|1 |Hostname | Displays the hostname of the GL Controller System; it can be used to access the GL controller UI via a Web browser. |
 |2 |DHCP| Protocol option; when DHCP box is checked, IP address provided by DHCP server is used; when unchecked, the GL controller uses a static IP configuration, as shown. |
-|3 | IP Address| Displays the current IP address of the GL controller system |
+|3 | IP Address| Displays the current IP address of the GL Controller System |
 |4 | Subnet Mask| Displays the network subnet mask of the system |
 |5 | Gateway| Displays the gateway address for network connection points |
 |6 | DNS1| Displays the primary Domain Name System, DNS1.  |
@@ -359,22 +359,29 @@ With LAN connection, direct communication with the GL controller via its native 
 
 The following figure depicts this type of operation using the LAN Communication Test page (on the GL HMI), under the Set Communication page. 
 
-![Command prompt and response buffer of LAN Communication Test page](https://espec.com/ewcimg/gl/figures/3641070169-S6_1_5-cmd-prompt-001a.PNG)
+![Command prompt and response buffer of LAN Communication Test page](https://espec.com/ewcimg/gl/figures/S2_1_4-command-rsp-control-buffers-001a.png)
 
 |No.|	Name	|Description|
 |--|--------|-------------------------|
-|1 | Command Prompt | Issue raw commands here; commands must contain command and delimiter, using the correct syntax of command structure. The prompt supports history; previous commands can be recalled with the up-arrow key for editing and re-invocation.|
-|2 | Response Data | Displays responses returned by the GL controller; previously issued commands may be re-executed (re-invoked) by clicking on it. |
+|1 | Response Data | Displays responses returned by the GL controller; previously issued commands may be re-executed (re-invoked) by clicking on it. |
+|2 | Command Prompt | Issue raw commands here; commands must contain command and delimiter, using the correct syntax of command structure. The prompt supports history; previous commands can be recalled with the up-arrow key for editing and re-invocation.|
+
 
 **_Procedure:_**
 
-1. Press/click **Setup** (in the menu bar or main home page); press/click Configuration; press/click Set Communication; press/click LAN Communication Test (see arrow).  
+1. Select **Setup**
 
-    ![Command prompt and response buffer](https://espec.com/ewcimg/gl/figures/911988068-S6_1_5-cmd-hmi-001a.PNG)
+2. Select **Configuration**
+
+3. Select **Set Communication**   
+
+4. Select **LAN Communication Test** (see arrow) 
+
+    ![Command prompt and response buffer](https://espec.com/ewcimg/gl/figures/S2_1_4-step4-comm-test-001a.png)
 
 2. In the command prompt (see arrow), enter: **date?** and press Enter; enter: **rom?** and press Enter; enter: **temp?** and press Enter. Results are shown as follows. 
 
-    ![Command data and response data](https://espec.com/ewcimg/gl/figures/609353641-S6_1_5-step2-001a.PNG)
+    ![Command data and response data](https://espec.com/ewcimg/gl/figures/S2_1_4-step5-comm-test-001.png)
 
 3. To exit the LAN Communication Test page, access any menu outside of this page. 
 
@@ -384,12 +391,11 @@ Operation via the LAN Communication Test page (above) is still performed from wi
 
 **_Procedure:_**  Remote control via PuTTY 
 
-
 1. Download the executable or installable package for the desired platform from the PuTTY official web site: https://www.putty.org. 
 
 2. Look up the IP address of the GL controller on the Set Communication page, indicated by the IPv4 Address field, under the **eth0** column (see arrow).  
 
-    ![How to locate IP address of GL controller system](https://espec.com/ewcimg/gl/figures/3188314483-S6_1_5-network-status-001a.PNG)
+    ![How to locate IP address of GL Controller System](https://espec.com/ewcimg/gl/figures/S2_1_4-ip-dhcp-setting-001a.png)
 
 3. Launch PuTTY on your PC and follow the procedure in the diagram to connect to the GL controller.
     - Enter IP address found in (2). Example: 10.30.200.247
@@ -409,31 +415,32 @@ Operation via the LAN Communication Test page (above) is still performed from wi
 
 Direct communication with the GL controller at the text-command level is achievable with the remote TCP or serial communication protocol. The following figure displays the **Set Protection** page under the **Setup** menu with two enable options: (i) Monitor Only and (ii) Monitor and Control. If the option is disabled (as depicted in the figure), remote command communication is not possible. Refer to the GL Controller Operation Manual (Section 2.10 and Section 6.5) for details. 
 
-![Set Protection page with options to enable or disable remote access](https://espec.com/ewcimg/gl/figures/2021071933-S6_5-set-protection-001a.png)
+![Set Protection page with options to enable or disable remote access](https://espec.com/ewcimg/gl/figures/S2_2-set-protection-001a.png)
 
 | No. | Description |
 |---|----------------------------------------|
-| 1 | HMI autologin; User has option to enable or disable HMI auto login as an extra protection.  |
-| 2 | Remote communication via TCP or serial interface can be controlled with Disabled, Monitor Only, and Monitor and Control options. When disabled, remote communication is blocked; when set to Monitor Only, monitor commands can be issued; when set to Monitor and Control, both monitor and set commands can be issued. | 
-| 3 | Remote access to the GL controller system with full control and operation via a Web-based device; e.g., access via a Web browser running on PC or handheld device on the local network.  |
-| 4 | Configuration options for Multicast DNS (mDNS) name resolution on the local network. mDNS provides a quick way to resolution hostname on the local network; access to a device via its hostname need only include the dot local (.local) attached to the target hostname. This option is secondary to No. 3.| 
+| 1 | HMI automatic login; when enabled users can log in using the localhost user. |
+| 2 | Enable or disable changes on the UI.  | 
+| 3 | Remote communication via TCP or serial interface can be controlled with Disabled, Monitor Only, and Monitor and Control options. When disabled, remote communication is blocked; when set to Monitor Only, monitor commands can be issued; when set to Monitor and Control, both monitor and set commands can be issued. | 
+| 4 | Remote access to the GL Controller System with full control and operation via a Web-based device; e.g., access via a Web browser running on PC or handheld device on the local network.  |
+| 5 | Configuration options for Multicast DNS (mDNS) name resolution on the local network. mDNS provides a quick way to resolution hostname on the local network; access to a device via its hostname need only include the dot local (.local) attached to the target hostname. This option is secondary to No. 3.| 
 
-By default, the GL controller uses TCP for remote communication. If remote serial communication is desired and it is available as an optional feature on your GL controller system, it can be set via the appropriate button.
+By default, the GL controller uses TCP for remote communication. If remote serial communication is desired and it is available as an optional feature on your GL Controller System, it can be set via the appropriate button.
 
 **_Procedure:_** 
 
 1. Log in as user with administrative privilege; the localhost user that the system uses is a viable option.
 2. Access the Home page and press **Set Protection (User Settings)** (see arrow). 
 
-    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/3119455434-SN2_10_1-set-protection-001.png)
+    ![Accessing **Set Protection** settings option](https://espec.com/ewcimg/gl/figures/S2_2-set-protection-step2-001a.png)
 
     **_Note:_** If this button is not available, select **Setup** (in the menu bar), then press the **Set Protection (User Settings)** button (see arrow).
 
-    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/1571179245-SN2_10_1-step3-001a.png)
+    ![Accessing **Set Protection** page from the Setup menu](https://espec.com/ewcimg/gl/figures/S2_2-set-protection-step2a-002a.png)
 
 3. Press the **Monitor and Control** button in the Remote TCP Communication field (see arrow) 
 
-    ![Enabling remote TCP communication](https://espec.com/ewcimg/gl/figures/936457416-SN2_10_1-step4-001a.png)
+    ![Enabling remote TCP communication](https://espec.com/ewcimg/gl/figures/S2_2-set-protection-step3-001a.png)
 
 Section 2.1.5 of this manual provides details on how to use remote TCP communication via an SSH terminal emulator, called PuTTY. 
 
@@ -513,7 +520,7 @@ Table 3.2: List of settings commands.
 | TEMP PTC | Configures settings related to the specimen temperature in constant mode. |
 | PTC | Sets the specimen temperature control parameters. | 
 
-**_Note:_** The GL controller system does not have a panel power supply key, and there is no "panel power supply OFF" operation. In general-purpose communication, "screen off and standby state" is treated as "panel power supply OFF." The "POWER" command in the table above is listed as a legacy command.  
+**_Note:_** The GL Controller System does not have a panel power supply key, and there is no "panel power supply OFF" operation. In general-purpose communication, "screen off and standby state" is treated as "panel power supply OFF." The "POWER" command in the table above is listed as a legacy command.  
 
 ## 3.2 Monitor Command Details 
 
@@ -596,7 +603,7 @@ Table 3.4 Operation mode details
 | Program operation | "RUN, program-number,step-number" | "RUN,RAM:1,STEP1" |
 | Constant operation | "CONSTANT" | "CONSTANT"  |
 
-**_Note:_** The program numbers are expressed as follows: "RAM:1" to "RAM:xx", where x is the slot number of the program stored on the GL controller system. 
+**_Note:_** The program numbers are expressed as follows: "RAM:1" to "RAM:xx", where x is the slot number of the program stored on the GL Controller System. 
 
 Table 3.5 Stop mode details 
 
@@ -702,7 +709,7 @@ With the GL controller, the monitor command "CONSTANT SET?" has extensive option
 
 | Main command | Option command |  Detailed Descriptions   |
 |------|------|-------------------------|
-| PRGM SET? | - | *Description:* Returns information with program location, program name and end setting, etc., of the program operation being executed. <br> *Monitor command example:* "PRGM SET?" <br> *Response data format:* "program-location, program-name, end-condition" <br> *Response example:* "RAM:6, Humidity Fluctuation, END(STANDBY)" <ul><li> When a program is not operating, "NA:CHB NOT READY" is returned.(Remote program operation is an exception to this monitor command.) </li><li> "Program-location" is the slot number program was stored in which has the following response, according to the program number being executed: RAM:1 to RAM:xx, where x is the number of the program which is limited by the storage space of the GL controller system. </li><li> "End-condition" has the following description, according to the end condition of the program data. (1) When panel power is off after the program ends: END(OFF)" (2)  When operation stops after the program ends: "END(STANDBY)" (3) When constant operation starts after the program ends: "END(CONSTANT)" (4) When the final settings are retained after the program ends: "END(HOLD)" (5) When a separate program number starts after the program ends: "END(RUN)"  </li></ul> | 
+| PRGM SET? | - | *Description:* Returns information with program location, program name and end setting, etc., of the program operation being executed. <br> *Monitor command example:* "PRGM SET?" <br> *Response data format:* "program-location, program-name, end-condition" <br> *Response example:* "RAM:6, Humidity Fluctuation, END(STANDBY)" <ul><li> When a program is not operating, "NA:CHB NOT READY" is returned.(Remote program operation is an exception to this monitor command.) </li><li> "Program-location" is the slot number program was stored in which has the following response, according to the program number being executed: RAM:1 to RAM:xx, where x is the number of the program which is limited by the storage space of the GL Controller System. </li><li> "End-condition" has the following description, according to the end condition of the program data. (1) When panel power is off after the program ends: END(OFF)" (2)  When operation stops after the program ends: "END(STANDBY)" (3) When constant operation starts after the program ends: "END(CONSTANT)" (4) When the final settings are retained after the program ends: "END(HOLD)" (5) When a separate program number starts after the program ends: "END(RUN)"  </li></ul> | 
 
 
 **Report locations of programs on the system**
@@ -869,7 +876,7 @@ Table 3.7 Operation mode details
 | Program operation | "RUN, program-number,step-number" | "RUN,RAM:1,STEP1" |
 | Constant operation (No. 1) | "CONSTANT" | "CONSTANT"  |
 
-**_Note:_** The program numbers are expressed as follows: "RAM:1" to "RAM:xx", where x is the slot number of the program stored on the GL controller system. 
+**_Note:_** The program numbers are expressed as follows: "RAM:1" to "RAM:xx", where x is the slot number of the program stored on the GL Controller System. 
 
 Table 3.8 Stop mode details 
 
@@ -989,7 +996,7 @@ The "CONSTANT SET" command has the ability to control all three Constant setup m
 |-------|-------|----------|--------------------------------|
 | PRGM DATA WRITE | PGM program slot number | Edit data | *Description:* Edits the program data and instructions. <br> *Transmission data format:* See Table 3.9 <br> *Setting command example:* <br> "PRGM DATA WRITE, PGM1, EDIT START" <br> "PRGM DATA WRITE, PGM1, STEP1, TEMP10.0, TIME1:00" <br> "PRGM DATA WRITE, PGM1, STEP2, HUMI100, TIME1:00" <br> "PRGM DATA WRITE, PGM1, COUNT, A(1. 2. 10), B(0. 0. 0)" <br> "PRGM DATA WRITE, PGM1, NAME, SAMPLE-1" <br> "PRGM DATA WRITE, PGM1, END, OFF" <br> "PRGM DATA WRITE, PGM1, EDIT END" <ul><li> When the program-related screen appears on the controller, the network settings are not valid. To edit from communication, switch to a screen other than for program editing. </li><li> When performing humidity-related editing on a temperature-only chamber, "NA:INVALID REQ" is returned. </li><li> When setting only the program name or counter without setting the temperature or humidity, "NA:DATA NOT READY" is returned. </li><li> When the timer is set for the specified number, "NA:CHB NOT READY" is returned. </li></ul> |
 
-**_Note:_** Editing and/or programming via a direct communication with the GL controller is a delicate matter, which requires every command and action done sequentially and correctly. A command can only be repeated if it was initially entered incorrectly. A successful command already accepted by the GL controller cannot be reentered or an error "NA:INVALID REQ" will occur. If programming sequence is incomplete or a disruption of communication occurred, attempting to reprogram by repeating the program sequence will fail with "NA:INVALID REQ" message. One way to resolve this issue is to restart the GL controller system and re-establish communication. If an error occurs one too many, the "EDIT CANCEL" command can be used to cancel and exit programming editing mode. This command simply ends the current editing and the GL controller exits the editing mode and is ready for the next command. **PGM1** refers to program stored in slot 1 or RAM:1. To create and store program in a desired location, include the location number of the program; e.g., PGM15.    
+**_Note:_** Editing and/or programming via a direct communication with the GL controller is a delicate matter, which requires every command and action done sequentially and correctly. A command can only be repeated if it was initially entered incorrectly. A successful command already accepted by the GL controller cannot be reentered or an error "NA:INVALID REQ" will occur. If programming sequence is incomplete or a disruption of communication occurred, attempting to reprogram by repeating the program sequence will fail with "NA:INVALID REQ" message. One way to resolve this issue is to restart the GL Controller System and re-establish communication. If an error occurs one too many, the "EDIT CANCEL" command can be used to cancel and exit programming editing mode. This command simply ends the current editing and the GL controller exits the editing mode and is ready for the next command. **PGM1** refers to program stored in slot 1 or RAM:1. To create and store program in a desired location, include the location number of the program; e.g., PGM15.    
 
 The following list outlines details of Program editing and Transmission data details.
 
@@ -1064,7 +1071,7 @@ Table 3.9C Step Data Descriptions
 | Start condition setting |"PRE MODE, parameter 1, parameter 2", where parameter 1: "TEMP" and "HUMI" can be specified; parameter 2: "OFF", "SV", or "PV" can be specified. Example: <ul><li> "..., PRE MODE, TEMP, SV": Start condition temp setting value. </li></ul><ul><li> "..., PRE MODE, TEMP, PV": Start condition temp measurement value. </li></ul><ul><li>  "..., PRE MODE, HUMI, OFF": Start condition No humidity start condition. </li></ul>  |OFF | 
 | Start temperature setting | "PRE TSV,xxx" Can be specified when specifying "temperature setting value" in start setting (if an error occurs, "NA: PARA ERR"). | 23 &deg;C | 
 | Start humidity setting | "PRE HSV,xxx" Can be specified when specifying "humidity setting value" in start setting (if an error occurs, "NA: PARA ERR"). | 60 %RH | 
-| Termination condition | "END,end-condition" <br> The end condition following current program completion can take on a number of actions: <ul><li> Start constant operation: "END, CONSTANT, Constant No.", where Constant No. 1, 2, 3 can be selected to start the constant mode. </li></ul><ul><li> Set GL controller in Standby mode: "END, STANDBY". </li></ul><ul><li> Start the next program (and step 1): "END, RUN, PTN#", where # is the program number provided by the operator; start the next program with specified step number: "END, RUN, PTN#, STEP#; Program number will be set by the GL controller system based on the given number at the time of program creation. </li></ul><ul><li> *Note:* Constant No. 1, 2, 3 will be available when the constant No. option is enabled. Program number will be set by the GL controller system based on the given number at the time of program creation. If the end condition is omitted, "END, OFF" will be set. "END, HOLD" is currently not supported. </li></ul>  | OFF | 
+| Termination condition | "END,end-condition" <br> The end condition following current program completion can take on a number of actions: <ul><li> Start constant operation: "END, CONSTANT, Constant No.", where Constant No. 1, 2, 3 can be selected to start the constant mode. </li></ul><ul><li> Set GL controller in Standby mode: "END, STANDBY". </li></ul><ul><li> Start the next program (and step 1): "END, RUN, PTN#", where # is the program number provided by the operator; start the next program with specified step number: "END, RUN, PTN#, STEP#; Program number will be set by the GL Controller System based on the given number at the time of program creation. </li></ul><ul><li> *Note:* Constant No. 1, 2, 3 will be available when the constant No. option is enabled. Program number will be set by the GL Controller System based on the given number at the time of program creation. If the end condition is omitted, "END, OFF" will be set. "END, HOLD" is currently not supported. </li></ul>  | OFF | 
 
 Refer to the section "APPLICATION: EXAMPLES" for details on the use of "PRE MODE" command features. 
 
@@ -1364,7 +1371,7 @@ Figure 5.1 Serial Poll Register
 
 The serial cable for data transmission and communication must meet the specified requirement of the EIA RS-232C Standard, an equivalent to the Japanese Industrial Standard or RS-232C JIS C-6361. 
 
-The serial communcation is between the embedded computer that hosts the GL controller system and the PC that runs the software to host the communication protocol. A null-modem cable is required for this connection. Connection can also be established using a straight-through cable bridged with a null-modem adaptor. 
+The serial communcation is between the embedded computer that hosts the GL Controller System and the PC that runs the software to host the communication protocol. A null-modem cable is required for this connection. Connection can also be established using a straight-through cable bridged with a null-modem adaptor. 
 
 ### 5.2.2 Signal Lines
 To ensure the correct pin connection, examine the pin assignment in the following table. 
@@ -1396,9 +1403,9 @@ The following table outlines the characteristics of the RS-232C communication pr
 | Flow Control | Xon/Xoff control: OFF <br> Si/So control: OFF <br> The above setting cannot be changed by users. |
 | Local Echo| Not supported | 
 
-The following figure depicts the RS-232C configuration provided by the GL controller system. 
+The following figure depicts the RS-232C configuration provided by the GL Controller System. 
 
-![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/2602447355-gl-rs232-cfg-001.png)
+![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/S2_1_3-rs232-interface-001.png)
 
 ## 5.3 RS-485 Specifications 
 
