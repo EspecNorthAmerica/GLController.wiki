@@ -4,7 +4,7 @@ This Wiki page contains documentation, supporting resources, and end-user manual
 
 The following list provides operation manuals for the GL controller. Select a link below or on the right to view the corresponding manual.
 
-* [GL Operation Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Operation-Manual)
+* [GL Controller Operation Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Operation-Manual)
 * [GL Communications Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Communications-Manual)
 * [GL Service Manual](https://github.com/EspecNorthAmerica/GLController/wiki/GL-Service-Manual)
 
