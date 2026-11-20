@@ -291,20 +291,30 @@ The following figure depicts settings for address and delimiter for GPIB communi
 
 ### 2.1.3 RS-232 Communication Setup
 
-RS-232C (Recommended Standard-232) is a serial interface widely adopted for transmission between computers and peripheral devices. It is based on a communication standard of the EIA. If this communication type is available on your GL Controller System, it is enabled via the Service menu (a menu only available to ESPEC service technician or engineer). The setting requires specific baud rate and data transmission parameters as depicted below. 
+RS-232C is a serial communication interface commonly used to connect computers and peripheral devices. On a GL Controller System equipped with the RS-232C communication option, an ESPEC service technician or engineer enables the interface through the Service menu.
 
-The following figure depicts settings for address and delimiter for RS-23 2C communication, displayed in the legacy setup screen, being used here for clarity purposes only. 
+The following figure shows the address and delimiter fields on the legacy RS-232C setup screen for reference.
 
 ![RS-232C Communication Setup](https://espec.com/ewcimg/gl/figures/S2_1_3-rs232-interface-001.png)
 
+Start from the Home page of the GL Controller System (EWC V4 UI).  
+
 **_Procedure:_**
 
-1. Select “Set RS-232C Interface” under the Set Communication page.
+1. Select **Setup** in the Menu Bar.
 
-2. Set the delimiter and transmission rate.  After completing the settings, return to the Monitor Screen.
+2. Select **Configuration**, then **Set Communication**. 
 
+    ![RS-232C Communication Setup](https://espec.com/ewcimg/gwc/figures/S2_1_3-step2-rs232-interface-001.png)
 
-**_Note:_** The difference between RS232C and RS485 is the addressing. The default address used by RS485 is 1, while RS232C does not require one. It can be provided in the communication protocol, but it will ignore it. 
+3. Select **Set RS-232C Interface** (see figure above). **_Note:_** If **Set RS-232C Interface** does not appear, the GL Chamber may lack the RS-232C option, or the installed option may need to be enabled. Contact ESPEC Service to verify the configuration.   
+
+4. For Communication Mode, select Monitor Only to allow read commands only or Monitor and Control to allow both read and write commands. This example uses Monitor and Control.
+
+    ![GL Communication Mode](https://espec.com/ewcimg/gwc/figures/S2_1_3-step4-rs232-interface-001.png)
+
+5. Select Save, then select Yes to confirm. Return to the Monitor screen.
+
 
 ### 2.1.4 TCP/IP Network Interface Setup
 
@@ -1371,7 +1381,7 @@ Figure 5.1 Serial Poll Register
 
 The serial cable for data transmission and communication must meet the specified requirement of the EIA RS-232C Standard, an equivalent to the Japanese Industrial Standard or RS-232C JIS C-6361. 
 
-The serial communcation is between the embedded computer that hosts the GL Controller System and the PC that runs the software to host the communication protocol. A null-modem cable is required for this connection. Connection can also be established using a straight-through cable bridged with a null-modem adaptor. 
+The EWC V4 hardware that hosts the GL Controller System has a daughterboard with a serial connector. For RS-232C communication, a straight-through DB9 cable connects the daughterboard’s serial connector to a separately powered RS-232C communication board. The RS-232C board connects to a USB-to-RS-232 adapter, which plugs into a USB port on the PC running the communication software.
 
 ### 5.2.2 Signal Lines
 To ensure the correct pin connection, examine the pin assignment in the following table. 

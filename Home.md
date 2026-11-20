@@ -10,7 +10,7 @@ The following list provides operation manuals for the GL controller. Select a li
 
 **NOTE:** The GL Controller System and its operation manual have been updated. For the latest GL Controller Operation Manual, also known as the ESPEC Web Controller Version 4.1 (EWC V4.1) manual, follow this link:
 
-* [GL Controller Operation Manual](https://github.com/EspecNorthAmerica/ESPECWebController/wiki/GWC-User-Manual)
+* [GL Controller Operation Manual, HMI Version 4.1](https://github.com/EspecNorthAmerica/ESPECWebController/wiki/GWC-User-Manual)
 
 # ChamberConnectLibrary
 
